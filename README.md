@@ -18,11 +18,19 @@ The ambition is not another online service. It is to make lasting technical capa
 
 The complete roadmap currently describes 106 proposed capability packs. It is a roadmap, not a catalog of working production features. See [the full project vision and scope](PROJECT.md), [106-pack roadmap](ROADMAP.md), [technology stack](TECH-STACK.md), [implementation plan](IMPLEMENTATION-PLAN.md), and [current progress](STATUS.md).
 
+## Own your computing, one step at a time
+
+Start with one affordable computer you already own. Begin with an offline reference library, personal notes and portable backups. Learn to keep your own work, understand where it lives, and check that a copy can be recovered. As your skills and resources grow, the long-term ambition is to help you own more of your computing and local services instead of making another provider essential to daily life.
+
+A personal cloud is an ambition here: services and data under your own administration, using established standards, with explicit consent for any connection or sharing. It need not use a central server, a founding station, a founding federation or a particular cloud provider. Independent people and communities can build their own systems, remain offline, fork, or later choose to cooperate. Read [Own your cloud](https://isolation-creation-library.diib.chatgpt.site/OWN-YOUR-CLOUD.md) for the beginner-to-advanced learning path. This is not a deployment guide or an available connected service.
+
 ## Trust Core — the foundation
 
 Trust Core is the proposed common foundation for Isolation Creation. Its purpose is to keep personal information, software provenance, device identity, permissions, and shared authority distinct, so that trusting one thing does not automatically mean trusting everything.
 
 The design goals are understandable local data custody, independently checkable origins of software and educational materials, explicit permissions, reversible trust relationships and dependable recovery. Trust Core is not independently qualified; the private practice preview does not currently encrypt notebook contents. Read [Trust Core and its boundaries](TRUST-CORE.md).
+
+Trust Core is intended to be independently understandable and buildable from established standards, rather than requiring the project owner's infrastructure to work. A builder should be able to identify what evidence supports each narrowly scoped trust decision and when evidence is missing. See the [independent Trust Core builder guide](https://isolation-creation-library.diib.chatgpt.site/TRUST-CORE-BUILDER.md) for a conceptual architecture and review path; no production trust authority or working independent implementation is claimed.
 
 ## Pactbraid — mathematical research
 
@@ -36,6 +44,11 @@ This public repository contains:
 See [mathematical evidence](EVIDENCE.md), [exact statements](STATEMENTS.md), [Agda verification](AGDA.md) and [academic review questions](REVIEW.md).
 
 **Advisory-only V1.** These proofs are not a production protocol and do not establish binding voting, consensus, current authority, complete history, security or real transaction correctness. Shared decisions are intended to remain informational; the public app and binding governance are not released.
+
+### Reproducible public research and knowledge snapshots
+
+- [Frozen mathematical research archive](https://isolation-creation-library.diib.chatgpt.site/Isolation-Creation-Public-Research-5966491.zip), 55,317 bytes, SHA-256 `eacd17aa343069d251a755817c21e638809a692b10d64a3b7e577e654e00b4bd`, corresponds to [commit `5966491`](https://github.com/vmountainvalley/isolation-creation/tree/596649187b0e37da4d113fb1c02d469773f9bfb3). Its [historical checksum manifest](https://github.com/vmountainvalley/isolation-creation/blob/596649187b0e37da4d113fb1c02d469773f9bfb3/SHA256SUMS) identifies that snapshot, not future narrative edits. The original proof sources and historical manifest remain unchanged. This is mathematical evidence, not a digital signature, complete trust architecture, or application release.
+- [Screened civilian knowledge review archive](https://isolation-creation-library.diib.chatgpt.site/Isolation-Creation-Civilian-Knowledge-Public-Review.zip), 39,904 bytes, SHA-256 `b3c00f662cd0c43fbc33d8978215df212e2ad9b541c05a13198bbe79609950e4`, contains 17 original civilian educational/source files plus three guide/inventory/manifest files. It is a narrowly screened review selection, not the complete knowledge library or a runnable application.
 
 ## Where things stand
 
@@ -61,6 +74,8 @@ printf '%s\n' 'import Lean' 'example : (1 : Nat) = 2 := by decide' | lean --stdi
 The [Agda guide](AGDA.md) gives corresponding version-pinned checks. Independent human review is still pending. Evidence is specific to the mathematical statements, not to app functionality or real-world claims.
 
 ## Contribute
+
+Start with the [public chat-first contribution workflow](https://isolation-creation-library.diib.chatgpt.site/#chat-contribute). Use your own AI account or a local model, choose a public contribution question, and keep the discussion tied to exact public evidence. You can learn and prepare a proposed contribution without accepting the authority of a founding station or obtaining access to a private workspace. Share only a screened, human-reviewed proposal through the appropriate repository issue or pull request; an AI review or suggestion is not approval to execute, merge, publish or release anything.
 
 Read [our design philosophy](DESIGN-PHILOSOPHY.md) and [contribution guide](CONTRIBUTING.md). The project welcomes constructive criticism of its mathematical premises, accessible educational coverage, privacy and portability requirements, and reproducibility. Report what you actually verified, and what remains unknown. Help preserve the independence of the people using the tools.
 
