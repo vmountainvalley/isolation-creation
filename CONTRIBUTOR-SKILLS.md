@@ -5,7 +5,7 @@ Everyone can help. Use your own free or paid chat or local AI, or do the task wi
 1. **Check a source.** Who wrote it, when, and may we reuse it? Link the original and its license.
 2. **Make a screen clearer.** Suggest one better label or explanation. A drawing is not proof that the app works.
 3. **Report what you saw.** Say which page, what you expected and what happened. If you did not try it, say so.
-4. **Improve a language or country text.** Name the language and region. Use only approved project documents or the separate licensed 22-record edition; other preview materials are not licensed for adaptation.
+4. **Improve a language or country text.** Name the language and region. Use only approved project documents or the separate licensed 22- or 56-record edition, only to the extent applicable rights were granted; other preview materials are not licensed for adaptation.
 5. **Ask a second AI (optional).** Give another model family the same permitted material, then tell us where the answers differ. Agreement is not proof or human review.
 6. **Improve a guide.** Say what works today, what is only planned, and what is unknown.
 
