@@ -2,6 +2,10 @@
 
 *… just in case.*
 
+**Public research and guides now; the app is not available to download.**
+
+Start here: [what each repository file does](FILE-GUIDE.md). Want to contribute? Try one beginner-sized [starter task (issue #1)](https://github.com/vmountainvalley/isolation-creation/issues/1).
+
 **A technical university, personal knowledge library, and software-building environment you can carry on your own computer.**
 
 What happens when the internet is unavailable, subscriptions stop working, a cloud provider disappears, or a community wants to manage its own technology? Isolation Creation is a civilian, open-source project exploring what a person or an independent community could still learn, build, repair, preserve, and share.
@@ -48,7 +52,7 @@ See [mathematical evidence](EVIDENCE.md), [exact statements](STATEMENTS.md), [Ag
 ### Reproducible public research and knowledge snapshots
 
 - [Frozen mathematical research archive](https://isolation-creation-library.diib.chatgpt.site/Isolation-Creation-Public-Research-5966491.zip), 55,317 bytes, SHA-256 `eacd17aa343069d251a755817c21e638809a692b10d64a3b7e577e654e00b4bd`, corresponds to [commit `5966491`](https://github.com/vmountainvalley/isolation-creation/tree/596649187b0e37da4d113fb1c02d469773f9bfb3). Its [historical checksum manifest](https://github.com/vmountainvalley/isolation-creation/blob/596649187b0e37da4d113fb1c02d469773f9bfb3/SHA256SUMS) identifies that snapshot, not future narrative edits. The original proof sources and historical manifest remain unchanged. This is mathematical evidence, not a digital signature, complete trust architecture, or application release.
-- [Screened civilian knowledge review archive](https://isolation-creation-library.diib.chatgpt.site/Isolation-Creation-Civilian-Knowledge-Public-Review.zip), 39,904 bytes, SHA-256 `b3c00f662cd0c43fbc33d8978215df212e2ad9b541c05a13198bbe79609950e4`, contains 17 original civilian educational/source files plus three guide/inventory/manifest files. It is a narrowly screened review selection, not the complete knowledge library or a runnable application.
+- [Screened civilian knowledge review archive](https://isolation-creation-library.diib.chatgpt.site/Isolation-Creation-Civilian-Knowledge-Public-Review.zip), 39,904 bytes, SHA-256 `b3c00f662cd0c43fbc33d8978215df212e2ad9b541c05a13198bbe79609950e4`, contains 17 original civilian educational/source files plus three guide/inventory/manifest files. It is a narrowly screened review selection, not the complete knowledge library or a runnable application. Read and comment only where original candidate labels limit use; do not adapt or redistribute those preview records pending confirmation of their license.
 
 ## Where things stand
 
