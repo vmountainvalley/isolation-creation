@@ -13,6 +13,7 @@
 | Formal cross-language correspondence | AI source-level comparison and mapping; machine-checked equivalence across proof systems and independent human review not established. |
 | Personal data | Practice preview does not encrypt notes. Use invented practice material only. |
 | Public review preview | [P18-R2 source and UX public review pre-release](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p18-r2-source-preview); 18/30 original source inputs, 12 resource inputs omitted, nonbuildable; seven static adapted UX illustrations, not actual screenshots. Review comments only pending license confirmation. See [Preview file guide](PREVIEW-FILE-GUIDE.md). |
+| Original learning edition | [22-record original learning edition](https://isolation-creation-library.diib.chatgpt.site/Isolation-Creation-Original-Learning-22-CC-BY-SA-4.0.zip), 7,380 bytes, SHA-256 `6e6d1dee22171f5dd51165afd9b7dfde335eaf6ec789cd7a12b05a7783cdcd13`; CC BY-SA 4.0 only to the extent applicable rights may be granted. Other materials remain held; this is not the complete library or an app. |
 | Actual application release | HOLD. No complete public application code/binary, connected service, production Trust Core, binding voting or actual ledger is provided here. |
 
 ## Next steps

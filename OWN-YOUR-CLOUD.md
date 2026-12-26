@@ -1,4 +1,4 @@
-# Your own cloud — the Isolation Creation vision
+# Own your cloud
 December 26, 2026 • Design ambition and educational roadmap, not a released cloud appliance.
 
 A cloud is someone else's computer unless you own and control the infrastructure. Many individuals, families, schools, and small organizations can already run their own local file, learning and computing services on suitable existing hardware. Isolation Creation aims to make that route understandable, accessible, offline-capable, and expandable. You do not have to buy into a central federation or depend on our first station.
@@ -32,4 +32,4 @@ Existing open-source operating systems, file-sharing platforms, virtualization a
 
 An offline-first technical university and personal software-building environment, with a guided Home and optional pack catalog (106 planned, not all implemented). The long-term ambition includes private infrastructure, recovery resources and educational material localized by country and language. Beginners see a clear next step; experts can study the standards and evidence. Knowledge contributions can use any AI chat or no AI at all. [Contributor workflow](CONTRIBUTOR-CHAT-WORKFLOW.md).
 
-The present public release is documentation, mathematical research and a screened civilian knowledge review archive. The private practice application does not yet deliver this secure personal cloud. Production Trust Core, real connected services, binding governance, real ledger, and public application release are unqualified and held. We invite review rather than making unsupported claims.
+You can read our guides, mathematics, a partial civilian source preview and design drawings. The new 22-record original learning edition is available under CC BY-SA 4.0 to the extent applicable rights exist; other knowledge preview records remain held. There is no app to download. The private practice application does not yet deliver this secure personal cloud. Production Trust Core, real connected services, binding governance, real ledger, and public application release are unqualified and held. We invite review rather than making unsupported claims.
