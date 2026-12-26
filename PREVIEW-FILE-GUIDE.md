@@ -2,9 +2,17 @@
 
 Public research and guides now; the app is not available to download. Preview comments only, pending confirmation of applicable licensing. No installer or product qualification.
 
-## Current P21 source review
+## Current P23 source review
 
-P21 is the current private practice candidate: 374/374 producer, 25/25 independent native model/backend and 6/6 static; actual GUI NOT_RUN. [P21 source review](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p21-source-preview) ZIP 76,170 bytes SHA-256 `aa1987ed9aa94153a14760acf0a2125d23145d8f80cf3d89aef20acfe742a68d`, exactly 18/30 screened input pins; all 12 resources omitted, review/comment only pending source license confirmation, nonbuildable, no binary, no real data or production qualification.
+P23 is the current private practice candidate: producer 397/397, independent native model/backend 23/23 and static 6/6; actual GUI and reopened window NOT_RUN. Typed versus submitted local search state is distinct in the model, with no new persistence. [P23 source review](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p23-source-preview) ZIP 78,246 bytes SHA-256 `600b5cd6816e9d1811b60492be71afab422c66ea9f3ab9535288f370c00d1927`, 22 members, 18/30 input pins, all 12 resource inputs omitted; review/comment only pending source license confirmation, nonbuildable, no binary or production qualification.
+
+## Historical P22 source review
+
+P22 predecessor: producer 386/386, independent native model/backend 24/24 and static 6/6; actual GUI NOT_RUN. Explicit read-only comparison shows an as-last-checked snapshot; refresh and ordinary mismatch preserve drafts and newer saved bytes, not a restoration feature. [P22 source review](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p22-source-preview) ZIP 77,470 bytes SHA-256 `268c4d4de1af5ab76b3a725229d3a8d96ba900abf4242d05e0c3357f397c0a5f`, 22 members and 18/30 input pins, all 12 resources omitted; review/comment only pending source license confirmation, nonbuildable, no binary or production qualification.
+
+## Historical P21 source review
+
+P21 predecessor: 374/374 producer, 25/25 independent native model/backend and 6/6 static; actual GUI NOT_RUN. [P21 source review](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p21-source-preview) ZIP 76,170 bytes SHA-256 `aa1987ed9aa94153a14760acf0a2125d23145d8f80cf3d89aef20acfe742a68d`, exactly 18/30 screened input pins; all 12 resources omitted, review/comment only pending source license confirmation, nonbuildable, no binary, no real data or production qualification.
 
 ## Historical P19/P20 source review
 
