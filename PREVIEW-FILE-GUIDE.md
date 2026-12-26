@@ -2,9 +2,13 @@
 
 Public research and guides now; the app is not available to download. Preview comments only, pending confirmation of applicable licensing. No installer or product qualification.
 
-## Current P23 source review
+## Current P24 source review
 
-P23 is the current private practice candidate: producer 397/397, independent native model/backend 23/23 and static 6/6; actual GUI and reopened window NOT_RUN. Typed versus submitted local search state is distinct in the model, with no new persistence. [P23 source review](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p23-source-preview) ZIP 78,246 bytes SHA-256 `600b5cd6816e9d1811b60492be71afab422c66ea9f3ab9535288f370c00d1927`, 22 members, 18/30 input pins, all 12 resource inputs omitted; review/comment only pending source license confirmation, nonbuildable, no binary or production qualification.
+P24 is the current private practice candidate: producer 408/408, independent native model/backend 23/23 and static 7/7; actual GUI NOT_RUN. Metadata-only reading list, read-only detail/Back, previous status preserved; no extra persisted data, deletion or import. Source-only work paused pending GUI, rights and review gates. [P24 source review](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) ZIP 79,673 bytes SHA-256 `51a275442d58ab83872b786e71affea1d99e265a523f740c77e029c7b4093516`, 22 members, 18/30 input pins, all 12 resources withheld; review/comment only pending source licensing, nonbuildable, no binary or production qualification.
+
+## Historical P23 source review
+
+P23 predecessor: producer 397/397, independent native model/backend 23/23 and static 6/6; actual GUI and reopened window NOT_RUN. Typed versus submitted local search state is distinct in the model, with no new persistence. [P23 source review](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p23-source-preview) ZIP 78,246 bytes SHA-256 `600b5cd6816e9d1811b60492be71afab422c66ea9f3ab9535288f370c00d1927`, 22 members, 18/30 input pins, all 12 resource inputs omitted; review/comment only pending source license confirmation, nonbuildable, no binary or production qualification.
 
 ## Historical P22 source review
 
