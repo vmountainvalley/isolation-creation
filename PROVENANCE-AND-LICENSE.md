@@ -1,0 +1,42 @@
+# Attribution, provenance and licensing
+
+Copyright (c) 2026 Pactbraid contributors, repository custodian: **vmountainvalley**. This project is AI-assisted; no independent human authorship, academic review or endorsement is implied. The intended public repository is https://github.com/vmountainvalley/isolation-creation. This file describes the owner's approved release terms, not a claim that publication has already occurred.
+
+## File-by-file license scope
+
+| File | License (where copyright applies) |
+|---|---|
+| Thresholds.lean | Apache-2.0 |
+| Allocation.lean | Apache-2.0 |
+| ToyAccounting.lean | Apache-2.0 |
+| README.md | CC BY-SA 4.0 International; embedded example commands are incidental math-verification examples under Apache-2.0 |
+| REVIEW.md | CC BY-SA 4.0 International |
+| PROJECT.md | CC BY-SA 4.0 International |
+| STATEMENTS.md | CC BY-SA 4.0 International for explanatory prose and arrangement; verbatim original mathematical declaration/definition excerpts remain Apache-2.0; historical original statement-map text is CC BY-SA 4.0 where applicable |
+| EVIDENCE.md | CC BY-SA 4.0 International |
+| PROVENANCE-AND-LICENSE.md | CC BY-SA 4.0 International |
+| SHA256SUMS | Generated factual integrity metadata; CC BY-SA 4.0 International where applicable |
+| LICENSE-APACHE-2.0.txt | Canonical Apache License version 2.0 legal text, separately reproduced without modification |
+| LICENSE-CC-BY-SA-4.0.txt | Canonical Creative Commons Attribution-ShareAlike 4.0 International legal text, separately reproduced without modification |
+
+Canonical license sources:
+- Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0.txt — included in full; SHA-256 `cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30`.
+- CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt — included in full; SHA-256 `28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5`.
+
+Attribute research documentation to Pactbraid contributors / vmountainvalley, cite the corresponding repository and indicate changes where applicable. Original mathematical proof comments, authorship and notices are retained; no third-party rights are granted or superseded. The applicable license texts control.
+
+## Exact mathematical source provenance
+
+The three project-owned mathematical source files were extracted byte-for-byte from screened original arithmetic archive SHA-256 `2bbce336b183ed76cfb7a9f25f69c578e3a7ef26009e289fcc5d24d8b893ece4`.
+
+| File | Original source SHA-256 |
+|---|---|
+| Thresholds.lean | 84f5a68bf959d229309c67fb03c5c3a4a64d73594d915b799e5efe49d8749a13 |
+| Allocation.lean | 620455031904b2d30ad8957dd1e713000f282bdff5fd2b0c0c44860cc0488b98 |
+| ToyAccounting.lean | c62356863bd60e1115c3b06a3569089b1f2aae7d87c7256642792c8d6a696fe5 |
+
+Source filenames are preserved in a flat inventory; original proof bytes are unchanged. Lean is an external tool and not redistributed here. The frozen arithmetic source archive is not bundled. No third-party standard-library implementation, runtime, dependency or other third-party source is redistributed. The exact 26 original mathematical statement headers and supporting abstract definitions are reproduced in STATEMENTS.md; proof bodies remain only in their original three files.
+
+Excluded: separately supplied external checker script and replay archive, absent explicit third-party release provenance; finite arithmetic-check source not confirmed as a retained releaseable artifact; separate proposed lemma and raw historical logs; third-party source/binaries/dependencies; actual protocol or application implementation, private data/paths, credentials, operational tooling or live authority. No internal audit packet is included.
+
+This is a mathematical research release only. No binding governance, current authority, recovery, security, availability, consensus or production application qualification is claimed. Independent human research review is not sent.
