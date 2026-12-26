@@ -6,7 +6,7 @@
 |---|---|
 | Apple Silicon Mac Studio | Primary development and native macOS verification host. Current app GUI qualification remains NOT_RUN. |
 | Apple Silicon Mac mini | Native Foundation CLI feasibility: five synthetic checks passed and separate comparison passed; full Xcode absent, no GUI qualification. |
-| Planned x86 Linux host | Incoming 128 GB RAM and 12 CPU cores (owner-reported; not installed or qualified). Intended for isolated synthetic Linux and portability evaluation. |
+| Planned x86 Linux host | Planned upgraded target: 128 GB RAM and 12 physical CPU cores, owner-reported; not commissioned or qualified. Intended for isolated synthetic Linux and portability evaluation. |
 | Windows | Compatibility only where verified; no general Windows app qualification or release claim. |
 
 Use invented data, distinct workload boundaries and clean recoverable test states. Keep personal data, credentials and live networks outside synthetic exercises. Record exact build identity and actual CI/independent QA evidence; only independent verified results count toward qualification. Relevant human expert review remains necessary.
