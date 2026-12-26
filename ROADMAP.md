@@ -25,4 +25,6 @@ The 40 V1 roadmap records include one partial area and two locked research areas
 
 Beginner-friendly offline education, personal knowledge, practice and recovery concepts come first. Advanced or connected capabilities remain later or locked when evidence is missing. No binding governance, financial operation, live security lab or connected service is released by this repository.
 
+The personal-cloud ambition starts with one computer, a local library, private work and portable backup practice. No founding station is mandatory. [Own your cloud](https://isolation-creation-library.diib.chatgpt.site/OWN-YOUR-CLOUD.md) explains the staged ambition, while the [Trust Core builder guide](https://isolation-creation-library.diib.chatgpt.site/TRUST-CORE-BUILDER.md) frames independent standards-based design and evidence. The eight Cloud roadmap records remain later plans, not connected services. These guides do not change the 106-pack counts, any availability classification or release holds. Use the [chat-first contribution workflow](https://isolation-creation-library.diib.chatgpt.site/#chat-contribute) to propose a focused improvement.
+
 See [implementation plan](IMPLEMENTATION-PLAN.md) and [status](STATUS.md).
