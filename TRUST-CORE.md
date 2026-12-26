@@ -27,6 +27,14 @@ A publisher is not automatically a group owner. A device identity is not automat
 
 A decade from now, a person should ideally be able to carry educational and recovery material into an isolated community and independently judge its origin and integrity. That is an ambition, not a demonstrated guarantee. Currentness and revocation have particular limits without trustworthy timely information.
 
+## Independent builder path
+
+The goal is for independent builders to understand the same trust questions without relying on a founding station, a founding federation, a central account or a project-operated authority. Begin on one computer, separate user-owned data from public learning material, and prefer portable formats and independently checkable evidence. Ordinary backup and recovery practice should use invented data before relying on it for personal information.
+
+Use the [independent Trust Core builder guide](https://isolation-creation-library.diib.chatgpt.site/TRUST-CORE-BUILDER.md) to frame the architecture and review questions. Identify assumptions, established standards and platform mechanisms, provenance, separation of permissions, lifecycle and recovery boundaries, and what each source of evidence can and cannot establish. Start with the simplest adequate design; do not invent new cryptography or infer operational authority from mathematical examples.
+
+Builders should be free to choose their own trust relationships or remain offline. A device identity, software publisher, trusted record, or recovery copy is evidence for specific purposes only, not a universal credential or binding group decision. Sharing and connected functionality stay optional and separately qualified. This is a design and evidence path, not a qualified implementation, a live service setup guide or a release.
+
 ## Current boundary
 
 The private practice preview does not encrypt notebook contents. Trust Core is not an implemented, independently reviewed or production-qualified security architecture in this repository. No key material, security tooling or operational configurations are published here.
