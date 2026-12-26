@@ -36,14 +36,16 @@ Start with one computer. Expand only when it is useful and qualified. Beginner s
 
 Start with one ordinary, affordable computer and a local knowledge library. Keep information in portable formats, understand your storage and backups, and practice recovery using invented examples. Longer term, households and independent communities may choose to own and maintain computing services, use well-reviewed open standards, and add capabilities only after separate functionality, privacy and safety qualification.
 
-Personal ownership does not require membership in a founding federation or connection to a founding station. Each independently operated community decides whether to stay local, remain independent, fork, or voluntarily establish a trust relationship. Sharing or connected services require their own explicit user choice and qualified safeguards. See [Own your cloud](https://isolation-creation-library.diib.chatgpt.site/OWN-YOUR-CLOUD.md) and [the independent Trust Core builder guide](https://isolation-creation-library.diib.chatgpt.site/TRUST-CORE-BUILDER.md); both describe an ambition and a learning/review path, not released infrastructure.
+Personal ownership does not require membership in a founding federation or connection to a founding station. Each independently operated community decides whether to stay local, remain independent, fork, or voluntarily establish a trust relationship. Sharing or connected services require their own explicit user choice and qualified safeguards. See [Own your cloud](OWN-YOUR-CLOUD.md) and [the independent Trust Core builder guide](TRUST-CORE-BUILDER.md); both describe an ambition and a learning/review path, not released infrastructure.
+
+**Post-quantum migration is a design requirement.** Evaluate standardized NIST ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205), with algorithm agility. Actual PQC implementation, hybrid interoperability and real-device qualification are NOT ESTABLISHED.
 
 ## What actually exists now?
 
 - 106 planned packs; 18 civilian standalone candidates, not 106 working features.
 - Private macOS practice candidate P18-R2: 343 producer checks, 45 independently assessed source-equivalent model/backend checks and six static checks. 21 native GUI workflows remain NOT_RUN.
 - The current private practice preview does not encrypt notebooks: use invented practice data only.
-- This public repository is mathematical research and project documentation. It is not a public application release. No binding voting, actual consensus, connected service, executable deployment workflow or real financial system is qualified.
+- This public repository is mathematical research and project documentation. It is not a public application release. The public pre-release is a review-only, nonbuildable source subset (18/30 original pinned inputs, all 12 resource inputs omitted) and seven static adapted civilian UX illustrations, not actual app screenshots. No app binary or executable deployment is provided. Actual native GUI remains NOT_RUN (21 checks); private model/backend and static checks are not GUI tests. Review comments only for rights-limited previews pending license confirmation; do not adapt or redistribute those preview records. See [P18-R2 source and UX public review pre-release](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p18-r2-source-preview) and [Preview file guide](PREVIEW-FILE-GUIDE.md). No binding voting, actual consensus, connected service, executable deployment workflow or real financial system is qualified.
 
 The public-release and binding-governance holds remain. No production claim follows from a mathematical check, source-level test or design drawing.
 
@@ -55,7 +57,7 @@ The public Lean and Agda material contains 26 corresponding narrow natural-numbe
 
 ## How to help
 
-Begin at the [public chat-first contribution workflow](https://isolation-creation-library.diib.chatgpt.site/#chat-contribute). Use the public project material with your own AI account or local model, choose one useful proposed improvement, document its source and exact revision, and distinguish idea, observation, and test evidence. Submit only screened, human-reviewed proposals through the repository's normal issue or pull request route. Review and integration remain separate; do not send private workspaces, personal records, or live operational details.
+Begin at the [public chat-first contribution workflow](CONTRIBUTOR-CHAT-WORKFLOW.md). Use the public project material with your own AI account or local model, choose one useful proposed improvement, document its source and exact revision, and distinguish idea, observation, and test evidence. Submit only screened, human-reviewed proposals through the repository's normal issue or pull request route. Review and integration remain separate; do not send private workspaces, personal records, or live operational details.
 
 Critique the mathematical premises and research questions, identify omissions and prior literature, and suggest accessible educational and recovery requirements. Be explicit about what has and has not been tested. Independent human review is welcome and remains pending. Do not share private information or credentials in contributions.
 

@@ -2,7 +2,7 @@
 
 *… just in case.*
 
-**Public research and guides now; the app is not available to download.**
+**Public research and guides now; the app is not available to download.** The separate [P18-R2 source and UX public review pre-release](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p18-r2-source-preview) is for comments on screened material, not an installable application.
 
 Start here: [what each repository file does](FILE-GUIDE.md). Want to contribute? Try one beginner-sized [starter task (issue #1)](https://github.com/vmountainvalley/isolation-creation/issues/1).
 
@@ -26,7 +26,7 @@ The complete roadmap currently describes 106 proposed capability packs. It is a 
 
 Start with one affordable computer you already own. Begin with an offline reference library, personal notes and portable backups. Learn to keep your own work, understand where it lives, and check that a copy can be recovered. As your skills and resources grow, the long-term ambition is to help you own more of your computing and local services instead of making another provider essential to daily life.
 
-A personal cloud is an ambition here: services and data under your own administration, using established standards, with explicit consent for any connection or sharing. It need not use a central server, a founding station, a founding federation or a particular cloud provider. Independent people and communities can build their own systems, remain offline, fork, or later choose to cooperate. Read [Own your cloud](https://isolation-creation-library.diib.chatgpt.site/OWN-YOUR-CLOUD.md) for the beginner-to-advanced learning path. This is not a deployment guide or an available connected service.
+A personal cloud is an ambition here: services and data under your own administration, using established standards, with explicit consent for any connection or sharing. It need not use a central server, a founding station, a founding federation or a particular cloud provider. Independent people and communities can build their own systems, remain offline, fork, or later choose to cooperate. Read [Own your cloud](OWN-YOUR-CLOUD.md) for the beginner-to-advanced learning path. This is not a deployment guide or an available connected service.
 
 ## Trust Core — the foundation
 
@@ -34,7 +34,9 @@ Trust Core is the proposed common foundation for Isolation Creation. Its purpose
 
 The design goals are understandable local data custody, independently checkable origins of software and educational materials, explicit permissions, reversible trust relationships and dependable recovery. Trust Core is not independently qualified; the private practice preview does not currently encrypt notebook contents. Read [Trust Core and its boundaries](TRUST-CORE.md).
 
-Trust Core is intended to be independently understandable and buildable from established standards, rather than requiring the project owner's infrastructure to work. A builder should be able to identify what evidence supports each narrowly scoped trust decision and when evidence is missing. See the [independent Trust Core builder guide](https://isolation-creation-library.diib.chatgpt.site/TRUST-CORE-BUILDER.md) for a conceptual architecture and review path; no production trust authority or working independent implementation is claimed.
+Trust Core is intended to be independently understandable and buildable from established standards, rather than requiring the project owner's infrastructure to work. A builder should be able to identify what evidence supports each narrowly scoped trust decision and when evidence is missing. See the [independent Trust Core builder guide](TRUST-CORE-BUILDER.md) for a conceptual architecture and review path; no production trust authority or working independent implementation is claimed.
+
+**Post-quantum migration is a design requirement.** Evaluate standardized NIST ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205), with algorithm agility. Actual PQC implementation, hybrid interoperability and real-device qualification are NOT ESTABLISHED.
 
 ## Pactbraid — mathematical research
 
@@ -56,7 +58,7 @@ See [mathematical evidence](EVIDENCE.md), [exact statements](STATEMENTS.md), [Ag
 
 ## Where things stand
 
-Isolation Creation has a private macOS practice candidate; the roadmap describes 106 planned packs with 18 standalone civilian candidates. The current recorded P18-R2 producer evidence is 343 checks, with 45 independently assessed model/backend checks and six static checks. All 21 native graphical workflow checks are still NOT_RUN. No production qualification or release date is claimed. There is no application binary, application source, private data, credential or deployment configuration in this repository.
+Isolation Creation has a private macOS practice candidate; the roadmap describes 106 planned packs with 18 standalone civilian candidates. The current recorded P18-R2 producer evidence is 343 checks, with 45 independently assessed model/backend checks and six static checks. All 21 native graphical workflow checks are still NOT_RUN. No production qualification or release date is claimed. There is no application binary, complete application source, private data, credential or deployment configuration in this repository. The public pre-release is a review-only, nonbuildable source subset (18/30 original pinned inputs, all 12 resource inputs omitted) and seven static adapted civilian UX illustrations, not actual app screenshots. No app binary or executable deployment is provided. Actual native GUI remains NOT_RUN (21 checks); private model/backend and static checks are not GUI tests. Review comments only for rights-limited previews pending license confirmation; do not adapt or redistribute those preview records. See [Preview file guide](PREVIEW-FILE-GUIDE.md). The documented current app candidate is private macOS Apple Silicon; affordable cross-platform computing remains a design goal.
 
 ## Review the mathematics
 
@@ -75,12 +77,12 @@ An intentionally false natural-number equation should fail:
 printf '%s\n' 'import Lean' 'example : (1 : Nat) = 2 := by decide' | lean --stdin
 ```
 
-The [Agda guide](AGDA.md) gives corresponding version-pinned checks. Independent human review is still pending. Evidence is specific to the mathematical statements, not to app functionality or real-world claims.
+The [Agda guide](AGDA.md) gives corresponding version-pinned checks. Separately, the custodian ran native non-hermetic Agda 2.9.0 / standard library 2.4.1 on fresh exact source and library trees: all 26 mapped counterparts accepted (exit 0); intentional false control rejected (exit 42, UnequalTerms). Interfaces were confined to scratch trees; the default tool-data directory was used. See [Agda local replay receipt](AGDA-REPLAY-RECEIPT.md). The mapping is not formal cross-language equivalence or independent human statement-equivalence review; external six-kernel comparator and JavaScript results remain reported, not independently rerun. Independent qualified human review remains pending. Evidence is specific to the mathematical statements, not to app functionality or real-world claims.
 
 ## Contribute
 
-Start with the [public chat-first contribution workflow](https://isolation-creation-library.diib.chatgpt.site/#chat-contribute). Use your own AI account or a local model, choose a public contribution question, and keep the discussion tied to exact public evidence. You can learn and prepare a proposed contribution without accepting the authority of a founding station or obtaining access to a private workspace. Share only a screened, human-reviewed proposal through the appropriate repository issue or pull request; an AI review or suggestion is not approval to execute, merge, publish or release anything.
+Start with the [public chat-first contribution workflow](CONTRIBUTOR-CHAT-WORKFLOW.md), [copy-ready prompts](CONTRIBUTOR-CHAT-PROMPTS.md), [contributor skills](CONTRIBUTOR-SKILLS.md) and [public library](https://isolation-creation-library.diib.chatgpt.site/#chat-contribute). Use your own AI account or a local model, choose a public contribution question, and keep the discussion tied to exact public evidence. You can learn and prepare a proposed contribution without accepting the authority of a founding station or obtaining access to a private workspace. Share only a screened, human-reviewed proposal through the appropriate repository issue or pull request; an AI review or suggestion is not approval to execute, merge, publish or release anything.
 
 Read [our design philosophy](DESIGN-PHILOSOPHY.md) and [contribution guide](CONTRIBUTING.md). The project welcomes constructive criticism of its mathematical premises, accessible educational coverage, privacy and portability requirements, and reproducibility. Report what you actually verified, and what remains unknown. Help preserve the independence of the people using the tools.
 
-Original proof code: Apache-2.0. Original documentation: CC BY-SA 4.0. See [provenance and attribution](PROVENANCE-AND-LICENSE.md). External tools and libraries are not redistributed.
+Original proof code: Apache-2.0. Original documentation: CC BY-SA 4.0. See [provenance and attribution](PROVENANCE-AND-LICENSE.md). These research licenses do not extend to the review-only source/UX or rights-limited knowledge preview records; their existing comments-only notices govern pending license confirmation. External tools and libraries are not redistributed.

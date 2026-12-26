@@ -42,4 +42,6 @@ Source filenames are preserved in a flat inventory; original proof bytes are unc
 
 Excluded: separately supplied external checker script and replay archive, absent explicit third-party release provenance; finite arithmetic-check source not confirmed as a retained releaseable artifact; separate proposed lemma and raw historical logs; third-party source/binaries/dependencies; actual protocol or application implementation, private data/paths, credentials, operational tooling or live authority. No internal audit packet is included.
 
+The separate [P18-R2 source and UX public review pre-release](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p18-r2-source-preview) and rights-limited knowledge preview are for public review comments only pending their existing license confirmation. They are not covered by the original proof/documentation licenses merely because they are linked here; no new license terms or redistribution rights are granted. The preview contains no complete buildable private app or app binary.
+
 This is a mathematical research release only. No binding governance, current authority, recovery, security, availability, consensus or production application qualification is claimed. Independent human research review is not sent.
