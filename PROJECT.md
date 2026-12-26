@@ -32,6 +32,12 @@ A beginner who wants a useful offline study and knowledge companion. A learner w
 
 Start with one computer. Expand only when it is useful and qualified. Beginner success, expert depth, clear evidence, and the simplest adequate design are the governing product philosophy.
 
+## A personally owned cloud
+
+Start with one ordinary, affordable computer and a local knowledge library. Keep information in portable formats, understand your storage and backups, and practice recovery using invented examples. Longer term, households and independent communities may choose to own and maintain computing services, use well-reviewed open standards, and add capabilities only after separate functionality, privacy and safety qualification.
+
+Personal ownership does not require membership in a founding federation or connection to a founding station. Each independently operated community decides whether to stay local, remain independent, fork, or voluntarily establish a trust relationship. Sharing or connected services require their own explicit user choice and qualified safeguards. See [Own your cloud](https://isolation-creation-library.diib.chatgpt.site/OWN-YOUR-CLOUD.md) and [the independent Trust Core builder guide](https://isolation-creation-library.diib.chatgpt.site/TRUST-CORE-BUILDER.md); both describe an ambition and a learning/review path, not released infrastructure.
+
 ## What actually exists now?
 
 - 106 planned packs; 18 civilian standalone candidates, not 106 working features.
@@ -48,6 +54,8 @@ Pactbraid is the project’s mathematical inquiry into accountable shared decisi
 The public Lean and Agda material contains 26 corresponding narrow natural-number propositions, with three families of claims: threshold/count mathematics, allocation identities, and abstract conservation of a non-monetary quantity. [Evidence](EVIDENCE.md) documents the exact scope. These cannot, by themselves, prove historical completeness, freshness, binding consensus, software security, identity, recovery authority, or production behavior.
 
 ## How to help
+
+Begin at the [public chat-first contribution workflow](https://isolation-creation-library.diib.chatgpt.site/#chat-contribute). Use the public project material with your own AI account or local model, choose one useful proposed improvement, document its source and exact revision, and distinguish idea, observation, and test evidence. Submit only screened, human-reviewed proposals through the repository's normal issue or pull request route. Review and integration remain separate; do not send private workspaces, personal records, or live operational details.
 
 Critique the mathematical premises and research questions, identify omissions and prior literature, and suggest accessible educational and recovery requirements. Be explicit about what has and has not been tested. Independent human review is welcome and remains pending. Do not share private information or credentials in contributions.
 
