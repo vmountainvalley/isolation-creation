@@ -62,3 +62,7 @@ Begin at the [public chat-first contribution workflow](CONTRIBUTOR-CHAT-WORKFLOW
 Critique the mathematical premises and research questions, identify omissions and prior literature, and suggest accessible educational and recovery requirements. Be explicit about what has and has not been tested. Independent human review is welcome and remains pending. Do not share private information or credentials in contributions.
 
 Original source code published here: Apache-2.0. Original documentation: CC BY-SA 4.0. See [licensing and provenance](PROVENANCE-AND-LICENSE.md).
+
+## Civilian learning and verification lab
+
+See [Lab design](LAB.md) for planned hardware roles, conceptual networking education, isolated synthetic interoperability checks and the evidence required before qualification.
