@@ -1,46 +1,54 @@
-# Isolation Creation — project overview
+# Isolation Creation — purpose, scope and ambition
 
-**Research repository only — no application source or public application release.**
+**An open-source civilian learning and resilience project, not a claim of a completed product.**
 
-## Purpose
+## Why build it?
 
-Isolation Creation is an offline-first civilian learning and personal knowledge project. Its long-term goal is to help people learn practical and technical skills, maintain personal libraries and notes, understand how to build and repair useful things, and preserve educational and recovery reference material when an internet connection is unavailable or unreliable. A person should be able to begin with one computer, and independently organized communities should be able to learn from each other while retaining their autonomy.
+Modern computing depends on online services, remote accounts, continuous connectivity, and complex systems that few people understand in full. Those services can be useful, but people should also have a credible path to learning, building and maintaining technology on their own terms.
 
-The project emphasizes useful local tools, beginner-friendly learning, clear distinctions between practice exercises and real capabilities, and privacy-conscious handling of personal material. It is not a promise that a single computer can replace an industrial supply chain, professional expertise, or emergency services.
+Isolation Creation seeks to combine an offline-first technical university, a personal knowledge library, and practical software creation and recovery tools in a local-first application. The goal is to give individuals and independently organized communities more practical knowledge and autonomy, whether they have excellent internet service, intermittent connections, or none at all.
 
-## What exists today
+One computer cannot reproduce an industrial supply chain, every professional discipline, physical infrastructure, or emergency services. The ambition is to preserve and grow useful human capability, not promise technological self-sufficiency from a single device.
 
-The current development effort has one private macOS practice candidate. Its roadmap lists 106 planned packs and 18 candidate modules. These are planning and candidate counts, not 106 live, enabled, verified or released capabilities.
+## A progressive product
 
-For the current P18-R2 candidate, the recorded evidence reports 343 producer checks, 45 independently assessed model/backend checks, and six static checks. All 21 graphical user-interface workflows remain NOT_RUN. These figures describe the stated evidence scopes only; they do not certify user workflows, real personal data handling, deployment or production security. The application is not publicly released and the public application-release gate remains held.
+The roadmap describes 106 optional capability packs. A pack is intended to be a coherent area of learning, tools or reference material, built over shared application foundations rather than a separate application. Start with basic capabilities; add things when the user, hardware, evidence and consent are ready.
 
-This repository contains only the Pactbraid mathematical research release. No Isolation Creation application source, compiled app, local AI service, deployment configuration, credentials or operational integrations are included.
+| Area | Long-term ambition |
+|---|---|
+| Education and knowledge | Structured lessons, reference libraries, search, practical exercises and source attribution, usable offline where content rights allow. |
+| Personal knowledge | Notebooks, reading lists, organization, accessible help, export and recovery; user control over personal data. |
+| Software creation | Learn to build, understand, test and maintain software using guided workflows and optional local computing resources. |
+| Computing and infrastructure | Help people learn and operate their own computing and services responsibly, from one machine toward independently organized communities; advanced capabilities require separate qualification. |
+| Collaboration | Voluntary, consent-based sharing and discovery among autonomous communities, without forcing federation membership or dependence on a central authority. |
+| Trust and continuity | Clear provenance, permissions, privacy, portable recovery, and transparent limits. See [Trust Core](TRUST-CORE.md). |
+| Shared decision research | Understand exactly what mathematical and historical evidence can support. See [Pactbraid](REVIEW.md). |
 
-## Pactbraid's relationship to Isolation Creation
+This roadmap is aspirational. Capability availability, functionality, rights, native qualification and release eligibility are separate. Nothing in a future pack gives it automatic permission to access data, connect to services, change group authority or make decisions for people.
 
-Pactbraid studies mathematical and conceptual questions about historical evidence, counting and accountability for shared decisions. Independently organized communities may find informational decision records helpful, but the current V1 policy remains advisory-only. No live community, binding voting authority, real transactions or automatic changes to rights, membership, rates or funds are implemented or qualified by this repository.
+## Who is it for?
 
-The three included Lean modules establish narrow arithmetic results under stated premises. See [the research README](README.md), [evidence summary](EVIDENCE.md), [academic questions](REVIEW.md) and [exact statement companion](STATEMENTS.md). The research does not establish that an observer possesses complete or current history, that actual signers behave correctly, or that any production consensus or security guarantee holds.
+A beginner who wants a useful offline study and knowledge companion. A learner who wants to understand technology rather than memorize instructions. An experienced practitioner who wants to maintain a personal local infrastructure and portable knowledge base. A community that wants to preserve useful resources and cooperate voluntarily while retaining its independence.
 
-## Benign development goals
+Start with one computer. Expand only when it is useful and qualified. Beginner success, expert depth, clear evidence, and the simplest adequate design are the governing product philosophy.
 
-1. Useful offline reference and learning workflows: searchable, inspectable materials with clear source and rights information.
-2. Personal knowledge tools: understandable organization, notes and export/recovery formats that preserve user choice and data boundaries.
-3. Guided practice: beginner-friendly exercises and transparent limitations, without labeling demonstrations as production-qualified features.
-4. Reproducible quality: measured build and workflow evidence, explicit unknowns and independent review rather than inflated capability claims.
-5. Shared-decision research: refine the mathematical questions and examine conditional guarantees without assigning automatic binding authority.
+## What actually exists now?
 
-These are goals, not a commitment to current functionality, dates or performance.
+- 106 planned packs; 18 civilian standalone candidates, not 106 working features.
+- Private macOS practice candidate P18-R2: 343 producer checks, 45 independently assessed source-equivalent model/backend checks and six static checks. 21 native GUI workflows remain NOT_RUN.
+- The current private practice preview does not encrypt notebooks: use invented practice data only.
+- This public repository is mathematical research and project documentation. It is not a public application release. No binding voting, actual consensus, connected service, executable deployment workflow or real financial system is qualified.
 
-## How others can help
+The public-release and binding-governance holds remain. No production claim follows from a mathematical check, source-level test or design drawing.
 
-- Critique the exact arithmetic statements and the assumptions in the academic note. Identify where conclusions are unsupported or already addressed in published research.
-- Propose accessible educational topics, beginner-friendly help and appropriate licensing/provenance references.
-- Suggest questions or test expectations for privacy, usability, local data portability and recovery. Distinguish conceptual requirements from actual verification.
-- Be explicit about evidence, open questions, and limitations; do not report synthetic or incomplete tests as production success.
+## How Pactbraid fits
 
-Please do not disclose personal information, private documents, credentials, or customer data in research contributions. This research material is open for critique, not an instruction to enable services or deploy security-sensitive features.
+Pactbraid is the project’s mathematical inquiry into accountable shared decisions: what can be supported by numerical thresholds and surviving records, and what cannot be established without further assumptions and evidence. Its current role is research and advisory-only V1, not an actual decision-making authority or a transaction system.
 
-## Licensing and status
+The public Lean and Agda material contains 26 corresponding narrow natural-number propositions, with three families of claims: threshold/count mathematics, allocation identities, and abstract conservation of a non-monetary quantity. [Evidence](EVIDENCE.md) documents the exact scope. These cannot, by themselves, prove historical completeness, freshness, binding consensus, software security, identity, recovery authority, or production behavior.
 
-Original research documentation is CC BY-SA 4.0 International; the original mathematical proof code is Apache-2.0. See [file-specific scope and attribution](PROVENANCE-AND-LICENSE.md). Independent human research review remains pending and has not been sent; the application release and binding governance remain held.
+## How to help
+
+Critique the mathematical premises and research questions, identify omissions and prior literature, and suggest accessible educational and recovery requirements. Be explicit about what has and has not been tested. Independent human review is welcome and remains pending. Do not share private information or credentials in contributions.
+
+Original source code published here: Apache-2.0. Original documentation: CC BY-SA 4.0. See [licensing and provenance](PROVENANCE-AND-LICENSE.md).

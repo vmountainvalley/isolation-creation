@@ -1,6 +1,6 @@
 # Evidence scope
 
-This candidate reproduces only the frozen project-owned mathematical source. No new proof, build, runtime, or network execution occurred while assembling it.
+This release preserves the frozen original mathematical proof sources and adds the actual December 26 native Agda replay evidence. It is not a product build or runtime test.
 
 | Evidence | Status and limit |
 |---|---|
@@ -9,7 +9,8 @@ This candidate reproduces only the frozen project-owned mathematical source. No 
 | External replay ZIP | SHA-256 `6d03551e128faa2085738188632f67abe9bcefb5955d5bfcc800e5b48cd59c3a`, 22 files plus five directory entries, 21/21 manifested file hashes and CRC verified. Not included. |
 | Z3 checker | Fresh independent execution of the same inspected math-only checker SHA-256 `a868d0580d7b71fcbc7c272950574b7deb5624b56e8dc33472eed7fd794f7539` with official pinned Z3 5.5.0 returned exit 0, 26 coverage rows. Includes checks of premises, step/base and derived rows; not a separate full induction or independent transcription. Script excluded pending explicit release rights. |
 | Finite rational-ceiling check | Independently authored bounded check: 482,403 comparisons; zero observed violations. Exact retained releaseable source not confirmed, so not included. This is not an unbounded theorem or runtime qualification. |
-| Agda, multiple kernels, comparator, JavaScript | Prior external machine evidence reported; not independently rerun. Historical reported Agda 2.9.0/stdlib 2.4.1. Original map references 26 corresponding statements, but formal cross-language equivalence and independent human review remain unestablished. |
+| Agda | Fresh native Agda 2.9.0/stdlib 2.4.1: all 26 mapped counterparts checked, exit 0; false control rejected exit 42 with UnequalTerms. Scratch source/library had no pre-existing interfaces; generated caches permitted and existing default Agda tool-data directory used. [Exact scope and receipt](AGDA.md). |
+| Multiple Lean kernels, comparator, JavaScript | Prior external machine evidence reported; not independently rerun. Formal cross-language equivalence and independent human review remain unestablished. |
 
 The original numeric overlap proofs assume the premises of the stated inequalities. A separately proposed roster-set lemma was not in the frozen 26 and is deliberately excluded. Toy accounting models an abstract non-monetary relation with already-admitted movements and does not establish actual authorization, receipts, contracts or transaction order.
 

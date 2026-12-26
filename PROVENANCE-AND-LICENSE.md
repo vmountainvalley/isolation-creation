@@ -1,6 +1,6 @@
 # Attribution, provenance and licensing
 
-Copyright (c) 2026 Pactbraid contributors, repository custodian: **vmountainvalley**. This project is AI-assisted; no independent human authorship, academic review or endorsement is implied. The intended public repository is https://github.com/vmountainvalley/isolation-creation. This file describes the owner's approved release terms, not a claim that publication has already occurred.
+Copyright (c) 2026 Pactbraid contributors, repository custodian: **vmountainvalley**. This project is AI-assisted; no independent human authorship, academic review or endorsement is implied. The public research repository is https://github.com/vmountainvalley/isolation-creation. This file describes the owner's approved release terms. The mathematical research initial commit is public.
 
 ## File-by-file license scope
 
@@ -9,6 +9,9 @@ Copyright (c) 2026 Pactbraid contributors, repository custodian: **vmountainvall
 | Thresholds.lean | Apache-2.0 |
 | Allocation.lean | Apache-2.0 |
 | ToyAccounting.lean | Apache-2.0 |
+| Original Agda .agda proof sources (11 files) | Apache-2.0 |
+| AGDA-STATEMENT-MAP.tsv, AGDA.md and AGDA-REPLAY-RECEIPT.md | CC BY-SA 4.0 International for original explanatory text and mapping; original proof excerpts remain Apache-2.0 |
+| TRUST-CORE.md, TECH-STACK.md, ROADMAP.md, IMPLEMENTATION-PLAN.md, STATUS.md, DESIGN-PHILOSOPHY.md, CONTRIBUTING.md | CC BY-SA 4.0 International |
 | README.md | CC BY-SA 4.0 International; embedded example commands are incidental math-verification examples under Apache-2.0 |
 | REVIEW.md | CC BY-SA 4.0 International |
 | PROJECT.md | CC BY-SA 4.0 International |
@@ -35,7 +38,7 @@ The three project-owned mathematical source files were extracted byte-for-byte f
 | Allocation.lean | 620455031904b2d30ad8957dd1e713000f282bdff5fd2b0c0c44860cc0488b98 |
 | ToyAccounting.lean | c62356863bd60e1115c3b06a3569089b1f2aae7d87c7256642792c8d6a696fe5 |
 
-Source filenames are preserved in a flat inventory; original proof bytes are unchanged. Lean is an external tool and not redistributed here. The frozen arithmetic source archive is not bundled. No third-party standard-library implementation, runtime, dependency or other third-party source is redistributed. The exact 26 original mathematical statement headers and supporting abstract definitions are reproduced in STATEMENTS.md; proof bodies remain only in their original three files.
+Source filenames are preserved in a flat inventory; original proof bytes are unchanged. Lean is an external tool and not redistributed here. The frozen arithmetic source archive is not bundled. The 11 original Agda source files were copied byte-for-byte from the separately authored mathematical evidence ZIP SHA-256 3adadb77745603d10a53e118ab16658e4c86226d9ddc53b4d73c5a3ebb84f7c0. Imported Agda standard-library source and executables are not bundled; their separate upstream license applies to them. Original Agda source identities appear in AGDA-REPLAY-RECEIPT.md. No third-party standard-library implementation, runtime, dependency or other third-party source is redistributed. The exact 26 original mathematical statement headers and supporting abstract definitions are reproduced in STATEMENTS.md; proof bodies remain only in their original three files.
 
 Excluded: separately supplied external checker script and replay archive, absent explicit third-party release provenance; finite arithmetic-check source not confirmed as a retained releaseable artifact; separate proposed lemma and raw historical logs; third-party source/binaries/dependencies; actual protocol or application implementation, private data/paths, credentials, operational tooling or live authority. No internal audit packet is included.
 

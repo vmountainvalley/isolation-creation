@@ -1,29 +1,49 @@
-# Advisory-only V1 — not qualified for binding governance or a production protocol
+# Isolation Creation
 
-## Isolation Creation — Pactbraid mathematical research release
-This Isolation Creation research repository is prepared to contain only the Pactbraid mathematical research record. It includes no Isolation Creation application source or application release. It contains a narrow, abstract mathematical research record. It does not implement a protocol, consensus, governance, money handling, security, device identity, networking or an application. The owner has approved these mathematical research materials for the intended public repository vmountainvalley/isolation-creation under the file-specific terms below. Preparation does not mean the repository or package has already been published.
+*… just in case.*
 
-Pactbraid is a proposed research topic concerning record history, counting and shared decision accountability for independent communities. The related civilian application's current boundary is advisory-only informational decisions, without automatic effects on rights, membership, rates, funds or transactions. This package is not a tool for those decisions.
+**A technical university, personal knowledge library, and software-building environment you can carry on your own computer.**
 
-## Proposed purpose and contribution
-The research asks how independently organized civilian communities could keep understandable records of shared discussions and decisions when connectivity, device availability and historical evidence are imperfect. Its broader purpose is to study which mathematical claims remain valid under clearly stated assumptions and which observations are insufficient to establish current history or authority.
+What happens when the internet is unavailable, subscriptions stop working, a cloud provider disappears, or a community wants to manage its own technology? Isolation Creation is a civilian, open-source project exploring what a person or an independent community could still learn, build, repair, preserve, and share.
 
-Within Isolation Creation, Pactbraid is a proposed research direction for accountability and informational shared decisions. The current V1 scope is advisory-only. The intended benefit is greater clarity about preferences, disagreement and uncertainty while respecting communities' autonomy. These are proposed benefits, not demonstrated protocol guarantees.
+The ambition is not another online service. It is to make lasting technical capability accessible to people who are not experts, while giving experienced operators a deeper path as their resources and knowledge grow.
 
-What the project is doing now: making this narrowly scoped mathematical research available for open review at the intended owner-approved GitHub destination; inviting critique of the exact arithmetic statements, assumptions, and evidence; and treating unresolved questions about historical completeness, currentness and authority as research rather than implemented governance. Future independent contributors should examine the exact premises, reproduce the mathematical checks in their own trusted environments, and distinguish conditional mathematical statements from product behavior. No claim of novelty, production readiness, or binding consensus is made.
+## The vision
 
-## What is included
-- `PROJECT.md`: broader Isolation Creation civilian project purpose, current practice-candidate limits and contribution goals; no application source.
-- Three byte-identical original Lean arithmetic modules, containing 26 statements and proofs: 11 threshold/count inequalities, nine allocation/partition identities, and six abstract non-monetary fixed-pool conservation results.
-- `REVIEW.md`: conceptual review note with C1–C3 and three academic research questions. Draft only, not sent.
-- `STATEMENTS.md`: exact 26 original mathematical statement headers, abstract definitions and historical cross-language correspondence, with proof bodies omitted in that companion.
-- `EVIDENCE.md`: scope-specific historical and independently replayed mathematics.
-- `PROVENANCE-AND-LICENSE.md`: source attribution, exact source hashes, approved file-specific licenses and exclusions.
-- `LICENSE-APACHE-2.0.txt` and `LICENSE-CC-BY-SA-4.0.txt`: full canonical license texts.
-- `SHA256SUMS`: candidate member digests; does not represent a digital signature.
+- **Learn:** a searchable, offline-first technical university, from beginner lessons to substantial reference libraries.
+- **Create and repair:** personal notebooks, guided projects, practice environments, and software-building tools that help people understand and maintain technology rather than merely consume it.
+- **Own your information:** local-first personal files, portable formats, intentional sharing, and understandable recovery options.
+- **Grow from one computer:** optional capabilities scale with computing resources, experience and real-world needs. A person should not need to manage every system on day one.
+- **Cooperate freely:** independently organized communities can learn from each other and, where safely qualified, choose to establish trust and share resources. No community must depend on the founding community, accept its authority, or connect to a central service.
 
-## Reproduce only the mathematics
-Use an already available trusted Lean 4.37.1 environment (the historical/current independently observed version). From the root of this candidate, these commands are mathematical checks only. No dependency download, package installation, runtime service, network activity or application execution is required or authorized by this README.
+The complete roadmap currently describes 106 proposed capability packs. It is a roadmap, not a catalog of working production features. See [the full project vision and scope](PROJECT.md), [106-pack roadmap](ROADMAP.md), [technology stack](TECH-STACK.md), [implementation plan](IMPLEMENTATION-PLAN.md), and [current progress](STATUS.md).
+
+## Trust Core — the foundation
+
+Trust Core is the proposed common foundation for Isolation Creation. Its purpose is to keep personal information, software provenance, device identity, permissions, and shared authority distinct, so that trusting one thing does not automatically mean trusting everything.
+
+The design goals are understandable local data custody, independently checkable origins of software and educational materials, explicit permissions, reversible trust relationships and dependable recovery. Trust Core is not independently qualified; the private practice preview does not currently encrypt notebook contents. Read [Trust Core and its boundaries](TRUST-CORE.md).
+
+## Pactbraid — mathematical research
+
+Pactbraid is the research into accountable shared decisions when devices, connections, or historical information are unreliable. The first step is to make its narrow mathematical foundations open to review, and be honest about what they cannot prove.
+
+This public repository contains:
+- 26 original arithmetic statements and Lean proofs in three modules: threshold mathematics, allocation and abstract non-monetary conservation.
+- The separate Agda counterparts, statement mapping and replay instructions.
+- Research questions, evidence, limitations, project scope and licensing.
+
+See [mathematical evidence](EVIDENCE.md), [exact statements](STATEMENTS.md), [Agda verification](AGDA.md) and [academic review questions](REVIEW.md).
+
+**Advisory-only V1.** These proofs are not a production protocol and do not establish binding voting, consensus, current authority, complete history, security or real transaction correctness. Shared decisions are intended to remain informational; the public app and binding governance are not released.
+
+## Where things stand
+
+Isolation Creation has a private macOS practice candidate; the roadmap describes 106 planned packs with 18 standalone civilian candidates. The current recorded P18-R2 producer evidence is 343 checks, with 45 independently assessed model/backend checks and six static checks. All 21 native graphical workflow checks are still NOT_RUN. No production qualification or release date is claimed. There is no application binary, application source, private data, credential or deployment configuration in this repository.
+
+## Review the mathematics
+
+With trusted Lean 4.37.1 already installed, check the three original modules from the repository root:
 
 ```sh
 lean --version
@@ -32,19 +52,16 @@ lean Allocation.lean
 lean ToyAccounting.lean
 ```
 
-Expected: all three modules accept and print their original mathematical axiom summaries. A deliberately false natural-number equation should fail. The following candidate negative control is expected to exit nonzero; it is an illustrative reproduction command, not a byte-for-byte claim about the earlier false-check input.
+An intentionally false natural-number equation should fail:
 
 ```sh
 printf '%s\n' 'import Lean' 'example : (1 : Nat) = 2 := by decide' | lean --stdin
 ```
 
-These commands were not run while assembling this release candidate. They do not perform an independent cross-language proof or a product test. The external Z3 and other checker materials are not bundled because their release provenance/licensing is unresolved; their narrow reported and locally replayed numerical results are recorded separately.
+The [Agda guide](AGDA.md) gives corresponding version-pinned checks. Independent human review is still pending. Evidence is specific to the mathematical statements, not to app functionality or real-world claims.
 
-## Licensing
+## Contribute
 
-Original mathematical proof code is Apache-2.0. Original research documentation is CC BY-SA 4.0 International. The statement companion contains excerpts of Apache-licensed proof source; its prose and arrangement are CC BY-SA 4.0. See the file-by-file scope, attribution and canonical texts in PROVENANCE-AND-LICENSE.md. Third-party rights are not granted.
+Read [our design philosophy](DESIGN-PHILOSOPHY.md) and [contribution guide](CONTRIBUTING.md). The project welcomes constructive criticism of its mathematical premises, accessible educational coverage, privacy and portability requirements, and reproducibility. Report what you actually verified, and what remains unknown. Help preserve the independence of the people using the tools.
 
-## Read the limitations
-26 accepted arithmetic obligations and finite arithmetic checks are not evidence of a qualified consensus, current decision authority, historical completeness, signer behavior, actual transaction order, recovery authority, privacy, security, availability, or runtime integer equivalence. Independent human review remains pending and not sent. No public or binding qualification is claimed.
-
-Read `EVIDENCE.md`, `REVIEW.md`, and `PROVENANCE-AND-LICENSE.md` before distributing.
+Original proof code: Apache-2.0. Original documentation: CC BY-SA 4.0. See [provenance and attribution](PROVENANCE-AND-LICENSE.md). External tools and libraries are not redistributed.
