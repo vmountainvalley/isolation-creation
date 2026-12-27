@@ -1,6 +1,8 @@
 # Isolation Creation
 
-*… just in case.*
+**Designed with Mars in mind. Built for Earth, just in case.**
+
+Mars is a thought experiment about resilient learning, repair and independent computing without dependable connectivity. Isolation Creation is civilian software for Earth; no spaceflight, off-world deployment or safety-critical qualification is claimed.
 
 **You can read our guides and research now. There is no app to download.** The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is incomplete and for reading and comments only, not an installable application.
 
@@ -34,15 +36,15 @@ A personal cloud is an ambition here: services and data under your own administr
 
 Trust Core is the proposed common foundation for Isolation Creation. Its purpose is to keep personal information, software provenance, device identity, permissions, and shared authority distinct, so that trusting one thing does not automatically mean trusting everything.
 
-The design goals are understandable local data custody, independently checkable origins of software and educational materials, explicit permissions, reversible trust relationships and dependable recovery. Trust Core is not independently qualified; the private practice preview does not currently encrypt notebook contents. Read [Trust Core and its boundaries](TRUST-CORE.md).
+The design goals are understandable local data custody, independently checkable origins of software and educational materials, explicit permissions, reversible trust relationships and dependable recovery. A planned PKI-centered design lets individuals and independent federations control their own trust roots; no compulsory shared authority. Trust Core is not independently qualified; the private practice preview does not currently encrypt notebook contents. Read [Trust Core and its boundaries](TRUST-CORE.md).
 
 Trust Core is intended to be independently understandable and buildable from established standards, rather than requiring the project owner's infrastructure to work. A builder should be able to identify what evidence supports each narrowly scoped trust decision and when evidence is missing. See the [independent Trust Core builder guide](TRUST-CORE-BUILDER.md) for a conceptual architecture and review path; no production trust authority or working independent implementation is claimed.
 
-**Post-quantum migration is a design requirement.** Evaluate standardized NIST ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205), with algorithm agility. Actual PQC implementation, hybrid interoperability and real-device qualification are NOT ESTABLISHED.
+**Post-quantum migration is a design requirement.** Evaluate standardized NIST ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205), with algorithm agility. Actual PQC implementation, hybrid interoperability and real-device qualification are NOT ESTABLISHED. Zero-trust network access (ZTNA) and microsegmentation are planned design concepts, not implemented or qualified capabilities.
 
 ## Pactbraid — mathematical research
 
-Pactbraid is the research into accountable shared decisions when devices, connections, or historical information are unreliable. The first step is to make its narrow mathematical foundations open to review, and be honest about what they cannot prove.
+Pactbraid is the research into accountable shared decisions when devices, connections, or historical information are unreliable. Pactbraid is research into local accounting and advisory coordination; mathematical results are narrow and do not establish distributed consensus, shared spendable balances or binding governance. The first step is to make its narrow mathematical foundations open to review, and be honest about what they cannot prove.
 
 This public repository contains:
 - 26 original arithmetic statements and Lean proofs in three modules: threshold mathematics, allocation and abstract non-monetary conservation.
@@ -64,7 +66,7 @@ These two editions contain structured data files for tools and reviewers, not fo
 
 ## Where things stand
 
-**There is no app to download.** P24 is the current private macOS practice candidate. The [canonical development status](STATUS.md) records current and historical evidence.
+**There is no app to download.** P24 is the last private macOS practice candidate with actual native GUI evidence. P26 is a newer integrated source-only candidate; native build and GUI testing have not run, and no earlier evidence transfers to it. The [canonical development status](STATUS.md) records current and historical evidence.
 
 | What was checked | P24 result |
 |---|---|
@@ -74,7 +76,7 @@ These two editions contain structured data files for tools and reviewers, not fo
 | Actual native graphical workflows | Narrow Settings/Home smoke 1/1 passed; separate Library navigation smoke failed (detail did not open); 0 of 21 full formal workflows qualified; qualification held |
 | Qualified roadmap packs | 0 of 106 |
 
-These checks do not establish that the screens work or replace independent human review. The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is a nonbuildable subset: 18 of 30 input pins, all 12 resources withheld, no app binary. Read and comment only pending source license confirmation. Earlier revisions and exact evidence are retained in [preview history](PREVIEW-FILE-GUIDE.md) and [status](STATUS.md). The seven UX drawings are historical static adaptations, not screenshots. A private UX successor P25-R2 has a staged source correction with static evidence only; native testing has not run and no successor has been qualified or promoted. Existing GUI, rights and review limits remain. No production qualification. See [civilian learning and verification lab](LAB.md) and [CI and QA troubleshooting](CI-QA-TROUBLESHOOTING.md).
+These checks do not establish that the screens work or replace independent human review. The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is a nonbuildable subset: 18 of 30 input pins, all 12 resources withheld, no app binary. Read and comment only pending source license confirmation. Earlier revisions and exact evidence are retained in [preview history](PREVIEW-FILE-GUIDE.md) and [status](STATUS.md). The seven UX drawings are historical static adaptations, not screenshots. P25-R2 has a staged source correction with static evidence only. Newer integrated P26 remains source-only; native testing has not run and no successor has been qualified or promoted. Existing GUI, rights and review limits remain. No production qualification. See [civilian learning and verification lab](LAB.md) and [CI and QA troubleshooting](CI-QA-TROUBLESHOOTING.md).
 
 ## Review the mathematics
 
