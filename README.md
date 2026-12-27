@@ -4,6 +4,8 @@
 
 **You can read our guides and research now. There is no app to download.** The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is incomplete and for reading and comments only, not an installable application.
 
+**New source review:** [P26 civilian practice modules](P26-CIVILIAN-SOURCE-PREVIEW.md) (Wi-Fi education, recovery practice, fictional device practice and privacy learning). Read the exact screened source and static evidence; not an installable app, and native/GUI qualification remains pending. [Original review ZIP](Isolation-Creation-P26-Civilian-Source-Preview.zip).
+
 Start here: [what each frozen research file does](FILE-GUIDE.md). Want to contribute? Try one beginner-sized [starter task (issue #1)](https://github.com/vmountainvalley/isolation-creation/issues/1).
 
 **Our goal is a technical university, personal knowledge library, and software-building environment you can carry on your own computer.**
