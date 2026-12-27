@@ -72,7 +72,7 @@ These two editions contain structured data files for tools and reviewers, not fo
 | Actual native graphical workflows | 0 of 21 run; NOT_RUN |
 | Qualified roadmap packs | 0 of 106 |
 
-These checks do not establish that the screens work or replace independent human review. The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is a nonbuildable subset: 18 of 30 input pins, all 12 resources withheld, no app binary. Read and comment only pending source license confirmation. Earlier revisions and exact evidence are retained in [preview history](PREVIEW-FILE-GUIDE.md) and [status](STATUS.md). The seven UX drawings are historical static adaptations, not screenshots. Source-only work is paused pending GUI, rights and review gates; no production qualification. See [civilian learning and verification lab](LAB.md).
+These checks do not establish that the screens work or replace independent human review. The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is a nonbuildable subset: 18 of 30 input pins, all 12 resources withheld, no app binary. Read and comment only pending source license confirmation. Earlier revisions and exact evidence are retained in [preview history](PREVIEW-FILE-GUIDE.md) and [status](STATUS.md). The seven UX drawings are historical static adaptations, not screenshots. Source-only work is paused pending GUI, rights and review gates; no production qualification. See [civilian learning and verification lab](LAB.md) and [CI and QA troubleshooting](CI-QA-TROUBLESHOOTING.md).
 
 ## Review the mathematics
 

@@ -1,6 +1,6 @@
 # Source and civilian UX review selections
 
-These source previews are for reading and comments only, pending confirmation of applicable licensing. You cannot build or run them as an app. P24 is current; all earlier versions and their checks are historical. Separate AI-agent reviews and static checks are not independent human review or native GUI evidence.
+These source previews are for reading and comments only, pending confirmation of applicable licensing. You cannot build or run them as an app. P24 is current; all earlier versions and their checks are historical. Separate AI-agent reviews and static checks are not independent human review or native GUI evidence. Learn how to distinguish results and troubleshoot an ordinary test in [CI and QA troubleshooting](CI-QA-TROUBLESHOOTING.md).
 
 ## Current P24 source review
 
