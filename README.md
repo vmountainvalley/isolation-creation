@@ -69,10 +69,10 @@ These two editions contain structured data files for tools and reviewers, not fo
 | Builder checks on app logic | 408 of 408 passed |
 | Separate AI-agent model/backend checks | 23 of 23 passed |
 | Separate static file checks | 7 of 7 passed |
-| Actual native graphical workflows | 0 of 21 run; NOT_RUN |
+| Actual native graphical workflows | Corrected narrow smoke 1/1 passed; 0 of 21 full formal workflows qualified; qualification held |
 | Qualified roadmap packs | 0 of 106 |
 
-These checks do not establish that the screens work or replace independent human review. The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is a nonbuildable subset: 18 of 30 input pins, all 12 resources withheld, no app binary. Read and comment only pending source license confirmation. Earlier revisions and exact evidence are retained in [preview history](PREVIEW-FILE-GUIDE.md) and [status](STATUS.md). The seven UX drawings are historical static adaptations, not screenshots. Source-only work is paused pending GUI, rights and review gates; no production qualification. See [civilian learning and verification lab](LAB.md) and [CI and QA troubleshooting](CI-QA-TROUBLESHOOTING.md).
+These checks do not establish that the screens work or replace independent human review. The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is a nonbuildable subset: 18 of 30 input pins, all 12 resources withheld, no app binary. Read and comment only pending source license confirmation. Earlier revisions and exact evidence are retained in [preview history](PREVIEW-FILE-GUIDE.md) and [status](STATUS.md). The seven UX drawings are historical static adaptations, not screenshots. A private UX successor is in development; no successor has been qualified or promoted. Existing GUI, rights and review limits remain. No production qualification. See [civilian learning and verification lab](LAB.md) and [CI and QA troubleshooting](CI-QA-TROUBLESHOOTING.md).
 
 ## Review the mathematics
 
