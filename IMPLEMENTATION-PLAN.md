@@ -19,6 +19,6 @@ Keep the frozen 26 Lean statements and the corresponding Agda counterparts repro
 
 ## Present progress
 
-The private P18-R2 practice candidate has reached the first stage of native build and independent source-equivalent model/backend evidence. Current GUI qualification is NOT_RUN. That is the next measurable product step, not a public release candidate acceptance.
+The current private practice candidate and its native build, separate model/backend and static checks are recorded in [STATUS.md](STATUS.md); P18-R2 is historical. Actual native GUI remains NOT_RUN. Native screen verification is the next measurable product step, not acceptance for public release.
 
 We value simple flows, one clear source of truth, exact evidence and accountable human decisions. Research results, practice fixtures and static prototypes must not be reported as production functionality.

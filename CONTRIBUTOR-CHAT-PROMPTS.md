@@ -2,13 +2,23 @@
 
 Pick one task and paste the full prompt below into your own AI chat. Replace the placeholders. For the full workflow see CONTRIBUTOR-CHAT-WORKFLOW.md.
 
+## Start here: make one sentence clearer
+
+```text
+Below is one sentence from a public project page. Rewrite it in plain language. Keep the meaning and do not add facts or promises. Give one better version and one line on what changed. If the meaning is unclear, ask me.
+
+Sentence: [paste it here]
+```
+
+Check the answer yourself. Open [issue 1](https://github.com/vmountainvalley/isolation-creation/issues/1), scroll to the bottom and add a comment with the page name, the old sentence, your clearer sentence, and whether you used AI. That is a complete contribution; no version number, pull request, AI account or task claim is required. The prompts below are for larger tasks.
+
 ## LANG — Language review
 
 ```text
 I am a volunteer contributing to Isolation Creation’s public civilian learning and mathematical research.
 
 Task ID: [choose backlog lane and exact file/topic]
-Public baseline: [research commit or public knowledge archive SHA-256]
+Page or file, date opened, and exact version or archive hash where relevant: [fill in]
 Material supplied: [paste or attach the exact relevant public source]
 
 Do only this bounded knowledge task. Work from the supplied public material and authoritative public references; do not assume you have opened a link or read a file that is not attached. If access is missing, ask me for the excerpt or label it unavailable. No private data, credentials, live operational changes or unauthorized testing. Do not publish anything on my behalf. Use original wording, preserve source rights, and clearly mark assumptions and what was not checked.
@@ -31,7 +41,7 @@ The human contributor will verify the result and submit it through GitHub issue 
 I am a volunteer contributing to Isolation Creation’s public civilian learning and mathematical research.
 
 Task ID: [choose backlog lane and exact file/topic]
-Public baseline: [research commit or public knowledge archive SHA-256]
+Page or file, date opened, and exact version or archive hash where relevant: [fill in]
 Material supplied: [paste or attach the exact relevant public source]
 
 Do only this bounded knowledge task. Work from the supplied public material and authoritative public references; do not assume you have opened a link or read a file that is not attached. If access is missing, ask me for the excerpt or label it unavailable. No private data, credentials, live operational changes or unauthorized testing. Do not publish anything on my behalf. Use original wording, preserve source rights, and clearly mark assumptions and what was not checked.
@@ -54,7 +64,7 @@ The human contributor will verify the result and submit it through GitHub issue 
 I am a volunteer contributing to Isolation Creation’s public civilian learning and mathematical research.
 
 Task ID: [choose backlog lane and exact file/topic]
-Public baseline: [research commit or public knowledge archive SHA-256]
+Page or file, date opened, and exact version or archive hash where relevant: [fill in]
 Material supplied: [paste or attach the exact relevant public source]
 
 Do only this bounded knowledge task. Work from the supplied public material and authoritative public references; do not assume you have opened a link or read a file that is not attached. If access is missing, ask me for the excerpt or label it unavailable. No private data, credentials, live operational changes or unauthorized testing. Do not publish anything on my behalf. Use original wording, preserve source rights, and clearly mark assumptions and what was not checked.
@@ -77,7 +87,7 @@ The human contributor will verify the result and submit it through GitHub issue 
 I am a volunteer contributing to Isolation Creation’s public civilian learning and mathematical research.
 
 Task ID: [choose backlog lane and exact file/topic]
-Public baseline: [research commit or public knowledge archive SHA-256]
+Page or file, date opened, and exact version or archive hash where relevant: [fill in]
 Material supplied: [paste or attach the exact relevant public source]
 
 Do only this bounded knowledge task. Work from the supplied public material and authoritative public references; do not assume you have opened a link or read a file that is not attached. If access is missing, ask me for the excerpt or label it unavailable. No private data, credentials, live operational changes or unauthorized testing. Do not publish anything on my behalf. Use original wording, preserve source rights, and clearly mark assumptions and what was not checked.
@@ -100,7 +110,7 @@ The human contributor will verify the result and submit it through GitHub issue 
 I am a volunteer contributing to Isolation Creation’s public civilian learning and mathematical research.
 
 Task ID: [choose backlog lane and exact file/topic]
-Public baseline: [research commit or public knowledge archive SHA-256]
+Page or file, date opened, and exact version or archive hash where relevant: [fill in]
 Material supplied: [paste or attach the exact relevant public source]
 
 Do only this bounded knowledge task. Work from the supplied public material and authoritative public references; do not assume you have opened a link or read a file that is not attached. If access is missing, ask me for the excerpt or label it unavailable. No private data, credentials, live operational changes or unauthorized testing. Do not publish anything on my behalf. Use original wording, preserve source rights, and clearly mark assumptions and what was not checked.
@@ -123,7 +133,7 @@ The human contributor will verify the result and submit it through GitHub issue 
 I am a volunteer contributing to Isolation Creation’s public civilian learning and mathematical research.
 
 Task ID: [choose backlog lane and exact file/topic]
-Public baseline: [research commit or public knowledge archive SHA-256]
+Page or file, date opened, and exact version or archive hash where relevant: [fill in]
 Material supplied: [paste or attach the exact relevant public source]
 
 Do only this bounded knowledge task. Work from the supplied public material and authoritative public references; do not assume you have opened a link or read a file that is not attached. If access is missing, ask me for the excerpt or label it unavailable. No private data, credentials, live operational changes or unauthorized testing. Do not publish anything on my behalf. Use original wording, preserve source rights, and clearly mark assumptions and what was not checked.
@@ -146,7 +156,7 @@ The human contributor will verify the result and submit it through GitHub issue 
 I am a volunteer contributing to Isolation Creation’s public civilian learning and mathematical research.
 
 Task ID: [choose backlog lane and exact file/topic]
-Public baseline: [research commit or public knowledge archive SHA-256]
+Page or file, date opened, and exact version or archive hash where relevant: [fill in]
 Material supplied: [paste or attach the exact relevant public source]
 
 Do only this bounded knowledge task. Work from the supplied public material and authoritative public references; do not assume you have opened a link or read a file that is not attached. If access is missing, ask me for the excerpt or label it unavailable. No private data, credentials, live operational changes or unauthorized testing. Do not publish anything on my behalf. Use original wording, preserve source rights, and clearly mark assumptions and what was not checked.
@@ -169,7 +179,7 @@ The human contributor will verify the result and submit it through GitHub issue 
 I am a volunteer contributing to Isolation Creation’s public civilian learning and mathematical research.
 
 Task ID: [choose backlog lane and exact file/topic]
-Public baseline: [research commit or public knowledge archive SHA-256]
+Page or file, date opened, and exact version or archive hash where relevant: [fill in]
 Material supplied: [paste or attach the exact relevant public source]
 
 Do only this bounded knowledge task. Work from the supplied public material and authoritative public references; do not assume you have opened a link or read a file that is not attached. If access is missing, ask me for the excerpt or label it unavailable. No private data, credentials, live operational changes or unauthorized testing. Do not publish anything on my behalf. Use original wording, preserve source rights, and clearly mark assumptions and what was not checked.

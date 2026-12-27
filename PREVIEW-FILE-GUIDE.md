@@ -1,6 +1,6 @@
 # Source and civilian UX review selections
 
-Public research and guides now; the app is not available to download. Preview comments only, pending confirmation of applicable licensing. No installer or product qualification.
+These source previews are for reading and comments only, pending confirmation of applicable licensing. You cannot build or run them as an app. P24 is current; all earlier versions and their checks are historical. Separate AI-agent reviews and static checks are not independent human review or native GUI evidence.
 
 ## Current P24 source review
 
@@ -26,7 +26,7 @@ P19 74,667 bytes; P20 75,533 bytes. Both exact GitHub downloads verified. Each s
 
 ## Historical P18-R2 source preview
 
-[Isolation-Creation-P18-R2-Source-Preview.zip](https://github.com/vmountainvalley/isolation-creation/releases/download/v0.1.0-p18-r2-source-preview/Isolation-Creation-P18-R2-Source-Preview.zip): 74,402 bytes, SHA-256 `d0624eca9661aca41d672ee71dd2a64f2463487bfa245c82dea23f5112406239`. 22 files, CRC and 21 manifest hashes verified; independent static review PASS WITH LIMITATIONS. All 12 data resources omitted; this is a nonbuildable source subset, not an app distribution. The 18 source/configuration pins are a subset of 30 producer inputs.
+[Isolation-Creation-P18-R2-Source-Preview.zip](https://github.com/vmountainvalley/isolation-creation/releases/download/v0.1.0-p18-r2-source-preview/Isolation-Creation-P18-R2-Source-Preview.zip): 74,402 bytes, SHA-256 `d0624eca9661aca41d672ee71dd2a64f2463487bfa245c82dea23f5112406239`. 22 files, CRC and 21 manifest hashes verified; separate static package review PASS WITH LIMITATIONS (AI-assisted review, not independent human or native GUI qualification). All 12 data resources omitted; this is a nonbuildable source subset, not an app distribution. The 18 source/configuration pins are a subset of 30 producer inputs.
 
 Paths relative to archive directory Isolation-Creation-P18-R2-Source-Preview/:
 
@@ -37,7 +37,7 @@ Paths relative to archive directory Isolation-Creation-P18-R2-Source-Preview/:
 | SHA256SUMS | Hashes of the other 21 package members. |
 | SOURCE-SUBSET.sha256 | 18 original input pins. |
 | ci/Info.plist | App version/build metadata. |
-| ci/EXPECTED-TEST-INVENTORY.txt | Named producer assertions; not an independent test run. |
+| ci/EXPECTED-TEST-INVENTORY.txt | Names of 343 checks reported passed by the builder on the full private P18-R2 candidate. This incomplete ZIP cannot reproduce them; not an independent test run. |
 | source/AppPalette.swift | Visual palette. |
 | source/CoreSettings.swift | Presentation settings and local study-file persistence. |
 | source/HelpEntry.swift | Local Help text. |
@@ -57,7 +57,7 @@ Paths relative to archive directory Isolation-Creation-P18-R2-Source-Preview/:
 
 Separate exact P18-R2 producer evidence: 343 checks, 45 independent source-equivalent model/backend checks, six static checks; 21 native GUI workflows NOT_RUN. No real-data encryption, production trust, security, connected operation or binding-governance qualification.
 
-## Static civilian UX review
+## Historical static civilian UX review
 
 [Isolation-Creation-Civilian-UX-Public-Review.zip](https://github.com/vmountainvalley/isolation-creation/releases/download/v0.1.0-p18-r2-source-preview/Isolation-Creation-Civilian-UX-Public-Review.zip): 5,167 bytes, SHA-256 `b5289fcb3c24aedcacb71d89ceab5d493dac3bf0fc8a6ae35d06fa282ad58cda`. All four files, CRCs and three manifest hashes verified.
 

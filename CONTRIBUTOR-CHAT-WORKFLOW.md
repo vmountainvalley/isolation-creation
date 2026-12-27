@@ -4,6 +4,10 @@ Revision 1 • December 26, 2026 • Public knowledge and research contributions
 
 Anyone can help with a small, verifiable contribution. A free AI account, a paid AI account, a local model, or no AI at all are all welcome. Use your own account and normal plan limits; never share provider credentials, API keys or account access. We do not pool credits, automatically dispatch chats, or require paid subscriptions.
 
+## New here? Fix one sentence
+
+Find one unclear sentence in a public guide. Write a clearer one. Open [issue 1](https://github.com/vmountainvalley/isolation-creation/issues/1), scroll to the bottom and add a comment with the page name, the old sentence, your clearer sentence, and whether you used AI. This is a complete contribution; no version number, pull request, AI account or task claim required. The following workflow is for larger contributions.
+
 ## 1. One shared source of truth
 
 The public library and the GitHub contributor backlog are the gateway. Every contributor starts from the same published baseline, not someone else's model conversation.
@@ -15,7 +19,7 @@ The public library and the GitHub contributor backlog are the gateway. Every con
 - New licensed learning edition: `Isolation-Creation-Original-Learning-22-CC-BY-SA-4.0.zip` SHA-256 `6e6d1dee22171f5dd51165afd9b7dfde335eaf6ec789cd7a12b05a7783cdcd13`, exactly 22 original learning/reading records, CC BY-SA 4.0 only to the extent applicable rights can be granted. Other materials are held apart from the separate 56-record edition below.
 - [56-record learning edition 1](https://isolation-creation-library.diib.chatgpt.site/Isolation-Creation-Learning-56-Edition1-CC-BY-SA-4.0.zip), 13,092 bytes, SHA-256 `e66d2870f4806348d20d206f282faa4a0a3baef1fc4c003145de70057598fb60`. The 56 new project-original/invented educational practice records in five exact content files are separate from the unchanged 22-record edition (78 records across two editions). CC BY-SA 4.0 applies only to the extent applicable project-grantable rights exist; historical restrictions and provenance remain documented, no broader rights or human educator/product qualification claimed. [Exact file list](https://isolation-creation-library.diib.chatgpt.site/Isolation-Creation-Learning-56-Edition1-File-List.md), 2,414 bytes, SHA-256 `bd010b573d94d8f44fcc5d5f79ef45f0961ed46f5818eb6682556ed3108e5ec4`.
 
-For current documentation and UX, use the actual current GitHub main commit or the identified public preview version; the last independently verified documentation commit before the source prerelease is 64947c51b19274edfa7a1162ae7d4269740e4d6c. The frozen research archive is for replay, not the moving documentation branch. Check the public library for the current baseline before you start. Keep the exact commit, archive name, and hash with each contribution. If a later baseline appears, your prior result remains useful but is marked STALE REVIEW until someone checks whether the changes affect it. Never silently edit a previously verified submission to match the new version.
+For current documentation and UX, use the actual current GitHub main commit or the identified public preview version. Check the current public repository revision when you start. The frozen research archive is for replay, not the moving documentation branch. Check the public library for the current baseline before you start. Keep the exact commit, archive name, and hash with each contribution. If a later baseline appears, your prior result remains useful but is marked STALE REVIEW until someone checks whether the changes affect it. Never silently edit a previously verified submission to match the new version.
 
 ## 2. Choose and claim one task
 

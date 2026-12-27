@@ -1,6 +1,14 @@
 # Contributing
 
-## Start with a chat
+## New here? Fix one sentence
+
+1. Open [Own your cloud](OWN-YOUR-CLOUD.md) or another public project guide.
+2. Find one sentence that is hard to understand. Write a clearer one.
+3. Open [issue 1](https://github.com/vmountainvalley/isolation-creation/issues/1), scroll to the bottom and add a comment with the page name, the old sentence, your clearer sentence, and whether you used AI.
+
+That is a complete contribution. You do not need a version number, a pull request, an AI account, or to claim a task first. The requirements below are for larger contributions.
+
+## Larger contributions: start with a chat
 
 1. Open the [public contribution workflow](CONTRIBUTOR-CHAT-WORKFLOW.md) and choose a contribution question or a specific existing issue. Use your own AI account, or a local model; no access to the owner's private tools, files, accounts or infrastructure is required.
 2. Copy the visible prompt (or select its text manually if copying is unavailable) into one focused conversation. Attach only the screened public evidence relevant to the question, and cite the exact public revision. Ask for assumptions, source references, a small proposed change and the evidence still needed.
