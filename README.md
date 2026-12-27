@@ -8,7 +8,7 @@ Mars is a thought experiment about resilient learning, repair and independent co
 
 **New source review:** [P26 civilian practice modules](P26-CIVILIAN-SOURCE-PREVIEW.md) (Wi-Fi education, recovery practice, fictional device practice and privacy learning). Read the exact screened source and static evidence; not an installable app, and native/GUI qualification remains pending. [Original review ZIP](Isolation-Creation-P26-Civilian-Source-Preview.zip).
 
-**P28 source review:** [Three standalone civilian learning views](P28-CIVILIAN-SOURCE-PREVIEW.md) (trust, lab and mobile learning), with independent portable static review. The newer private integrated P28 candidate is source-only, independently static-reviewed; 444 planned native checks remain NOT_RUN. The separate 332 design states are not app qualification. [Original P28 review ZIP](Isolation-Creation-P28-Civilian-Source-Preview.zip). No runnable application or operational capability is released.
+**P28 source review:** [Three standalone civilian learning views](P28-CIVILIAN-SOURCE-PREVIEW.md) (trust, lab and mobile learning), with independent portable static review. The original private integrated P28 candidate passed static review but failed native compilation at a SwiftUI catalog-row type check. Fresh P28-R2 (build 28.2, native arm64) then passed 444/444 ordered unique producer CI model/backend checks. Independent evidence readback verified the exact result, not an independent test rerun. Native graphical workflows and accessibility remain NOT_RUN for P28-R2. The separate 332 design states are not app qualification. [Original P28 review ZIP](Isolation-Creation-P28-Civilian-Source-Preview.zip). No runnable application or operational capability is released.
 
 Start here: [what each frozen research file does](FILE-GUIDE.md). Want to contribute? Try one beginner-sized [starter task (issue #1)](https://github.com/vmountainvalley/isolation-creation/issues/1).
 
@@ -68,7 +68,7 @@ These two editions contain structured data files for tools and reviewers, not fo
 
 ## Where things stand
 
-**There is no app to download.** P24 is the last private macOS practice candidate with actual native GUI evidence. P26 is a newer integrated source-only candidate; native build and GUI testing have not run, and no earlier evidence transfers to it. The [canonical development status](STATUS.md) records current and historical evidence.
+**There is no app to download.** P24 is the last private macOS practice candidate with actual native GUI evidence. P28-R2 is the newer private candidate with native producer CI model/backend evidence (444/444); GUI and accessibility have not run and earlier evidence does not transfer to it. The [canonical development status](STATUS.md) records current and historical evidence.
 
 | What was checked | P24 result |
 |---|---|
@@ -78,7 +78,7 @@ These two editions contain structured data files for tools and reviewers, not fo
 | Actual native graphical workflows | Narrow Settings/Home smoke 1/1 passed; separate Library navigation smoke failed (detail did not open); 0 of 21 full formal workflows qualified; qualification held |
 | Qualified roadmap packs | 0 of 106 |
 
-These checks do not establish that the screens work or replace independent human review. The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is a nonbuildable subset: 18 of 30 input pins, all 12 resources withheld, no app binary. Read and comment only pending source license confirmation. Earlier revisions and exact evidence are retained in [preview history](PREVIEW-FILE-GUIDE.md) and [status](STATUS.md). The seven UX drawings are historical static adaptations, not screenshots. P25-R2 has a staged source correction with static evidence only. Newer integrated P26 remains source-only; native testing has not run and no successor has been qualified or promoted. Existing GUI, rights and review limits remain. No production qualification. See [civilian learning and verification lab](LAB.md) and [CI and QA troubleshooting](CI-QA-TROUBLESHOOTING.md).
+These checks do not establish that the screens work or replace independent human review. The [P24 source preview](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p24-source-preview) is a nonbuildable subset: 18 of 30 input pins, all 12 resources withheld, no app binary. Read and comment only pending source license confirmation. Earlier revisions and exact evidence are retained in [preview history](PREVIEW-FILE-GUIDE.md) and [status](STATUS.md). The seven UX drawings are historical static adaptations, not screenshots. P25-R2 has a staged source correction with static evidence only. P26 was an integrated source-only predecessor. P28-R2 now has native producer model/backend CI evidence only; no successor has been qualified or promoted. Existing GUI, rights and review limits remain. No production qualification. See [civilian learning and verification lab](LAB.md) and [CI and QA troubleshooting](CI-QA-TROUBLESHOOTING.md).
 
 ## Review the mathematics
 
