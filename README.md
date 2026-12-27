@@ -8,6 +8,8 @@ Mars is a thought experiment about resilient learning, repair and independent co
 
 **New source review:** [P26 civilian practice modules](P26-CIVILIAN-SOURCE-PREVIEW.md) (Wi-Fi education, recovery practice, fictional device practice and privacy learning). Read the exact screened source and static evidence; not an installable app, and native/GUI qualification remains pending. [Original review ZIP](Isolation-Creation-P26-Civilian-Source-Preview.zip).
 
+**P28 source review:** [Three standalone civilian learning views](P28-CIVILIAN-SOURCE-PREVIEW.md) (trust, lab and mobile learning), with independent portable static review. The newer private integrated P28 candidate is source-only, independently static-reviewed; 444 planned native checks remain NOT_RUN. The separate 332 design states are not app qualification. [Original P28 review ZIP](Isolation-Creation-P28-Civilian-Source-Preview.zip). No runnable application or operational capability is released.
+
 Start here: [what each frozen research file does](FILE-GUIDE.md). Want to contribute? Try one beginner-sized [starter task (issue #1)](https://github.com/vmountainvalley/isolation-creation/issues/1).
 
 **Our goal is a technical university, personal knowledge library, and software-building environment you can carry on your own computer.**
@@ -104,5 +106,7 @@ New here? Find one unclear sentence in a public guide. Open [issue 1](https://gi
 For larger contributions, start with the [public chat-first contribution workflow](CONTRIBUTOR-CHAT-WORKFLOW.md), [copy-ready prompts](CONTRIBUTOR-CHAT-PROMPTS.md), [contributor skills](CONTRIBUTOR-SKILLS.md) and [public library](https://isolation-creation-library.diib.chatgpt.site/#chat-contribute). Use your own AI account or a local model, choose a public contribution question, and keep the discussion tied to exact public evidence. You can learn and prepare a proposed contribution without accepting the authority of a founding station or obtaining access to a private workspace. Share only a screened, human-reviewed proposal through the appropriate repository issue or pull request; an AI review or suggestion is not approval to execute, merge, publish or release anything.
 
 Read [our design philosophy](DESIGN-PHILOSOPHY.md) and [contribution guide](CONTRIBUTING.md). The project welcomes constructive criticism of its mathematical premises, accessible educational coverage, privacy and portability requirements, and reproducibility. Report what you actually verified, and what remains unknown. Help preserve the independence of the people using the tools.
+
+Founder: Vasiliy Ivanov · [LinkedIn](https://www.linkedin.com/in/vasiliy-s-ivanov). No employer affiliation or endorsement is implied.
 
 Original proof code: Apache-2.0. Original documentation: CC BY-SA 4.0. See [provenance and attribution](PROVENANCE-AND-LICENSE.md). These research licenses do not extend to the review-only source/UX or other rights-limited knowledge records; their existing notices govern. The separately versioned 22- and 56-record learning editions have only the limited grants stated above. External tools and libraries are not redistributed.
