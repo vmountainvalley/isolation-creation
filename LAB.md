@@ -13,6 +13,8 @@ Use invented data, distinct workload boundaries and clean recoverable test state
 
 ## Educational network concepts
 
+Planned general networking lessons are IPv4-only. IPv6 is reserved for the planned 4G/5G mobile-access learning scope. Neither is qualified as a working network capability.
+
 - QinQ (IEEE 802.1ad Provider Bridges): an inner customer VLAN tag identifies a local network, while an outer service tag identifies transport across shared infrastructure. It can preserve multiple separate VLAN identifiers during transport. [IEEE Provider Bridges reference](https://www.ieee802.org/1/pages/802.1ad.html).
 - Transit VLANs: a logical link between routing devices, separate from ordinary user or management networks. A transit segment carries traffic between routers in the abstract learning model.
 
