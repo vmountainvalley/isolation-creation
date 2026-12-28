@@ -1,0 +1,40 @@
+# Pactbraid J6 | Independent mathematical review brief
+**27 December 2026 · For independent human review · Not an app release or protocol claim**
+
+## Research question and exact current scope
+Pactbraid studies accountability for offline, voluntarily cooperating communities: what can be established about incompatible records when independent participants reconnect, without treating missing information as wrongdoing? This is abstract finite-history research, not operational consensus, binding governance, real-world attribution, or app qualification.
+
+**Checked conditional result.** Let R be a finite, unique roster, w:R→ℕ nonnegative fixed weights, μ(S)=Σ(p∈S)w(p), W=μ(R), and F a nonnegative tolerance. For normalized subsets A,B⊆R with μ(A),μ(B)≥Q and W+F<2Q, μ(A∩B)>F. The checked `ConditionalAccountability` bridge further assumes coverage A∩B⊆V and independently supplied affirmative evidence E(p) for each p∈V. It derives evidence for all members of A∩B and μ(V)>F. Safety is a separate arithmetic corollary if μ(V)≤F. The bridge does **not** derive coverage or E from history. Roster uniqueness is an interpretation assumption, not essential to the positional weight computation.
+
+**J6-A — complete supplied history.** The proposed abstraction is a finite attributed collection of records for one exclusive decision context, with fixed roster and uniform Q, explicit initial boundary, record order, attributed votes/observations/certificate formation distinguished, and an independently defined violation/evidence relation. A qualifying certificate is not merely a raw weight total. The intended mathematical question is whether conflicting finalized values imply independently attributable affirmative evidence for weight >F, without assuming a fault bound. Coverage, positive evidence, formation/provenance, and the required case split are unproved. The existing same-scope mathematical result helps with equal-round overlap; the full cross-round and missing-prerequisite evidence bridges remain open. Completeness means a stipulated modeled history, not access to actual external events.
+
+**Draft local rule vocabulary (R4, paraphrased; not a verified protocol).**
+
+- Local vote and lock views do not regress.
+- A participant does not select two different values in the same phase and round; same-value repeats are not treated as a second conflicting value.
+- A commit refers to an exact prior value/round lock, acquired from an observed preparation certificate.
+- The draft uses a higher-view, different-value preparation condition relative to the prior lock, with a required previously observed qualifying justification. The reference state and strict-view interpretation remain open; do not treat a proposed correction as adopted.
+
+**J6-B — incomplete surviving observations.** Let O(H) be surviving information from a modeled history H. Define admissible completions as modeled histories H satisfying the specified rules and yielding O (or agreeing with O under an explicitly chosen extension relation). Ask which evidence predicates hold in every such completion and which remain unidentifiable. A candidate question is whether monotone existence-only evidence remains valid under extension, while a missing record alone cannot support an absence-dependent claim without a completeness premise. This is a proposed open-world formulation, not a proved J6 theorem. Citation-closed evidence is not global completeness or authenticity. Missing records are **UNKNOWN**, not affirmative violation or compliance. J6-B is not a corollary of J6-A.
+
+## Three unresolved choices for the human reviewer
+1. **Reference state and round condition.** R4's lock-relative wording and an earlier-commit-relative reading are materially distinct. Prior reviewers reported a lower-view prepare ambiguity in hand-built analytical examples; these were not an exhaustive search or a machine-checked refutation. Choices 1 and 2 are linked: the lock-relative and commit-relative interpretations can change which ordering assumptions the cross-round argument requires. Assess the exact intended interpretation rather than assuming the two rules equivalent.
+2. **Numerical round versus causal order.** Distinguish a certificate's formation and a participant's observation. A finite list minimum alone does not prove qualifying nonemptiness, causal precedence, or attribution; same-round and cross-round evidence need distinct justification.
+3. **Initial boundary and completeness.** R4 has an explicit initial-state boundary, not necessarily an empty state. Initial observations need attributable provenance; empty initialization or a shared boundary bound are extra premises, not consequences of R4. The absent-prerequisite case must not convert an incomplete log into positive evidence.
+
+These are review questions, not adopted rule amendments. A reviewer supplied a hand-built analytical history illustrating the reported ambiguity; admissibility and the corresponding assumptions have not been machine-checked. Ask the reviewer to confirm or deny the disputed interpretation before formalizing the theorem. We request expert scrutiny before formalizing or claiming a resolution.
+
+## Checked versus open evidence
+- Checked: conditional weighted bridge; finite/minimum/prefix selection and generic record/fold infrastructure in their stated scopes. `GenericRecordMath` assumes a supplied chain, not replay from a complete trace. A list filter does not automatically preserve folded state.
+- Open: noncircular definitions, certificate formation and order binding, record completeness and provenance, individual affirmative evidence and coverage, cross-view composition, sufficient surviving-evidence characterization, no unsupported attribution, full-model negative controls and paired Lean/Agda proof. **J6-A / J6-B: NOT_PROVED / NOT_RUN; novelty undetermined.** No new checker output or claim of Lean↔Agda formal equivalence.
+- Checked finite-math baseline: AI-assisted Lean 4.37.1 and `--safe` Agda 2.9.0, with reported native replay of bounded results and documented scope differences. Exact checked source and receipts available on request. This does not establish full J6. Human expert review is sought before formalizing the open J6-A/B statements.
+
+## Primary literature comparisons
+- Cachin & Tackmann, [Asymmetric Distributed Trust (OPODIS 2019)](https://doi.org/10.4230/LIPIcs.OPODIS.2019.7), Defs. 4, 7; Thm. 6: subjective trust assumptions, distinct from missing records.
+- Sheng et al., [BFT Protocol Forensics (CCS 2021)](https://doi.org/10.1145/3460120.3484566), Def. 3.2: attribution depends on the protocol, observable evidence and fault assumptions.
+- Neu, Tas & Tse, [Snap-and-Chat Protocols: System Aspects](https://arxiv.org/html/2010.10447v1), §3, Thm. 3.1 and App. A: one-third accountable safety under the stated protocol model.
+- Dong et al., [Bitcoin Staking, arXiv:2408.01896v5](https://arxiv.org/html/2408.01896v5), App. K.2 discusses cross-round attribution; Theorems K.1–K.2 establish limitations under partial synchrony and even synchronization at forensic invocation. App. K.5 discusses a model-specific accountability amendment. These results motivate, but do not prove, J6.
+- Haeberlen et al., [PeerReview (SOSP 2007)](https://haeberlen.cis.upenn.edu/papers/peerreview-sosp2007.pdf), §3.4: distinguishes suspicion from verifiable exposure; missing acknowledgments are not themselves affirmative proof of wrongdoing.
+- [Tendermint Ivy proof overview](https://docs.tendermint.com/master/spec/ivy-proofs/): model-specific verification precedent.
+
+**Request to the reviewer:** Confirm or deny: do the two draft interpretations require materially different order assumptions? Is the proposed complete-history implication noncircular, or already covered by existing model-specific accountability results? Does the proposed completion semantics identify useful sufficient evidence without unsupported attribution? Please identify a precise failed implication or missing premise before recommending more proof work. No human review, external submission, or app release is implied.
