@@ -10,7 +10,7 @@ Mars is a thought experiment about resilient learning, repair and independent co
 
 **P28 source review:** [Three standalone civilian learning views](P28-CIVILIAN-SOURCE-PREVIEW.md) (trust, lab and mobile learning), with independent portable static review. The original private integrated P28 candidate passed static review but failed native compilation at a SwiftUI catalog-row type check. Fresh P28-R2 (build 28.2, native arm64) then passed 444/444 ordered unique producer CI model/backend checks. Independent evidence readback verified the exact result, not an independent test rerun. A separate P28-R2 native GUI regression ran one test: 0 passed, 1 failed, 0 skipped. Retained screenshot and hierarchy evidence show the selected article detail rendered, but the test timed out identifying its title; Back, empty-result and requery steps remained unrun. No complete workflow or accessibility qualification. The separate 332 design states are not app qualification. [Original P28 review ZIP](Isolation-Creation-P28-Civilian-Source-Preview.zip). No runnable application or operational capability is released.
 
-Start here: [what each frozen research file does](FILE-GUIDE.md). Want to contribute? Try one beginner-sized [starter task (issue #1)](https://github.com/vmountainvalley/isolation-creation/issues/1).
+Start here: [what each frozen research file does](FILE-GUIDE.md) · [**Pactweft / Pactbraid research**](research/pactbraid/README.md) · [Why Mars? Offline stress test](research/pactbraid/EARTH-MARS-STRESS-TEST.md) · [Dated research status](research/pactbraid/RESEARCH-STATUS.md) · [**Operating workflows**](research/workflows/README.md). Want to contribute? Try one beginner-sized [starter task (issue #1)](https://github.com/vmountainvalley/isolation-creation/issues/1).
 
 **Our goal is a technical university, personal knowledge library, and software-building environment you can carry on your own computer.**
 
@@ -44,15 +44,18 @@ Trust Core is intended to be independently understandable and buildable from est
 
 **Post-quantum migration is a design requirement.** Evaluate standardized NIST ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205), with algorithm agility. Actual PQC implementation, hybrid interoperability and real-device qualification are NOT ESTABLISHED. Zero-trust network access (ZTNA) and microsegmentation are planned design concepts, not implemented or qualified capabilities.
 
-## Pactbraid — mathematical research
+## Pactweft & Pactbraid — mathematical research
 
-Pactbraid is the research into accountable shared decisions when devices, connections, or historical information are unreliable. Pactbraid is research into local accounting and advisory coordination; mathematical results are narrow and do not establish distributed consensus, shared spendable balances or binding governance. The first step is to make its narrow mathematical foundations open to review, and be honest about what they cannot prove.
+[**Pactweft**](research/pactbraid/PACTWEFT.md) is the research umbrella for three separate offline-first protocol designs: **Pactbraid** (accountable group agreements), **Pacttally / Counters v1** (optional, non-monetary mutual work receipts), and **Pactreason / WhyIsWhy v1** (bounded fail-closed inquiry). All three are research and design only; mathematical results are narrow and do not establish distributed consensus, shared spendable balances, binding governance, or production software.
 
-This public repository contains:
+Explore the full research bundle and operating playbooks:
+- [**`research/pactbraid/`**](research/pactbraid/README.md) — plain-English overview, [Pactweft 3-protocol stack](research/pactbraid/PACTWEFT.md), [Earth–Mars offline stress test](research/pactbraid/EARTH-MARS-STRESS-TEST.md), [Pactcircle & Pactleague concept](research/pactbraid/PACTCIRCLE-PACTLEAGUE-CONCEPT.md), [dated research status](research/pactbraid/RESEARCH-STATUS.md), and sealed verification archives.
+- [**`research/workflows/`**](research/workflows/README.md) — [adversarial verification playbook](research/workflows/ADVERSARIAL-VERIFICATION-PLAYBOOK.md), [gate and staging workflow](research/workflows/GATE-AND-STAGING-WORKFLOW.md), and [team operating model](research/workflows/TEAM-OPERATING-MODEL.md) (operating guidance, not code-enforced gates).
+
+At the repository root, this public repository also preserves:
 - 26 original arithmetic statements and Lean proofs in three modules: threshold mathematics, allocation and abstract non-monetary conservation.
 - The separate Agda counterparts, statement mapping and replay instructions.
 - Research questions, evidence, limitations, project scope and licensing.
-
 
 See [mathematical evidence](EVIDENCE.md), [exact statements](STATEMENTS.md), [Agda verification](AGDA.md) and [academic review questions](REVIEW.md).
 
