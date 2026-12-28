@@ -2,6 +2,19 @@
 
 **DRAFT / RESEARCH ONLY. Full J6-A and J6-B NOT_PROVED / NOT_RUN.** No release authorization. This small documentation bundle is separate from Isolation Creation application code and its QA. It is neither a working protocol nor a security qualification.
 
+## In Plain English (30-Second Version)
+
+**The problem:** Imagine a disaster-response team, a rural co-op, a remote field crew, or a future Mars base with no reliable internet, central server, or bank. How could people make accountable group decisions and keep track of work without inventing a new currency?
+
+**Two simple ideas:**
+
+1. **Pactbraid v1 — the offline rulebook.** Imagine a roster and signed paper receipts for group decisions. If incompatible decisions are recorded, the checked mathematical model shows how specific conflicting record pairs can provide evidence of a rule violation under its stated assumptions, without requiring a complete history. Missing records alone are not evidence of wrongdoing. Independent groups could also make direct agreements without merging.
+2. **Counters v1 — work receipts, not money.** Think of signed work logs or punch cards. Optional and off by default, Counters cannot be bought, sold, transferred, or cashed out. Holding them never buys votes. In the proposed design, recorded work can inform specified group decisions alongside broad agreement. A receipt is a record of mutual acknowledgment, not proof that work actually occurred. If receipts are missing or inconsistent, the model says UNKNOWN / HOLD rather than guessing.
+
+**Why the math matters:** We check specific rules with two mathematical proof checkers, Lean and Agda, and deliberately test incorrect claims. That helps find mistakes before building real software.
+
+**Honest status:** This is checked, bounded research math and design, not production software. Binding voting, real-world attribution, cryptography, networking, and recovery remain unqualified. Full J6 is not proved; the details and limits are below.
+
 ## Architecture: two modular building blocks
 
 1. **Pactbraid v1 — offline group constitution.** The design defines each group's seat roster, accountable group decisions and bilateral agreements between groups (Chapter 14). The checked J6-C1 core establishes two-record accountability under its explicit finite-model assumptions and axiom-free persistence of positive record-pair witnesses when observations are extended; this is not a proof of binding votes, actual attribution, no-framing or full J6.
@@ -14,6 +27,11 @@
 A separate abstract continuity question concerns whether a mathematical state is identical, ordered or distinguishable after an assumed transformation, given precisely stated retained observations. The checked generic fold theorem uses an arbitrary supplied initial state and a supplied total deterministic step. It is not a real recovery guarantee and does not show that filtering observations preserves state. No live system, credential, device, or authority operation is included.
 
 ## Where to start
+- [Pactcircle and Pactleague](PACTCIRCLE-PACTLEAGUE-CONCEPT.md): design-only proposed modes for local communities and independent inter-community cooperation; NOT_IMPLEMENTED.
+- [Pactweft — the three-protocol research stack](PACTWEFT.md): research-only umbrella overview of Pactbraid, Pacttally (Counters v1), and Pactreason (WhyIsWhy v1), plus current evidence and explicit boundaries.
+- [Why Mars? The Pactweft offline stress test](EARTH-MARS-STRESS-TEST.md): plain-English walkthrough of the bounded Earth–Mars 3-layer simulation and why it applies to flaky-network problems on Earth.
+- [Dated research status index (2026-12-28)](RESEARCH-STATUS.md): current producer-reported wave status with explicit `TRANSFER_PENDING`, `NOT_RUN`, and `NOT_PROVED` boundaries.
+- [Why we use a private staging repo across multiple AI model families](PRIVATE-STAGING-WORKFLOW.md): the four-step build, independent-replay, fix, and explicit-promotion airlock workflow.
 - [Why we built this way — vibe-verifying](DESIGN-PHILOSOPHY.md): learn by doing, challenge the AI, and let proof checkers decide.
   Our strict research playbook keeps bounded model checks, human review and app release qualification separate.
 1. Read [STATUS-INDEX.md](STATUS-INDEX.md) for immutable source/receipt identities, exact evidence classifications and custody gaps.
