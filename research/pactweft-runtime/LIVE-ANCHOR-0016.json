@@ -1,0 +1,34 @@
+{
+  "candidate": {
+    "artifact_sha": "8b549fa1e0b2cca15198dc3c504ffa191230a837a9fb731d29baf548356d2afa",
+    "base_sha": "d5594dcdfea2ce57e68d7e0ee787115e24d9adc6",
+    "branch": "research/pactweft-docs-stage",
+    "epoch": 1,
+    "repo": "vmountainvalley/isolation-creation-staging",
+    "verifier_version": "Agda-2.9.0-safe-without-K"
+  },
+  "frame_sha": "ba870af7e97705b777fd355dec0e60cbef78efe12b3326719adbf16a373f4bac",
+  "label": "INTERNAL_AGENT_RUNTIME_PILOT_R2",
+  "operation": "seal",
+  "prior_anchor": "4f4d5a6ac50eb69d9f2d1f4f624f5072abd8ecba826eb57d54985fc75f4c3734",
+  "request": {
+    "attestation": {
+      "actor": "dot",
+      "approval_sha": "18c89db102c7fa4f55104547d8ee9cff7a7c1bb509735c9713619bf9af94de38",
+      "issuer": "dot"
+    },
+    "context_sha": "0175d233f0e458afde82052d977e927e3ae88593980e8c802dcd8ba8e18b63b4",
+    "id": "agda-accountable-identity-002",
+    "receipt": "agda-accountable-identity-002.closure.ack",
+    "receipt_sha": "ba870af7e97705b777fd355dec0e60cbef78efe12b3326719adbf16a373f4bac"
+  },
+  "result": {
+    "anchor": "cd4b9eb3bbe46888827a6679ade7ec24a2e9a7e6541c84814196aa3ffc2f9afb",
+    "context_sha": "0175d233f0e458afde82052d977e927e3ae88593980e8c802dcd8ba8e18b63b4",
+    "status": "FINAL_PASS",
+    "used": 4
+  },
+  "sequence": 16,
+  "studio_evidence_commit": "b6b32742a94b05f6888882c04c9ff8c0341f8751",
+  "studio_evidence_sha": "832c990e2d81f489ecf4cddb28309aac5795c1dbe21a9810ddd4fa79d032c812"
+}
