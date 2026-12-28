@@ -1,15 +1,25 @@
-# Pactbraid — open mathematical research
+# Pactbraid research
 
-**Research only.** Designed with Mars in mind. Built for Earth, just in case.
+**DRAFT / RESEARCH ONLY. Full J6-A and J6-B NOT_PROVED / NOT_RUN.** No release authorization. This small documentation bundle is separate from Isolation Creation application code and its QA. It is neither a working protocol nor a security qualification.
 
-Pactbraid asks what independent, intermittently connected communities can establish from surviving records when they reconnect. It may help communities, businesses and cooperative infrastructure operators reason about shared decisions, evidence retention and uncertainty; it is not a deployed consensus system or a guarantee of operational security. Missing evidence means UNKNOWN, not misconduct or compliance.
+## What this is
+Pactbraid explores mathematical questions about how independent communities might discuss and record advisory decisions and useful work while retaining their own identity and trust. The project has checked finite arithmetic, conditional weighted-set overlap, and generic finite list, order, selection and state-fold statements in Lean and Agda. The statements concern supplied mathematical objects and assumptions, not real histories, cryptographic authentication, or authority.
 
-## Current research
+## Two distinct research questions
+- **J6-A: complete supplied mathematical information.** Under a precise, independently reviewable finite mathematical model, which conclusions follow from its stipulated observations, initial boundary, order, and evidence? The relevant definitions and central implication remain unresolved. The existing weighted theorem assumes positive evidence and coverage; it does not establish them.
+- **J6-B: surviving information.** What can an observer conclude from an incomplete surviving collection, and what must remain unknown? Subjective trust and incomplete observation are not equivalent. Absence from a supplied collection is not independently affirmative evidence of an event or failure. No new theorem or scientific novelty is asserted.
 
-- J6-A: accountability in a stipulated complete attributed history. **NOT_PROVED / NOT_RUN** at full scope.
-- J6-B: what incomplete surviving observations establish across admissible histories. **NOT_PROVED / NOT_RUN** at full scope.
-- Honest state restoration and reproducible mathematical evidence are separate research directions.
+A separate abstract continuity question concerns whether a mathematical state is identical, ordered or distinguishable after an assumed transformation, given precisely stated retained observations. The checked generic fold theorem uses an arbitrary supplied initial state and a supplied total deterministic step. It is not a real recovery guarantee and does not show that filtering observations preserves state. No live system, credential, device, or authority operation is included.
 
-The existing conditional weighted bridge assumes independent coverage and affirmative evidence. It does not derive them from a history. Historical finite mathematical studies, with their exact assumptions, checker receipts and deliberately false controls, are distinct from the open J6 claims. Lean 4.37.1 and Agda 2.9.0 are the reported checker versions. Standard Lean axioms may occur; no formal equivalence or novelty claim is made.
+## Where to start
+1. Read [STATUS-INDEX.md](STATUS-INDEX.md) for immutable source/receipt identities, exact evidence classifications and custody gaps.
+2. Read [PACTBRAID-FOUR-REVIEW-RECONCILIATION-20261227.md](PACTBRAID-FOUR-REVIEW-RECONCILIATION-20261227.md) for the four research perspectives, complementary replay coverage, remaining differences and primary literature.
+3. Read the [Pactbraid-J6-Human-Review.md](Pactbraid-J6-Human-Review.md) draft for independent human review. Its illustrative history and questions are unverified, and no proposed change is adopted.
+4. Verify this documentation bundle against SHA256SUMS. The manifest covers the four Markdown files and the separate F3-R3 screened ZIP, not itself. This verifies staged bytes, not mathematical claims.
 
-The app and its release QA are independent; this research publication does not promote or qualify the app. Independent human review is invited. AI-assisted work by Pactbraid contributors / vmountainvalley. Original mathematical code Apache-2.0; original explanatory text CC BY-SA 4.0 where applicable. External papers are cited, not redistributed.
+The separate screened F3-R3 workcopy ZIP is included with its original nested manifest; this is not the unavailable J6 source archive. No unavailable source is reconstructed from a description. A standalone pinned-tool mathematical reproduction package is **BLOCKED / NOT_RUN** pending access to exact screened source inputs. The proposed future read-only reproduction should distinguish accepted source revision, historical failed drafts, checked dependencies, actual compiler version and exit, semantic false-control reason, and raw-log availability. No fresh execution is claimed.
+
+## Explicit limits
+No binding voting, shared spendable balance, demonstrated consensus, production cryptographic guarantee, operational security, or application qualification. No historical completeness, currentness, actual attribution, or misconduct inference. Independent AI source review and external reported replays are not qualified human acceptance. 
+
+Next priority: independent mathematical review of precise assumptions and scope, then genuine evidence reproducibility. Do not accumulate generic proofs merely to increase counts.
