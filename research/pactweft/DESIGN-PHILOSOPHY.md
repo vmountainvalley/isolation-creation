@@ -1,10 +1,10 @@
 # Pactbraid Design Philosophy & How to Build Protocols (Simple, Strict, Fail-Closed)
 
-## Why We Built This Way — Vibe-Verifying
+## Why We Built This Way — Independent Verification
 
 I learned by doing. I use modern AI tools to challenge an idea, not to tell me it's genius. I put their work in front of proof checkers (Lean 4.37.1 and `--safe` Agda 2.9.0) and exhaustive checks over explicitly bounded model cases. The tools have to answer to evidence, not to each other.
 
-Don't just vibe-code. **Vibe-verify.** When a rule gets too clever, simplify it and make the boundaries strict. Try to break it with tens or hundreds of thousands of well-defined cases before proving it. Ask independent AIs to look for dead fields, silent fallbacks and counterexamples. Let the compilers be the unforgiving referee. A green bounded check is a reason to keep studying, not a proof of every possible case.
+**Verify everything.** When a rule gets too clever, simplify it and make the boundaries strict. Try to break it with tens or hundreds of thousands of well-defined cases before proving it. Ask independent AIs to look for dead fields, silent fallbacks and counterexamples. Let the compilers be the unforgiving referee. A green bounded check is a reason to keep studying, not a proof of every possible case.
 
 AI agreement is not human expert review. Checked model mathematics is not deployed software. Missing evidence is UNKNOWN; unproved claims stay NOT_PROVED. Shipping the v0.1 app is separate from this research. That's the standard we're trying to hold ourselves to.
 
