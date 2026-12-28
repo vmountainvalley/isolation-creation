@@ -1,3 +1,7 @@
+# Current app release — December 28, 2026
+
+[Isolation Creation v0.1.0 Build 47 — experimental macOS arm64 practice prerelease](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p47-practice-preview) is publicly downloadable, owner-authorized for this exact artifact. GitHub asset P47-Exact-App.zip is 2,008,013 bytes, SHA-256 `3cfdf68eb4445de56070db48e989da0a28e40a19053adc22abafde9c2bdca835`. Sixteen manifest leaves and strict signature verification matched. **21/21 scoped native direct GUI workflows passed**, using synthetic data, including two clean sessions, normal quit and cold-relaunch persistence. This was a direct GUI observation matrix, not XCTest or an independent security/accessibility/content-rights audit. macOS 27.0.1 arm64 was tested; declared minimum macOS 14.0 is not a compatibility qualification. Ad-hoc signed, not Developer ID-signed/notarized. The 106 packs remain plans; no connected services, sensitive-data handling, real cryptography or production qualification. The owner confirmed distribution rights for this exact code and resource bundle only. Historical predecessor records below remain unchanged.
+
 # Development status — December 26, 2026
 
 | Subject | Evidence / state |
