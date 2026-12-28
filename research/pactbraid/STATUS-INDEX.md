@@ -31,6 +31,12 @@ Earlier Claude review reported 92 of 219 historical log-hash references material
 
 Except for exact selected source bytes in explicitly identified screened workcopies and the synthetic numeric receipts, historical raw logs, local source paths, compiled objects, unpublished artifacts and external reviewer attachments are omitted from this successor. The separate F3-R3 screened workcopy ZIP is included as a new archive container (SHA-256 06d3a6f55da577ed08fe6c282dc290525af55df1b80179ea607843e1c5ff2f8d); all 503 entry paths and original 502 pins verified, including the nested manifest recorded above. It is not a replacement for the missing J6 source transfer. Exact selected source transfer for standalone replay was blocked and disallowed retry; no alternate access or reconstruction attempted. Consequently no old full-J6 executable replay entry point or source archive is delivered; the separate new C1 and Counters screened studies below contain their own exact mathematical sources and synthetic checkers. Fresh one-command reproduction remains NOT_RUN. No changed source, no publication, and no application/QA action.
 
+## Architecture and status (research design, not implementation)
+
+- **Pactbraid v1:** offline group constitution (seat roster, group decision research and Chapter 14 bilateral agreements). C1 checks weighted two-record accountability under stated finite-model assumptions, separate axiom-free positive record-pair persistence, and conditional safety under the stipulated pair-weight bound; full J6, real attribution, honest no-framing, and universal restoration are NOT_PROVED.
+- **Counters v1:** optional off-by-default, non-monetary, non-transferable work-receipt engine within one group, with period/scope bounds, duplicate rejection, bounded arithmetic, and UNKNOWN for incomplete evidence; internal VOT-9/10/11 only. Counters R4 typed model checked in Lean 4.37.1 and safe Agda 2.9.0 with the limitations below. Neither module is a qualified deployed system.
+- Separate future bilateral work-exchange concept alongside Chapter 14: CONCEPT / NOT_IMPLEMENTED, not internal governance, no new mathematical or operational claim. Legal, tax and contract obligations are outside software; v0.1 and QA are separate.
+
 ## Current screened additions — accepted with limitations (no product release)
 
 | SHA-256 | Artifact and custody | Exact evidence scope |

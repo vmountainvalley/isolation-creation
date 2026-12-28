@@ -2,10 +2,12 @@
 
 **DRAFT / RESEARCH ONLY. Full J6-A and J6-B NOT_PROVED / NOT_RUN.** No release authorization. This small documentation bundle is separate from Isolation Creation application code and its QA. It is neither a working protocol nor a security qualification.
 
-## What this is
-Pactbraid explores mathematical questions about how independent communities might discuss and record advisory decisions and useful work while retaining their own identity and trust. The project has checked finite arithmetic, conditional weighted-set overlap, and generic finite list, order, selection and state-fold statements in Lean and Agda. The statements concern supplied mathematical objects and assumptions, not real histories, cryptographic authentication, or authority.
+## Architecture: two modular building blocks
 
-## Two distinct research questions
+1. **Pactbraid v1 — offline group constitution.** The design defines each group's seat roster, accountable group decisions and bilateral agreements between groups (Chapter 14). The checked J6-C1 core establishes two-record accountability under its explicit finite-model assumptions and axiom-free persistence of positive record-pair witnesses when observations are extended; this is not a proof of binding votes, actual attribution, no-framing or full J6.
+2. **Counters v1 — optional mutual work-receipt engine.** Off by default, strictly non-monetary and non-transferable within one group (CTR-1/CTR-3/CTR-4: no money, payment claim or buying votes). The proposed engine is fail-closed: period- and scope-bound receipts, duplicate rejection, overflow-safe arithmetic within stated bounds, and UNKNOWN when evidence is incomplete. Internal work accounting plugs into VOT-9/10/11; the checked Counters R4 model in Lean 4.37.1 and `--safe` Agda 2.9.0 establishes scoped mathematical claims, not a production receipt engine or qualified governance.
+
+## Open research within Pactbraid v1
 - **J6-A: complete supplied mathematical information.** Under a precise, independently reviewable finite mathematical model, which conclusions follow from its stipulated observations, initial boundary, order, and evidence? The relevant definitions and central implication remain unresolved. The existing weighted theorem assumes positive evidence and coverage; it does not establish them.
 - **J6-B: surviving information.** What can an observer conclude from an incomplete surviving collection, and what must remain unknown? Subjective trust and incomplete observation are not equivalent. Absence from a supplied collection is not independently affirmative evidence of an event or failure. No new theorem or scientific novelty is asserted.
 
@@ -29,6 +31,10 @@ The original screened F3-R3 workcopy ZIP is unchanged with its original nested m
 - [Screened staging inventory](SCREENED-STAGING-INVENTORY.md): exact source archive identities, individual manifests, evidence scope and omissions. No unredacted diagnostic logs or compiled artifacts included.
 
 Separate conditional restoration test: 580800 ordered marker/old/new triples, not distinct pair count. 5952 admitted, all pair-free, zero admitted positives. This is bounded synthetic, not proof of universal recovery, actual restoration, independent compliance, no-framing or full J6. New screened restore source supplement exists separately but is not included in this tree because local transfer was not verified. No-framing and universal restore research deferred by the owner; no product feature cut. Original human review brief intentionally remains unchanged and concerns earlier scope; read it together with this new status.
+
+## Future Concept — Bilateral Work-Exchange Agreements, NOT_IMPLEMENTED
+
+**CONCEPT / NOT_IMPLEMENTED.** Alongside Chapter 14 bilateral agreements, the same strict mutual-receipt pattern is envisioned as a separate layer for direct offline work exchange between parties or communities, such as IT support for legal review, with tamper-evident mutually signed receipts and no central intermediary. This concept is separate from internal Counters governance (VOT-9/10/11), is not implemented or qualified, and leaves real-world legal, tax and contract obligations outside the software.
 
 ## Explicit limits
 No binding voting, shared spendable balance, demonstrated consensus, production cryptographic guarantee, operational security, or application qualification. No historical completeness, currentness, actual attribution, or misconduct inference. Independent AI source review and external reported replays are not qualified human acceptance. 
