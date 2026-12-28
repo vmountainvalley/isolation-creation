@@ -1,7 +1,7 @@
 # Why Mars? The Pactweft Offline Stress Test (Plain-English Walkthrough)
 
 **RESEARCH / BOUNDED SIMULATION ONLY — NOT DEPLOYED SOFTWARE.**
-This walkthrough summarizes a bounded offline Python + Lean `4.37.1` stress-test model of the three-protocol **Pactweft** stack (**Pactbraid**, **Pacttally / Counters v1**, and **Pactreason / WhyIsWhy v1**). It illustrates what the checked model rules do under extreme disconnection; it is **not** spaceflight software, real Ed25519 cryptography, production networking, or live QA qualification.
+This walkthrough summarizes a bounded offline Python + Lean `4.37.1` stress-test model of the three-protocol **Pactweft** stack ([**Pactbraid**](PACTBRAID.md), [**Pacttally**](PACTTALLY.md), and [**Pactreason**](PACTREASON.md)). It illustrates what the checked model rules do under extreme disconnection; it is **not** spaceflight software, real Ed25519 cryptography, production networking, or live QA qualification.
 
 ## Why use Earth and Mars as the test case?
 
@@ -26,7 +26,7 @@ In the offline simulation (4 multipolar Earth blocs + 4 disjointed Mars domes + 
    When a Mars dome rotated its signing key during a blackout, Earth held the new-key receipt as `UNKNOWN_PENDING_LINEAGE` until the signed rotation lineage crossed the 20-minute delay, then verified it cleanly.
 
 5. **An autonomous Mars AI repair loop could not loop, cheat, or patch without crew signoff.**
-   Running the audited `Pactreason` (`WhyIsWhy v1`) controller on a simulated oxygen-scrubber fault:
+   Running the audited `Pactreason` controller on a simulated oxygen-scrubber fault:
    - An environment flap (`A -> B -> A`) trying to replay an already-attempted action was blocked pre-execution with `0` extra oracle calls (`PIVOT`).
    - Attempting an unapproved code patch stopped and asked the human crew (`NEEDS_HUMAN`).
    - Only after a one-use human-approved context advance (`scrubber-v2`, staling old badges) and fresh positive + semantic-negative verification did the controller emit `PASS`.

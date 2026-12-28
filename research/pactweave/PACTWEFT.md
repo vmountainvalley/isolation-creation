@@ -1,14 +1,14 @@
 # Pactweft — the three-protocol research stack
 
-Research and design only. Pactweft names the existing three-protocol stack, not a fourth protocol, product certification, or a new version of any frozen specification. The display names are Pactbraid, Pacttally (Counters v1), and Pactreason (WhyIsWhy v1), pending formal trademark clearance. The original frozen protocol names, versions, wire identifiers, and evidence artifacts remain normative and unchanged.
+Research and design only. Pactweft names the existing three-protocol stack, not a fourth protocol, product certification, or a new version of any frozen specification. The three protocols are [Pactbraid](PACTBRAID.md), [Pacttally](PACTTALLY.md), and [Pactreason](PACTREASON.md) (names pending formal trademark clearance). All frozen specification versions, wire identifiers, and sealed evidence archives remain normative and unchanged.
 
 ## In 30 seconds
 
 Imagine a village without reliable internet, a central server, or a bank. People still need to make agreements, record the work they acknowledge, and solve problems together.
 
-- **Pactbraid — agreements.** A shared rulebook for independent communities. Under stated mathematical assumptions, specific conflicting signed record pairs can provide evidence of a rule violation. Missing records do not establish wrongdoing.
-- **Pacttally (Counters v1) — work receipts, not money.** An optional, off-by-default record of mutual acknowledgment within a group. Receipts cannot buy votes, be traded, or be cashed out. They are not proof of actual work or consent to a group decision.
-- **Pactreason (WhyIsWhy v1) — careful inquiry.** A proposed controller for allocating bounded investigation work, checking evidence, and stopping rather than pretending an unresolved question has been answered. Stopping is not disproving.
+- [**Pactbraid — agreements.**](PACTBRAID.md) A shared rulebook for independent communities. Under stated mathematical assumptions, specific conflicting signed record pairs can provide evidence of a rule violation. Missing records do not establish wrongdoing.
+- [**Pacttally — work receipts, not money.**](PACTTALLY.md) An optional, off-by-default record of mutual acknowledgment within a group. Receipts cannot buy votes, be traded, or be cashed out. They are not proof of actual work or consent to a group decision.
+- [**Pactreason — careful inquiry.**](PACTREASON.md) A proposed controller for allocating bounded investigation work, checking evidence, and stopping rather than pretending an unresolved question has been answered. Stopping is not disproving.
 
 The aim is for communities to cooperate, learn, repair, and make accountable decisions even when infrastructure is unavailable. The design does not require one global live quorum or a cryptocurrency. Isolation Creation is a separate application; the research does not imply that any of these protocols are deployed.
 

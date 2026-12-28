@@ -5,7 +5,7 @@
 | Who | One community, co-op or organization | Independent Pactcircles cooperating |
 | Identity | Local membership and seat roster | Separate community identities and trust relationships |
 | Decisions | Local proposals, records and qualified local governance only | Direct agreements between communities; no global vote or shared ruler |
-| Work | Optional Pacttally receipts for work within that circle | Exchange agreement and receipt evidence; no pooled or transferable Counters |
+| Work | Optional Pacttally receipts for work within that circle | Exchange agreement and receipt evidence; no pooled or transferable Pacttally receipts |
 | Knowledge | Local Pactreason inquiry and shared learning | Opt-in exchange of findings and verifiable evidence between circles |
 | Missing evidence | UNKNOWN/HOLD | UNKNOWN/HOLD; no assumption that another circle approved anything |
 
