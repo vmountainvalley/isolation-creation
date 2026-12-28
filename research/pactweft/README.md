@@ -28,6 +28,16 @@ We're learning the difference between **trusting somebody** and **having enough 
 
 Instead of letting one LLM tell another LLM *"looks good to me,"* every research claim must pass **real proof checkers** (**12 / 12** strict Lean `4.37.1` modules with `48` direct semantic false controls, plus **9 / 9** sealed `--safe --without-K` Agda `2.9.0` constructive mirrors with **`44 / 44`** `[UnequalTerms]` semantic false controls) before entering [`PACTWEFT-FINAL-PASS-LEDGER.md`](PACTWEFT-FINAL-PASS-LEDGER.md).
 
+### What We're Already Getting Out of Pactweft Today (Live Internal Pilot)
+
+Running [`pactweft_agent.py`](../pactweft-runtime/README.md) live across our own multi-AI research workflow already produces concrete, auditable engineering benefits:
+
+- **Pactbraid → zero silent custody collisions:** Every assignment pins one writer, one base commit, and an externally retained ledger anchor before dispatch. Conflicting ownership claims cannot silently overwrite each other.
+- **Pacttally → zero unverified work credit:** A work receipt only closes (`FINAL_PASS`) after both the builder and an independent cross-model native proof replayer verify the exact same archive SHA-256 (**9 / 9** sealed public Agda closures so far). When a candidate hit a real Agda operator-precedence parse bug (`agda-bounded-inquiry-003`), Pactweft automatically held it at **`HOLD_UNKNOWN` (zero credit)** until a clean 1-line R2 repair passed native compilation and all 4 semantic false controls.
+- **Pactreason → bounded budgets & no fake certainty:** Every admitted proposal is charged against a finite budget *before* work starts — failed attempts cannot be silently wiped to look free or turn into `PASS`. Incomplete evidence stays `HOLD` / private while sealed `FINAL_PASS` artifacts publish automatically through a fail-closed gate.
+
+*(Observed inside our internal research-agent pilot `INTERNAL_AGENT_RUNTIME_PILOT_R2`; not a claim of real cryptographic enforcement, production consensus, or application qualification.)*
+
 ---
 
 ## Start Here

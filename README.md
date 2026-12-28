@@ -48,6 +48,8 @@ Download and try the native Apple Silicon macOS practice app locally — no acco
 | **Agent Runtime Pilot** | Python `3.9+` stdlib (`normal` / `-O` / repeat) | `15/15` controls on Linux & macOS + `4/4` mutation controls killed — running live across **OpenAI ChatGPT** (cloud coordinator/builders) and **Google Antigravity** (independent local proof referee & auto-publisher) | [research/pactweft-runtime/](research/pactweft-runtime/README.md) |
 | **Offline Stress Test** | Bounded disconnection model | *Why Mars?* — how Pactbraid, Pacttally, and Pactreason behave under multi-minute/multi-day partitions | [EARTH-MARS-STRESS-TEST.md](research/pactweft/EARTH-MARS-STRESS-TEST.md) |
 
+**What we're already getting out of Pactweft live:** Running the local pilot across OpenAI ChatGPT (cloud coordinator/builders) and Google Antigravity (local proof referee) already enforces **zero silent custody overwrites** (*Pactbraid*), **zero unverified work credit** — catching a real Agda parse bug at `HOLD_UNKNOWN` until its 1-line R2 fix passed native replay (*Pacttally*), and **finite pre-charged proposal budgets** with fail-closed `FINAL_PASS`-only public promotion (*Pactreason*).
+
 > [!IMPORTANT]
 > **Research boundary (Advisory-only v1):** These are narrow mathematical models and an internal research coordination pilot — **not** deployed software, real cryptographic signatures, production consensus, binding governance, or cross-language formal equivalence. Missing evidence stays `UNKNOWN / HOLD`. Independent human expert review is welcomed: [Pactbraid-J6-Human-Review.md](research/pactweft/Pactbraid-J6-Human-Review.md).
 
