@@ -38,7 +38,7 @@ Independent groups can also form **bilateral agreements** (Chapter 14) directly 
 
 ### 4. Restoration Classification & Offline Key/Epoch Rebind (Bounded Studies)
 - **Restoration classification (R2):** Across `580,800` ordered marker/old/new triples under supplied freshness, the bounded model separates admitted pair-free cross-boundary candidates (`5,952`), structural `HOLD` (`564,608`, including `33,600` raw-pair-positive), and `UNKNOWN` for missing closure (`10,240`), confirming that prior independent adverse witnesses remain visible regardless of how new candidates are classified.
-- **Offline key/epoch rebind (research candidate):** Bounded symbolic checks (`15/15` checks, `4/4` guard-removal negatives) explored holding receipts from rotated keys as `UNKNOWN` until authenticated lineage arrives. The Lean candidate (`EpochRebindCandidate.lean`) currently has a compile error at line 106 and remains **`NOT_PROVED`**.
+- **Offline key/epoch rebind & conditional no-framing (strict Lean `4.37.1` checked):** `EpochRebindCandidate.lean` (R2, `3/3` FC), `RestoreMarkInterval.lean` (R2, axiom-free, `6/6` FC), `ConditionalNoFraming.lean` (R3, `4/4` FC), and `ComposedAccountableIdentity.lean` (`5/5` FC) formally compose local compliance, fresh restore anchors, and certified lineage — AND explicitly prove key-custody transcript indistinguishability (`noExactCustodyClassifier`) and stale-restore self-framing (`lostHistoryIsBad`). Real signature unforgeability and exclusive key custody remain external premises.
 
 ---
 
@@ -50,8 +50,8 @@ Independent groups can also form **bilateral agreements** (Chapter 14) directly 
 | **C1 typed finite math & Public Replay R2** | `250,668` bounded checks under normal and `-O` Python (`0` failures), stale-input and stale-checker controls rejected ([`PACTBRAID-C1-PUBLIC-REPLAY-R2.zip`](PACTBRAID-C1-PUBLIC-REPLAY-R2.zip)) | Bounded synthetic derivative; not no-framing, real crypto, or full J6 |
 | **C1 restoration classification R2** | `580,800` ordered triples under normal and `-O` Python, classification and retention controls verified ([`PACTBRAID-C1-RESTORE-CLASSIFICATION-R2-SCREENED.zip`](PACTBRAID-C1-RESTORE-CLASSIFICATION-R2-SCREENED.zip)) | Bounded synthetic domain; not universal restoration or live recovery |
 | **Multi-partition merge (Wave 2B)** | Producer-reported `399,576` arrival schedules, `0` discrepancies under equal final evidence/context | Original source & focused Lean candidate `TRANSFER_PENDING` / `NOT_RUN` |
-| **No-framing (C1)** | Conditional paper argument assuming honest signing histories and explicit signature authenticity | **`NOT_PROVED` / `NOT_RUN`** in native Lean/Agda; no real attribution or slashing |
-| **Offline key/epoch rebind** | Producer-reported `15/15` bounded checks + `4/4` negatives | `EpochRebindCandidate.lean` **`COMPILE FAIL / NOT_PROVED`** (see [`RESEARCH-STATUS.md`](RESEARCH-STATUS.md)) |
+| **Conditional no-framing & composed identity** | Strict Lean `4.37.1` PASS (`0` `sorryAx`): `ConditionalNoFraming` R3 (`4/4` FC), `RestoreMarkInterval` R2 (axiom-free, `6/6` FC), `EpochRebindCandidate` R2 (`3/3` FC), `ComposedAccountableIdentity` (`5/5` FC, incl. `noExactCustodyClassifier` impossibility) | Abstract attribution & freshness premises; no Agda mirror yet, no real Ed25519/PQC crypto or exclusive key-custody enforcement |
+| **Raw-byte canonical framing & merge closure** | Strict Lean `4.37.1` PASS (`0` `sorryAx`): `RawByteCanonicalCodec` R2 (`7/7` FC) & `EvidenceLatticeAndClosure` R2 (`5/5` FC) | Lab-only bounded codec & finite set model; frozen v1 wire unchanged |
 | **Full J6-A & J6-B** | Open formal research questions (complete supplied info vs. surviving incomplete info) | **`NOT_PROVED` / `NOT_RUN`** |
 
 ---

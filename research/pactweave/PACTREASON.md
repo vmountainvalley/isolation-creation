@@ -41,10 +41,8 @@ When humans or AI agents investigate a hard bug, test a hypothesis, or check a p
 ## Offline Integration Gates (Isolated Research Only)
 
 - **Gate 1 (offline merged controller + runtime candidate):** Combined the frozen controller policy and runtime adapter in an isolated offline harness (normal, `-O`, and repeat modes, semantic mutations, restart/rollback, bounded pipes, and timeout handling).
-- **Gate 2 (isolated real local-readback adapter — [`PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip`](PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip)):** Reads actual local file hashes, Git revision hashes, verifier binary identity, OS lock/lease, exit status, and bounded output against a disposable fixture repo.
-  - Producer reported `149` checks passing (`normal`, `-O`, `repeat`), `12` semantic negatives caught, and wrong-expected controls rejected.
-  - Independent offline replay confirmed the unmodified archive **fails closed** (`HOLD`) when the host Python binary hash differs from the pinned binary, and passes all `149/149` checks and `12/12` semantic negatives once re-pinned in an isolated scratch copy.
-  - **No live wiring** to Factory, QA, or Isolation Creation application code.
+- **Gate 2 (isolated real local-readback adapter — [`PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip`](PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip)):** Reads actual local file hashes, Git revision hashes, verifier binary identity, OS lock/lease, exit status, and bounded output against a disposable fixture repo (`149/149` checks, `12/12` semantic negatives; **no live Factory/QA/app wiring**).
+- **Internal Agent Runtime Pilot ([`research/pactweft-runtime/`](../pactweft-runtime/README.md), `INTERNAL_AGENT_RUNTIME_PILOT_R2`):** Pure standard-library Python CLI (`pactweft_agent.py`) independently replayed on Linux (`Python 3.12.16`) and macOS (`Python 3.9.6`) with `15/15` normal/`-O`/repeat checks, `0` AST `assert`s, and `4/4` semantic mutants killed under `-O`, now activated for internal private research-agent admission (separate from Isolation Creation app/QA/Factory).
 
 ---
 
@@ -52,9 +50,9 @@ When humans or AI agents investigate a hard bug, test a hypothesis, or check a p
 
 Pactreason also anchors three bounded inquiry studies plus an observation-contract study:
 
-1. **Distributed vs. individual inquiry:** Fixed-query comparisons show equal outcomes for identical observations, while small separating examples show adaptive querying can help. No universal claim that more agents always outperform one.
-2. **Minimum sufficient evidence & domain resilience:** Characterizes observations that survive loss of trusted source domains. **`DomainResilience.lean`** (inside [`PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip`](PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip)) was independently compiled in **Lean `4.37.1`** (`exit 0`, `8` named declarations, zero axioms, zero `sorryAx`) and its importing false control `DomainResilienceFalse1.lean` rejected for the intended semantic reason (`exit 1`). No Agda mirror or real provenance claim.
-3. **Bounded stopping and pivoting:** Indistinguishable-prefix counterexamples demonstrate that stopping rules save work while necessarily risking missed later solutions (`STOPPED_BLOCKED` is not `DISPROVED`).
+1. **Distributed vs. individual inquiry & complementary certainty:** `DistributedCertainty.lean` (R2, strict Lean `4.37.1` PASS, `0` `sorryAx`, `3/3` internal `Prop` refutations + `3/3` Boolean fixture controls) proves nonempty common surviving hypotheses are required for certainty and missing/empty evidence never certifies affirmation.
+2. **Minimum sufficient evidence & domain resilience:** `DomainResilience.lean` (inside [`PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip`](PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip)) compiled axiom-free in Lean `4.37.1` (`8` declarations, `1/1` semantic FC).
+3. **Bounded durable budgets, honest stopping & cross-stack non-laundering:** `BoundedDurableInquiry.lean` (R2, strict Lean `4.37.1` PASS, `4/4` FC) proves finite proposal-charge bounds under a trusted non-rollback anchor, indistinguishable-prefix honesty (`STOPPED_BLOCKED` does not imply no solution), and balanced positive/negative finite adaptive cost witnesses; `CrossStackNonLaundering.lean` (`3/3` FC) proves missing or stale evidence cannot launder into `researchPass` or `rawPair`. No OS wall-clock claim.
 4. **Minimal QA observation contract (Wave 2C):** `40/40` producer synthetic checks distinguishing runner-init failure, missing/stale/conflicting evidence, crash, incomplete cleanup, and custody loss — enforcing that a complete observation never implies QA `PASS`. Real runner integration remains **`NOT_RUN`**.
 
 ---

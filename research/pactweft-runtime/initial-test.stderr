@@ -1,0 +1,28 @@
+test_anchor_and_restart (__main__.Test.test_anchor_and_restart) ... ok
+test_candidate_ack_seal (__main__.Test.test_candidate_ack_seal) ... ok
+test_changed_artifact (__main__.Test.test_changed_artifact) ... ok
+test_charge_duplicate_stale_protected_budget (__main__.Test.test_charge_duplicate_stale_protected_budget) ... ok
+test_custody_lineage_and_two_nonprogress (__main__.Test.test_custody_lineage_and_two_nonprogress) ... FAIL
+test_evidence_pins (__main__.Test.test_evidence_pins) ... ok
+test_frame_canonical (__main__.Test.test_frame_canonical) ... ok
+test_git_object_id (__main__.Test.test_git_object_id) ... ok
+test_lock_and_paths (__main__.Test.test_lock_and_paths) ... ok
+test_mismatch_and_unknown (__main__.Test.test_mismatch_and_unknown) ... ok
+test_pending_and_corruption (__main__.Test.test_pending_and_corruption) ... ok
+test_raw_pair (__main__.Test.test_raw_pair) ... ok
+test_seven (__main__.Test.test_seven) ... ok
+test_stale_aba (__main__.Test.test_stale_aba) ... ok
+test_wrong_context_and_occurrence (__main__.Test.test_wrong_context_and_occurrence) ... ok
+
+======================================================================
+FAIL: test_custody_lineage_and_two_nonprogress (__main__.Test.test_custody_lineage_and_two_nonprogress)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_pactweft.py", line 100, in test_custody_lineage_and_two_nonprogress
+    self.assertEqual(self.st()["used"],7)
+AssertionError: 6 != 7
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.231s
+
+FAILED (failures=1)

@@ -1,0 +1,3 @@
+# Staging integrity
+
+Native producer R2 artifact was sealed; original source manifest SHA-256 0d0b2e81ce0f022041f7eb123202a24a5288dc0379ec5aa6e55584a6e59e28ba. The exact CLI and tests are unchanged. One historical initial-test stderr path was screened from the private filesystem; original SHA-256 c8cf1bdb10a6576d296c8c2a9064b745f4efffc54167387adca7d7c268ca5687, screened SHA-256 93cf3708ce7a06b06b3a1dcc314201bb81e295a900eb3d4d19470f424ad2b6f5. The original is retained locally. This was a mistaken expected charge count (7 rather than actual 6), not a weakened runtime guard. All three final recorded runs report 15/15 PASS; native macOS replay pending. No system/QA/production change.
