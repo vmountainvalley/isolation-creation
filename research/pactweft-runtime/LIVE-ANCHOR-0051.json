@@ -1,0 +1,34 @@
+{
+  "candidate": {
+    "artifact_sha": "7ab7b52164878dcc372c410781d9951d07adebf6a909d2b29284932bcad0c4f0",
+    "base_sha": "d5594dcdfea2ce57e68d7e0ee787115e24d9adc6",
+    "branch": "research/pactweft-docs-stage",
+    "epoch": 1,
+    "repo": "vmountainvalley/isolation-creation-staging",
+    "verifier_version": "Agda-2.9.0-safe-without-K"
+  },
+  "frame_sha": "83492715626903eb6e7601933e63f0c3cc5133656a27caa96cb95a5ae6effd64",
+  "label": "INTERNAL_AGENT_RUNTIME_PILOT_R2",
+  "operation": "seal",
+  "prior_anchor": "f364b9dd21c46b9a5b33af80abd7a1a68c5c403d88e172fe33be01bc83f7f674",
+  "request": {
+    "attestation": {
+      "actor": "dot",
+      "approval_sha": "18c89db102c7fa4f55104547d8ee9cff7a7c1bb509735c9713619bf9af94de38",
+      "issuer": "dot"
+    },
+    "context_sha": "0175d233f0e458afde82052d977e927e3ae88593980e8c802dcd8ba8e18b63b4",
+    "id": "agda-anchor-recovery-007",
+    "receipt": "agda-anchor-recovery-007.closure.ack",
+    "receipt_sha": "83492715626903eb6e7601933e63f0c3cc5133656a27caa96cb95a5ae6effd64"
+  },
+  "result": {
+    "anchor": "90a53cb6489300b67f89c6126e9810caf12641d8da3526aa95603107411c9a19",
+    "context_sha": "0175d233f0e458afde82052d977e927e3ae88593980e8c802dcd8ba8e18b63b4",
+    "status": "FINAL_PASS",
+    "used": 12
+  },
+  "sequence": 51,
+  "studio_evidence_commit": "9037d718c804a8f53d6189916062c9f749970000",
+  "studio_evidence_sha": "37f277a58d6ea85fd6e64dbc208ff98ac48e889f13560f6d797a7315b382e17c"
+}
