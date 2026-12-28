@@ -16,7 +16,17 @@
 
 **One rule across all three:** *Unknown stays unknown.* Missing data, stale context, conflicting observations, or failed verification never become `PASS`.
 
-**Why the math matters:** Specific rules are checked with Lean 4.37.1, `--safe` Agda 2.9.0, and deterministic offline harnesses — including deliberate false controls that must fail for the right semantic reason.
+## What We're Learning (And Why We Run It Live on Our Own Agents)
+
+We're learning the difference between **trusting somebody** and **having enough evidence to trust a specific claim**:
+
+- **Merge without blind trust:** Two disconnected groups can combine their records without counting the same contribution twice or automatically trusting each other.
+- **Missing evidence is never a yes — or an accusation:** A final decision requires matching, scoped evidence. Absence stays `UNKNOWN`.
+- **Signatures are not intent or custody:** Even a valid cryptographic signature cannot by itself prove who actually controlled the key or that somebody intended an action.
+- **Stopping is not disproving:** A stopped investigation does not mean no solution exists — it means the evidence or finite budget ran out.
+- **Safe `HOLD` retirement & crash recovery:** Running Pactweft live across **two independent AI model families** (OpenAI ChatGPT as cloud coordinator & research builders; Google Antigravity on local hardware as independent native proof referee and fail-closed auto-publisher) surfaced a real systems problem: evidence can survive disagreement, **and** an unresolved `HOLD` needs a safe way to retire without laundering into a `PASS` or refunding spent budget — alongside crash/restart anchor recovery. Both properties are now formally modeled and checked below (`HoldLifecycle` and `ExternalAnchorRecovery`).
+
+Instead of letting one LLM tell another LLM *"looks good to me,"* every research claim must pass **real proof checkers** (**12 / 12** strict Lean `4.37.1` modules with `48` direct semantic false controls, plus **9 / 9** sealed `--safe --without-K` Agda `2.9.0` constructive mirrors with **`44 / 44`** `[UnequalTerms]` semantic false controls) before entering [`PACTWEFT-FINAL-PASS-LEDGER.md`](PACTWEFT-FINAL-PASS-LEDGER.md).
 
 ---
 
@@ -24,6 +34,7 @@
 
 | Guide | What it covers | Status / Boundary |
 | --- | --- | --- |
+| [**Sealed `FINAL_PASS` Public Ledger**](PACTWEFT-FINAL-PASS-LEDGER.md) | Live auto-published index of all **9 / 9** sealed `--safe --without-K` Agda `2.9.0` mirrors (**44 / 44** `[UnequalTerms]` controls) and retained closure anchors | Live fail-closed public ledger |
 | [**Pactweft — 3-Protocol Stack**](PACTWEFT.md) | Umbrella overview connecting Pactbraid, Pacttally, and Pactreason, plus evidence table | Research umbrella only; not a 4th protocol |
 | [**Pactbraid — Offline Agreements**](PACTBRAID.md) | Full guide to rosters, conflicting record pairs, multi-partition merge, and Chapter 14 bilateral agreements | Bounded math checked; J6-A/B & no-framing `NOT_PROVED` |
 | [**Pacttally — Mutual Work Receipts**](PACTTALLY.md) | Full guide to optional non-monetary work receipts, `CTR-1/3/4` rules, R3–R5 models, and bilateral exchange concept | Bounded R4/R5 checked; bilateral exchange `NOT_IMPLEMENTED` |

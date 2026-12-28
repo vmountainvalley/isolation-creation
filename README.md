@@ -31,7 +31,7 @@ Download and try the native Apple Silicon macOS practice app locally — no acco
 
 ## Pactweft — Offline-First Protocol Research
 
-[**Pactweft**](research/pactweft/README.md) is the separate research umbrella for three modular, offline-first protocol designs exploring how independent communities can cooperate without a central server, global live quorum, or cryptocurrency:
+[**Pactweft**](research/pactweft/README.md) explores the difference between **trusting somebody** and **having enough scoped, falsifiable evidence to trust a specific claim** — designed for both disconnected human communities and multi-AI engineering teams that cannot rely on a central authority or blind agreement:
 
 | Protocol | What it explores | Guide |
 | --- | --- | --- |
@@ -44,8 +44,8 @@ Download and try the native Apple Silicon macOS practice app locally — no acco
 | Track | Verifier | Verified Scope | Link |
 | --- | --- | --- | --- |
 | **Lean 4 Models** | Lean `4.37.1` (`-DwarningAsError=true`) | **12 / 12** strict active modules · `0` `sorryAx` · **48** direct importing semantic false controls rejected | [RESEARCH-STATUS.md](research/pactweft/RESEARCH-STATUS.md) |
-| **Agda Mirrors** | Agda `2.9.0` (`--safe --without-K`) | **5 / 5** sealed `FINAL_PASS` constructive mirrors · `0` postulates · **22 / 22** `[UnequalTerms]` semantic false controls rejected | [PACTWEFT-FINAL-PASS-LEDGER.md](research/pactweft/PACTWEFT-FINAL-PASS-LEDGER.md) |
-| **Agent Runtime Pilot** | Python `3.9+` stdlib (`normal` / `-O` / repeat) | `15/15` controls on Linux & macOS + `4/4` mutation controls killed (governs our internal research-agent admission loop) | [research/pactweft-runtime/](research/pactweft-runtime/README.md) |
+| **Agda Mirrors** | Agda `2.9.0` (`--safe --without-K`) | **9 / 9** sealed `FINAL_PASS` constructive mirrors · `0` postulates · **44 / 44** `[UnequalTerms]` semantic false controls rejected | [PACTWEFT-FINAL-PASS-LEDGER.md](research/pactweft/PACTWEFT-FINAL-PASS-LEDGER.md) |
+| **Agent Runtime Pilot** | Python `3.9+` stdlib (`normal` / `-O` / repeat) | `15/15` controls on Linux & macOS + `4/4` mutation controls killed — running live across **OpenAI ChatGPT** (cloud coordinator/builders) and **Google Antigravity** (independent local proof referee & auto-publisher) | [research/pactweft-runtime/](research/pactweft-runtime/README.md) |
 | **Offline Stress Test** | Bounded disconnection model | *Why Mars?* — how Pactbraid, Pacttally, and Pactreason behave under multi-minute/multi-day partitions | [EARTH-MARS-STRESS-TEST.md](research/pactweft/EARTH-MARS-STRESS-TEST.md) |
 
 > [!IMPORTANT]
