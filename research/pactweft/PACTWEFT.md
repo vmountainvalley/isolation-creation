@@ -28,8 +28,9 @@ All current native proof counts and exact archive SHA-256 digests are tracked in
 
 ## Runtime Status
 
-- **R3 Fresh-Start Research Preview ([`research/pactweft-runtime/PACTWEFT-R3-FRESH-RELEASE.md`](../pactweft-runtime/PACTWEFT-R3-FRESH-RELEASE.md)):** Independent fresh-start tests passed on Linux and macOS `arm64` (POSIX coordinator + local bare-Git CAS demo) and Windows `x86_64` (`TEST_ONLY` native NTFS demo + mock controls). **Windows native `REAL` coordinator remains `NOT_STARTED`; real remote network transport remains `NOT_RUN`; provider token counts `NOT_AVAILABLE` / savings `NOT_MEASURED`.**
-- **Historical R2 Pilot ([`research/pactweft-runtime/README.md`](../pactweft-runtime/README.md)):** Preserved POSIX research pilot (`15/15` Linux/macOS checks, `4/4` mutants rejected), not native Windows-qualified.
+- **Current — R4.3 Cross-Platform Research Preview ([`research/pactweft-runtime/PACTWEFT-R4.3-PREVIEW-RELEASE.md`](../pactweft-runtime/PACTWEFT-R4.3-PREVIEW-RELEASE.md)):** Thinner signed-Git `TEST_ONLY` implementation of Pactbraid, Pacttally, and Pactreason with a [ChatGPT cloud-only quickstart](../pactweft-runtime/PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md), [starter prompt](../pactweft-runtime/PACTWEFT-R4.3-DOT-STARTER-PROMPT.md), and [9-worker team topology](../pactweft-runtime/PACTWEFT-R4.3-TEAM-TOPOLOGY.md). Independently tested on Linux (`60/60` Q + `15/15` regression + `3` recovery + `378` trace obs), macOS `arm64` (`15/15` + two `20/20` launcher runs), and Windows `x86_64` (`12/12` + 8-case launcher matrix + `7/7 × 3` NTFS junction controls), plus `1` completed bounded cloud trial task and fresh `9/9` standby team enrollment (`0/40` proposals). **Not production security, real remote network transport, or per-person cryptographic identity; provider token counts `NOT_AVAILABLE` / savings `NOT_MEASURED`.**
+- **Historical — R3 Fresh-Start Preview ([`research/pactweft-runtime/PACTWEFT-R3-FRESH-RELEASE.md`](../pactweft-runtime/PACTWEFT-R3-FRESH-RELEASE.md)):** Preserved earlier POSIX + Windows `TEST_ONLY` preview (archived prior to R4.3).
+- **Historical — R2 Pilot ([`research/pactweft-runtime/README.md`](../pactweft-runtime/README.md)):** Preserved POSIX research pilot (`15/15` Linux/macOS checks, `4/4` mutants rejected), not native Windows-qualified.
 
 ## One rule across all three
 

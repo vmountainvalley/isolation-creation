@@ -1,6 +1,29 @@
 # Pactweft agent runtime research
 
-**New teams: start with [the R3 fresh-start preview](PACTWEFT-R3-FRESH-RELEASE.md) and [copy-ready onboarding prompt](PACTWEFT-R3-QUICKSTART-PROMPT.md).** Linux and independent native macOS fresh-start tests, and Windows native TEST_ONLY demos, passed. No history import or migration is required. Real remote deployment and Windows REAL authority are not qualified. The R2 record below is historical evidence, retained unchanged in scope.
+## Current preview: Pactweft R4.3 (signed Git + policy, `TEST_ONLY`)
+
+**New teams and ChatGPT cloud-only research labs: start with [the R4.3 preview release index](PACTWEFT-R4.3-PREVIEW-RELEASE.md), [R4.3 cloud quickstart](PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md), [copy-paste starter prompt](PACTWEFT-R4.3-DOT-STARTER-PROMPT.md), and [team topology](PACTWEFT-R4.3-TEAM-TOPOLOGY.md).**
+
+- **What R4.3 is:** A thinner cross-platform signed-Git `TEST_ONLY` practice runtime combining **Pactbraid** (single-writer custody and conflict retention), **Pacttally** (scoped bilateral signed role receipts and closure), and **Pactreason** (precharged bounded inquiry and honest `UNKNOWN`/`HOLD`) into one canonical signed Git history — no redundant second journal.
+- **ChatGPT cloud-only research lab:** Spin up a brand-new independent workspace with fresh counters, one sole coordinator, a separate builder and independent replayer, bounded inquiry, and safe worker scaling without touching local devices, existing ledgers, or real credentials. See [`PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md`](PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md) and [`PACTWEFT-R4.3-DOT-STARTER-PROMPT.md`](PACTWEFT-R4.3-DOT-STARTER-PROMPT.md).
+- **Cross-platform qualification (`TEST_ONLY`):** Independently verified on **Linux** (`60/60` Q controls, `15/15` regression processes, `3` lost-ack recovery replays, `378` matching trace observations), **macOS `arm64`** (`15/15` core processes + two `20/20` `Launch-R4-Preview.command` runs), and **Windows `x86_64`** (`12/12` core processes, 8-case `Launch-R4-Preview.cmd` matrix with `3` positive `20/20` runs and `5` expected `HOLD`s, plus `7/7 × 3` native NTFS junction/regular-file controls in [`PACTWEFT-R4.3-WINDOWS-ENV-TEST-SUPPLEMENT.zip`](PACTWEFT-R4.3-WINDOWS-ENV-TEST-SUPPLEMENT.zip)). See [`R4.3-PREVIEW-AND-CLOUD-TRIAL-STATUS.md`](R4.3-PREVIEW-AND-CLOUD-TRIAL-STATUS.md).
+- **Actual internal deployment (`1` coordinator, `9` enrolled workers, `2` model families, `3` physical verification nodes):**
+
+| Execution environment | Agents |
+| --- | --- |
+| **OpenAI ChatGPT cloud** *(no personal computer required)* | **Dot** coordinator + **Architect**, **Crypto**, **Ops**, **QA**, **Math-A**, and **Math-B** |
+| **Mac Studio, Apple Silicon** *(physical device)* | **Studio Gemini**: native independent replay and approved public publisher |
+| **Windows `x86_64`** *(physical device)* | **Windows Gemini**: native Windows verification |
+| **Mac Mini, Apple Silicon** *(physical device)* | **Gemini Mini QA**: independent native app QA/replay |
+
+- **Cloud-to-device boundaries & honest limits:** The six OpenAI ChatGPT cloud workers need no personal computer, while the three Google Gemini nodes run on actual local devices. Candidates, checksums, and receipts move across **private GitHub staging** as the shared evidence exchange — never by granting cloud workers direct local device access — while **Dot** records signed-Git custody and bilateral receipts across two separate disposable test role gateways (builder and replayer). Our prior bounded cloud trial completed **1** scoped task (`FINAL_EXECUTABLE_PASS`); the fresh full-team R4.3 cohort (`9/9` worker readiness receipts verified) started at `0/40` proposals with historical R3/R2 ledgers archived. **Observed standby worker readiness is neither nine completed tasks nor production cryptographic identity authentication**, disposable gateway keys do not authenticate nine individual people or provider accounts, and R4.3 is **not** production security, remote transport qualification, or an Isolation Creation Build 47 app change. Actual provider token telemetry remains **`NOT_AVAILABLE`** and token/cost savings remain **`NOT_MEASURED`**.
+
+## Preserved historical previews (R3 and R2)
+
+All prior runtime previews remain preserved verbatim as historical downloads and evidence (do not substitute older guides when setting up a fresh R4.3 workspace):
+
+- **Historical R3 fresh-start preview:** [R3 release index](PACTWEFT-R3-FRESH-RELEASE.md) and [historical R3 onboarding prompt](PACTWEFT-R3-QUICKSTART-PROMPT.md) (POSIX coordinator + local bare-Git CAS and Windows `TEST_ONLY` NTFS demos; archived intact prior to R4.3).
+- **Historical R2 pilot (`INTERNAL_AGENT_RUNTIME_PILOT_R2`):** Preserved below unchanged in scope.
 
 ## Historical R2 pilot
 
