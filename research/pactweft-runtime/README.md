@@ -1,4 +1,8 @@
-# Pactweft local agent runtime pilot
+# Pactweft agent runtime research
+
+**New teams: start with [the R3 fresh-start preview](PACTWEFT-R3-FRESH-RELEASE.md) and [copy-ready onboarding prompt](PACTWEFT-R3-QUICKSTART-PROMPT.md).** Linux and independent native macOS fresh-start tests, and Windows native TEST_ONLY demos, passed. No history import or migration is required. Real remote deployment and Windows REAL authority are not qualified. The R2 record below is historical evidence, retained unchanged in scope.
+
+## Historical R2 pilot
 
 INTERNAL_AGENT_RUNTIME_PILOT_R2 — local research coordination only. Separate successor inspired by the four conceptual Gate2 contracts, not equivalent to the sealed fixture or mathematical proofs. Never launches a process, sends a message, changes an agent prompt, modifies an app, performs network I/O, or checks a repository remotely. Coordinator manually uses the ledger before a real agent assignment; actual worker actions are outside its authority.
 
@@ -14,11 +18,11 @@ In our internal research workflow ([website overview](https://isolation-creation
 
 **Actual `HOLD` → corrected successor case:** An early bounded-inquiry Agda candidate (`agda-bounded-inquiry-003`) failed native Agda parsing and was retained privately as `HOLD_UNKNOWN` with zero completion credit. Only its corrected successor (`agda-bounded-inquiry-003-r2`), which passed native `--safe --without-K` compilation and all `4/4` intended `[UnequalTerms]` semantic negative controls, was sealed (`LIVE-ANCHOR-0033.json`) and published.
 
-## Code-enforced R2 checks vs. cooperative operating norms vs. proposed R3
+## Historical R2 checks and cooperative operating norms
 
 - **Code-enforced by `pactweft_agent.py` (when invoked on a POSIX filesystem):** Canonical `PW1` binary framing, local hash-chained journal, independent retained external anchor check, exact no-follow byte re-reads of candidates/receipts/evidence, single-writer conflict frame retention, precharged finite proposal budget, and two-round nonprogress stop (`15/15` checks on Linux & macOS in normal/`-O`/repeat runs; `4/4` semantic mutants rejected).
 - **Cooperative operating norms (outside CLI authority):** Agent dispatch, bounded parallel slots, cross-model independence, and external anchor custody depend on cooperative operator discipline; this CLI enforces no OS-wide isolation, access-control lock, real cryptographic signatures, production consensus, or proof of real-world work/intent.
-- **Platform boundary & proposed R3 work:** R2 requires POSIX Python `3.9+` standard library (`fcntl`/POSIX file-mode semantics) and is **not native Windows-qualified**. Proposed R3 successors (native Windows support, safe automated `HOLD` retirement/crash recovery, and structured provider-reported token-efficiency measurement) are **not yet implemented or qualified**; compact receipts alone do not establish overall workflow cost savings, and **no token savings are claimed**.
+- **Platform boundary:** R2 requires POSIX Python `3.9+` standard library (`fcntl`/POSIX file-mode semantics) and is **not native Windows-qualified**. The separate R3 fresh-start preview includes local POSIX and Windows TEST_ONLY demonstrations and provider-usage accounting support where actual telemetry is available. Real remote authority, Windows REAL activation, and arbitrary power-loss durability remain unqualified. Compact receipts alone do not establish overall workflow cost savings; **no token savings are claimed**.
 
 ## Setup and use (Python 3.9+, POSIX local filesystem, standard library)
 
