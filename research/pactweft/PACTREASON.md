@@ -38,28 +38,31 @@ When humans or AI agents investigate a hard bug, test a hypothesis, or check a p
 
 ---
 
-## Offline Integration Gates (Isolated Research Only)
+## Offline Integration Gates & Runtime Previews (Isolated Research Only)
 
 - **Gate 1 (offline merged controller + runtime candidate):** Combined the frozen controller policy and runtime adapter in an isolated offline harness (normal, `-O`, and repeat modes, semantic mutations, restart/rollback, bounded pipes, and timeout handling).
 - **Gate 2 (isolated real local-readback adapter — [`PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip`](PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip)):** Reads actual local file hashes, Git revision hashes, verifier binary identity, OS lock/lease, exit status, and bounded output against a disposable fixture repo (`149/149` checks, `12/12` semantic negatives; **no live Factory/QA/app wiring**).
-- **Internal Agent Runtime Pilot ([`research/pactweft-runtime/`](../pactweft-runtime/README.md), `INTERNAL_AGENT_RUNTIME_PILOT_R2`):** Pure standard-library Python CLI (`pactweft_agent.py`) independently replayed on Linux (`Python 3.12.16`) and macOS (`Python 3.9.6`) with `15/15` normal/`-O`/repeat checks, `0` AST `assert`s, and `4/4` semantic mutants killed under `-O`, now activated for internal private research-agent admission (separate from Isolation Creation app/QA/Factory).
+- **Pactweft R3 Fresh-Start Research Preview ([`research/pactweft-runtime/PACTWEFT-R3-FRESH-RELEASE.md`](../pactweft-runtime/PACTWEFT-R3-FRESH-RELEASE.md)):** Fresh-start R3 coordinator preview with zero migration required, adding guarded external reservation/commit/readback contracts, explicit `HOLD_UNKNOWN` retirement, distinct formal vs. executable closure verdicts, and provider-usage accounting hooks (`NOT_AVAILABLE` when unexposed; savings `NOT_MEASURED`). Passed fresh-start tests on Linux, independent native macOS `arm64` (`Python 3.9.6` & `3.14.9`), and Windows `x86_64` (`TEST_ONLY` native NTFS demo + mock controls). **Windows native `REAL` coordinator remains `NOT_STARTED`; real remote network transport remains `NOT_RUN`.**
+- **Historical R2 Pilot ([`research/pactweft-runtime/README.md`](../pactweft-runtime/README.md), `INTERNAL_AGENT_RUNTIME_PILOT_R2`):** Preserved POSIX Python CLI (`pactweft_agent.py`, `15/15` checks on Linux/macOS, `4/4` semantic mutants rejected; not native Windows-qualified; separate from app/QA/Factory).
 
 ---
 
-## Open Inquiry Research Tracks
+## Checked Inquiry Research Tracks (2026-12-28)
 
-Pactreason also anchors three bounded inquiry studies plus an observation-contract study:
+Pactreason anchors three formally checked inquiry studies plus a synthetic QA observation-contract study:
 
-1. **Distributed vs. individual inquiry & complementary certainty:** `DistributedCertainty.lean` (R2, strict Lean `4.37.1` PASS, `0` `sorryAx`, `3/3` internal `Prop` refutations + `3/3` Boolean fixture controls) proves nonempty common surviving hypotheses are required for certainty and missing/empty evidence never certifies affirmation.
-2. **Minimum sufficient evidence & domain resilience:** `DomainResilience.lean` (inside [`PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip`](PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip)) compiled axiom-free in Lean `4.37.1` (`8` declarations, `1/1` semantic FC).
-3. **Bounded durable budgets, honest stopping & cross-stack non-laundering:** `BoundedDurableInquiry.lean` (R2, strict Lean `4.37.1` PASS, `4/4` FC) proves finite proposal-charge bounds under a trusted non-rollback anchor, indistinguishable-prefix honesty (`STOPPED_BLOCKED` does not imply no solution), and balanced positive/negative finite adaptive cost witnesses; `CrossStackNonLaundering.lean` (`3/3` FC) proves missing or stale evidence cannot launder into `researchPass` or `rawPair`. No OS wall-clock claim.
-4. **Minimal QA observation contract (Wave 2C):** `40/40` producer synthetic checks distinguishing runner-init failure, missing/stale/conflicting evidence, crash, incomplete cleanup, and custody loss — enforcing that a complete observation never implies QA `PASS`. Real runner integration remains **`NOT_RUN`**.
+1. **Distributed vs. individual inquiry & complementary certainty:** `DistributedCertainty.lean` (R2, strict Lean `4.37.1` PASS, `0` `sorryAx`, `3/3` internal `Prop` refutations + `3/3` Boolean fixture controls) proves nonempty common surviving hypotheses are required for certainty and missing/empty evidence never certifies affirmation. *(No Agda mirror yet.)*
+2. **Minimum sufficient evidence & domain resilience:** `DomainResilience.lean` (inside [`PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip`](PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip)) compiled axiom-free in Lean `4.37.1` (`8` declarations, `1/1` semantic FC). *(No Agda mirror yet.)*
+3. **Bounded durable budgets, `HOLD` lifecycle, honest stopping & cross-stack non-laundering:**
+   - Strict Lean `4.37.1`: `BoundedDurableInquiry.lean` R2 (`4/4` FC) proves finite proposal-charge bounds under a trusted non-rollback anchor, indistinguishable-prefix honesty (`STOPPED_BLOCKED` does not imply no solution), and balanced positive/negative finite adaptive cost witnesses; `CrossStackNonLaundering.lean` (`3/3` FC) proves missing or stale evidence cannot launder into `researchPass` or `rawPair`.
+   - Sealed `--safe --without-K` Agda `2.9.0` mirrors ([`PACTWEFT-FINAL-PASS-LEDGER.md`](PACTWEFT-FINAL-PASS-LEDGER.md)): `agda-bounded-inquiry-003-r2` (`4/4`), `agda-cross-stack-nonlaundering-005` (`4/4`), `agda-hold-lifecycle-006` (`7/7`), `agda-anchor-recovery-007` (`4/4`), `agda-lifecycle-anchor-composition-011` (`4/4`), `r3-budget-observation-scope-020` (`7/7`), `r3-multi-held-settlement-021` (`7/7`), and `r3-method-verdict-nonlaundering-023` (`6/6`). No OS wall-clock or token-savings claim.
+4. **Minimal QA observation contract (Wave 2C):** Producer-reported `40/40` synthetic checks distinguishing runner-init failure, missing/stale/conflicting evidence, crash, incomplete cleanup, and custody loss — enforcing that a complete observation never implies QA `PASS`. Original script `TRANSFER_PENDING`; real runner integration remains **`NOT_RUN`**.
 
 ---
 
 ## Sealed Archives & Related Reading
 
-- **Staged archives:** [`PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip`](PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip) ([`.sha256`](PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip.sha256)) · [`PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip`](PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip) ([`.sha256`](PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip.sha256))
+- **Staged archives:** [`PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip`](PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip) ([`.sha256`](PACTREASON-GATE2-LOCAL-ADAPTER-PILOT.zip.sha256)) · [`PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip`](PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip) ([`.sha256`](PACTWEFT-WAVE1-2-PARTIAL-NATIVE-CANDIDATES.zip.sha256)) · [`PACTWEFT-FINAL-PASS-LEDGER.md`](PACTWEFT-FINAL-PASS-LEDGER.md)
 - **Operating playbooks:** [Adversarial Verification Playbook](../workflows/ADVERSARIAL-VERIFICATION-PLAYBOOK.md) · [Gate & Staging Workflow](../workflows/GATE-AND-STAGING-WORKFLOW.md) · [Team Operating Model](../workflows/TEAM-OPERATING-MODEL.md)
 - **Part of the Pactweft stack:** [Pactweft Overview](PACTWEFT.md) · [Pactbraid (Agreements)](PACTBRAID.md) · [Pacttally (Work Receipts)](PACTTALLY.md) · [Earth–Mars Stress Test](EARTH-MARS-STRESS-TEST.md) · [Dated Research Status](RESEARCH-STATUS.md)
 
@@ -67,6 +70,6 @@ Pactreason also anchors three bounded inquiry studies plus an observation-contra
 
 ## Explicit Limits
 
-Pactreason does **not** establish live CI/QA enforcement, real-world provenance or cryptographic authenticity, general wall-clock optimality, worker quality guarantees, or Isolation Creation release authorization.
+Pactreason does **not** establish live CI/QA enforcement, real-world provenance or cryptographic authenticity, general wall-clock optimality, token/cost savings, worker quality guarantees, independent human expert peer review, comparative novelty, or Isolation Creation release authorization.
 
 [← Pacttally](PACTTALLY.md) · [Back to Research Index](README.md) · [Operating Workflows →](../workflows/README.md)
