@@ -1,7 +1,11 @@
 # Pactweft R4.3: start with your own Dot
 
-Copy and paste this into ChatGPT or your cloud coding assistant after the linked R4.3 preview is public:
+Copy and paste this into ChatGPT or a capable cloud coding assistant:
 
-> Read and follow https://github.com/vmountainvalley/isolation-creation/blob/main/research/pactweft-runtime/PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md. Start a fresh cloud-only Pactweft R4.3 TEST_ONLY workspace for me. Verify the exact release archives, run the provided rehearsal yourself, give me the actual evidence, then help me assign one bounded task to an independent builder and replayer. No local computers, existing ledgers, real credentials, production effects or public writes without my approval. Do not claim success without the exact checker result and independent receipt. Keep proposal counters separate from actual token usage.
+> Set up my own independent cloud-based AI research lab using Pactweft R4.3. Follow the public quickstart:
+>
+> [https://github.com/vmountainvalley/isolation-creation/blob/main/research/pactweft-runtime/PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md](https://github.com/vmountainvalley/isolation-creation/blob/main/research/pactweft-runtime/PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md)
+>
+> Verify the exact release checksums, run the TEST_ONLY rehearsal in a fresh private cloud workspace, and show me the actual exit codes and receipts. Keep everything private using only authorized cloud resources — do not touch my local computer, credentials, or external systems, and never mark anything passed without an independent check. Once the rehearsal passes, help me pick my first bounded research problem and wait for my go-ahead before starting the first cycle.
 
-The public path is prospective until the release owner confirms publication. Do not substitute R3 or unpinned files.
+The R4.3 preview is public. Do not substitute R3 or unpinned files. For public contributions, a documentation observation or one-sentence correction can be [posted to the existing project issue](https://github.com/vmountainvalley/isolation-creation/issues/1); this is separate from starting your own private research lab. No fork or paid AI is required to offer a comment.

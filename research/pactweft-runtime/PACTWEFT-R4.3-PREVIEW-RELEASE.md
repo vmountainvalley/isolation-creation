@@ -2,6 +2,8 @@
 
 Release scope: TEST_ONLY practice runtime, not production security or arbitrary work verification. The owner approved publishing this preview after all nine existing workers acknowledged the fresh internal coordinator. Our prior trial closed one actual scoped cloud task; the fresh cohort started with zero counters. [Team topology](PACTWEFT-R4.3-TEAM-TOPOLOGY.md) | [Cloud quickstart](PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md) | [Copy-paste starter](PACTWEFT-R4.3-DOT-STARTER-PROMPT.md).
 
+Documentation revision R4.3 docs R2 clarifies the reader's approval before first task admission. Runtime archives and original checksums are unchanged; the original public snapshot remains available in Git history.
+
 ## Exact release files
 
 | File | SHA-256 |
@@ -10,8 +12,8 @@ Release scope: TEST_ONLY practice runtime, not production security or arbitrary 
 | [PACTWEFT-R4.3-ONE-CLICK-TEST-ONLY.zip](PACTWEFT-R4.3-ONE-CLICK-TEST-ONLY.zip) | `bf7e3988d1bd103c3e859bbd9abcb5e43bf752af1f227f31c25088b9f50d9d81` |
 | [PACTWEFT-R4.3-WINDOWS-ENV-TEST-SUPPLEMENT.zip](PACTWEFT-R4.3-WINDOWS-ENV-TEST-SUPPLEMENT.zip) | `786395f62181e02e3882e124a53e54e7399dddfbccc68c3a3f336c99471f5f42` |
 | [PACTWEFT-FRESH-R43-COORDINATOR-TEST-ONLY-CANDIDATE.zip](PACTWEFT-FRESH-R43-COORDINATOR-TEST-ONLY-CANDIDATE.zip) | `123744fa723077fcfaa6bd57292bb153df935e3373a110295424aeb9907264a2` |
-| [PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md](PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md) | `bc21c09b777ff7939335a74b7c63b675273ee2ec79c371b16c2c9acb0fefd72a` |
-| [PACTWEFT-R4.3-DOT-STARTER-PROMPT.md](PACTWEFT-R4.3-DOT-STARTER-PROMPT.md) | `0634e6ef4fd28677decc25fccf235bff38df4223d25cb4830cfbd34c400b9053` |
+| [PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md](PACTWEFT-R4.3-CLOUD-QUICKSTART-PROMPT.md) | `19c54423095fa0af94d559137dc8083fccf22a6d6cadcb837129690e76305617` |
+| [PACTWEFT-R4.3-DOT-STARTER-PROMPT.md](PACTWEFT-R4.3-DOT-STARTER-PROMPT.md) | `55463ed2c2dc856da172d2937c5de0c4313accf61772d89673012aa42a1eea2d` |
 | [R4.3-PREVIEW-AND-CLOUD-TRIAL-STATUS.md](R4.3-PREVIEW-AND-CLOUD-TRIAL-STATUS.md) | `33ec0d3aada8acb8f56369062836e52216f228c13f654453be6311de0f9b0d2b` |
 | [PACTWEFT-R4.3-TEAM-TOPOLOGY.md](PACTWEFT-R4.3-TEAM-TOPOLOGY.md) | `b515f9f231f304b05c6a67ecc358b585d29274936034e85ab493e846966e4ec3` |
 
