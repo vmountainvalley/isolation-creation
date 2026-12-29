@@ -44,7 +44,7 @@ Download and try the native Apple Silicon macOS practice app locally — no acco
 | Track | Verifier | Verified Scope | Link |
 | --- | --- | --- | --- |
 | **Lean 4 Models** | Lean `4.37.1` (`-DwarningAsError=true`) | **12 / 12** strict active modules · `0` `sorryAx` · **48** direct importing semantic false controls rejected | [RESEARCH-STATUS.md](research/pactweft/RESEARCH-STATUS.md) |
-| **Agda Mirrors** | Agda `2.9.0` (`--safe --without-K`) | **11 / 11** sealed `FINAL_PASS` constructive mirrors · `0` postulates · **53 / 53** `[UnequalTerms]` semantic false controls rejected | [PACTWEFT-FINAL-PASS-LEDGER.md](research/pactweft/PACTWEFT-FINAL-PASS-LEDGER.md) |
+| **Agda Mirrors** | Agda `2.9.0` (`--safe --without-K`) | **13 / 13** sealed `FINAL_PASS` constructive mirrors · `0` postulates · **67 / 67** `[UnequalTerms]` semantic false controls rejected | [PACTWEFT-FINAL-PASS-LEDGER.md](research/pactweft/PACTWEFT-FINAL-PASS-LEDGER.md) |
 | **Agent Runtime Pilot** | Python `3.9+` POSIX stdlib (`normal` / `-O` / repeat) | `15/15` controls on Linux & macOS + `4/4` mutation controls killed (not native Windows-qualified) — running live across **OpenAI ChatGPT** (coordinator/builders) and **Google Antigravity** (independent native replayer & authorized public research publisher) | [research/pactweft-runtime/](research/pactweft-runtime/README.md) |
 | **Offline Stress Test** | Bounded disconnection model | *Why Mars?* — how Pactbraid, Pacttally, and Pactreason behave under multi-minute/multi-day partitions | [EARTH-MARS-STRESS-TEST.md](research/pactweft/EARTH-MARS-STRESS-TEST.md) |
 
