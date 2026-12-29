@@ -26,7 +26,7 @@ We're learning the difference between **trusting somebody** and **having enough 
 - **Stopping is not disproving:** A stopped investigation does not mean no solution exists — it means the evidence or finite budget ran out.
 - **Safe `HOLD` retirement & crash recovery:** Running Pactweft live across **two independent AI model families** (OpenAI ChatGPT as cloud coordinator & research builders; Google Antigravity on local hardware as independent native proof referee and fail-closed auto-publisher) surfaced a real systems problem: evidence can survive disagreement, **and** an unresolved `HOLD` needs a safe way to retire without laundering into a `PASS` or refunding spent budget — alongside crash/restart anchor recovery. Both properties are now formally modeled and checked below (`HoldLifecycle` and `ExternalAnchorRecovery`).
 
-Instead of letting one LLM tell another LLM *"looks good to me,"* every research claim must pass **real proof checkers** (**12 / 12** strict Lean `4.37.1` modules with `48` direct semantic false controls, plus **16 / 16** sealed `--safe --without-K` Agda `2.9.0` constructive mirrors with **`86 / 86`** `[UnequalTerms]` semantic false controls) before entering [`PACTWEFT-FINAL-PASS-LEDGER.md`](PACTWEFT-FINAL-PASS-LEDGER.md).
+Instead of letting one LLM tell another LLM *"looks good to me,"* every research claim must pass **real proof checkers** (**12 / 12** strict Lean `4.37.1` modules with `48` direct semantic false controls, plus **18 / 18** sealed `--safe --without-K` Agda `2.9.0` constructive mirrors with **`99 / 99`** `[UnequalTerms]` semantic false controls) before entering [`PACTWEFT-FINAL-PASS-LEDGER.md`](PACTWEFT-FINAL-PASS-LEDGER.md).
 
 ### How We Use Pactweft Today (Live Internal Research Pilot)
 
@@ -34,7 +34,7 @@ Running [`pactweft_agent.py`](../pactweft-runtime/README.md) (`INTERNAL_AGENT_RU
 
 - **Division of responsibility:** **OpenAI ChatGPT** coordinates assignments and builds research candidates; **Google Antigravity** independently replays exact candidate bytes on native proof checkers and acts as the sole authorized fail-closed public research publisher; the **human owner** defines scope and controls application releases separately.
 - **Pactbraid — one accountable writer:** Records assignment, writer, artifact, base revision, view, and lineage, retaining conflicting custody frames instead of silently overwriting them. *(Cooperative custody record — not proof of real identity or an OS-wide access-control lock.)*
-- **Pacttally — two independent receipts:** Binds builder and independent replayer receipts to identical candidate bytes and occurrence; exact duplicates never inflate evidence, and completion requires a separate scoped closure matching both receipts (**16 / 16** sealed public Agda closures so far). *(Acknowledgment is not proof that real-world work occurred or of intent.)*
+- **Pacttally — two independent receipts:** Binds builder and independent replayer receipts to identical candidate bytes and occurrence; exact duplicates never inflate evidence, and completion requires a separate scoped closure matching both receipts (**18 / 18** sealed public Agda closures so far). *(Acknowledgment is not proof that real-world work occurred or of intent.)*
 - **Pactreason — bounded investigation:** Charges proposals before admission, applies a finite budget and two-round nonprogress rule, rejects protected or conflicting requests, and preserves honest `UNKNOWN / HOLD`. *(Stopping does not disprove a claim.)*
 
 **Five-step private staging, replay, and publication trail:**
@@ -57,13 +57,13 @@ Running [`pactweft_agent.py`](../pactweft-runtime/README.md) (`INTERNAL_AGENT_RU
 
 | Guide | What it covers | Status / Boundary |
 | --- | --- | --- |
-| [**Sealed `FINAL_PASS` Public Ledger**](PACTWEFT-FINAL-PASS-LEDGER.md) | Live auto-published index of all **16 / 16** sealed `--safe --without-K` Agda `2.9.0` mirrors (**86 / 86** `[UnequalTerms]` controls) and retained closure anchors | Live fail-closed public ledger |
+| [**Sealed `FINAL_PASS` Public Ledger**](PACTWEFT-FINAL-PASS-LEDGER.md) | Live auto-published index of all **18 / 18** sealed `--safe --without-K` Agda `2.9.0` mirrors (**99 / 99** `[UnequalTerms]` controls) and retained closure anchors | Live fail-closed public ledger |
 | [**Pactweft — 3-Protocol Stack**](PACTWEFT.md) | Umbrella overview connecting Pactbraid, Pacttally, and Pactreason, plus evidence table | Research umbrella only; not a 4th protocol |
 | [**Pactbraid — Offline Agreements**](PACTBRAID.md) | Full guide to rosters, conflicting record pairs, multi-partition merge, and Chapter 14 bilateral agreements | Bounded math checked; J6-A/B & no-framing `NOT_PROVED` |
 | [**Pacttally — Mutual Work Receipts**](PACTTALLY.md) | Full guide to optional non-monetary work receipts, `CTR-1/3/4` rules, R3–R5 models, and bilateral exchange concept | Bounded R4/R5 checked; bilateral exchange `NOT_IMPLEMENTED` |
 | [**Pactreason — Bounded Inquiry**](PACTREASON.md) | Full guide to fail-closed verification control, snapshot/fencing custody, duplicate/stagnation caps, and Gate 1/2 pilots | Isolated offline pilots; **no live Factory/QA wiring** |
 | [**Why Mars? Offline Stress Test**](EARTH-MARS-STRESS-TEST.md) | Plain-English walkthrough of the bounded Earth–Mars 3-layer stress test and why it applies on Earth | Bounded research illustration |
-| [**Dated Research Status (2026-12-28)**](RESEARCH-STATUS.md) | Complete scoreboard: **12/12 strict Lean `4.37.1` modules** (`48` controls), **16/16 sealed Agda `2.9.0` mirrors** (`86/86` controls), verified R2 pilot, and `NOT_PROVED` limits | Living status index |
+| [**Dated Research Status (2026-12-28)**](RESEARCH-STATUS.md) | Complete scoreboard: **12/12 strict Lean `4.37.1` modules** (`48` controls), **18/18 sealed Agda `2.9.0` mirrors** (`99/99` controls), verified R2 pilot, and `NOT_PROVED` limits | Living status index |
 | [**Pactweft Agent Runtime (`../pactweft-runtime/`)**](../pactweft-runtime/README.md) | Runnable POSIX Python CLI (`pactweft_agent.py`) independently replayed on Linux & macOS (`15/15` normal/`-O`/repeat, `4/4` mutants killed; not Windows-qualified), governing internal research admission | `INTERNAL_AGENT_RUNTIME_PILOT_R2` (not production/app) |
 | [**Pactcircle & Pactleague**](PACTCIRCLE-PACTLEAGUE-CONCEPT.md) | Design-only proposed modes for local communities and independent inter-community cooperation | `NOT_IMPLEMENTED` |
 | [**Private Staging Across AI Families**](PRIVATE-STAGING-WORKFLOW.md) | The four-step build, independent-replay, fix, and explicit-promotion airlock workflow | Operating guidance |

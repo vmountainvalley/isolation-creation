@@ -14,7 +14,7 @@ The aim is for communities to cooperate, learn, repair, and make accountable dec
 
 ## Checked Model Scope vs. Historical Observations vs. Unproved Boundaries (2026-12-28)
 
-All current native proof counts and exact archive SHA-256 digests are tracked in [`RESEARCH-STATUS.md`](RESEARCH-STATUS.md) and [`PACTWEFT-FINAL-PASS-LEDGER.md`](PACTWEFT-FINAL-PASS-LEDGER.md): **12 active strict Lean `4.37.1` modules** (`48` direct semantic false controls, plus `DomainResilience.lean`) and **16 independently sealed `--safe --without-K` Agda `2.9.0` constructive mirrors** (`86/86` genuine `[UnequalTerms]` semantic false controls). Earlier pre-native hosted finite controls are preserved as historical observations and do not substitute for native proofs or deployment qualification.
+All current native proof counts and exact archive SHA-256 digests are tracked in [`RESEARCH-STATUS.md`](RESEARCH-STATUS.md) and [`PACTWEFT-FINAL-PASS-LEDGER.md`](PACTWEFT-FINAL-PASS-LEDGER.md): **12 active strict Lean `4.37.1` modules** (`48` direct semantic false controls, plus `DomainResilience.lean`) and **18 independently sealed `--safe --without-K` Agda `2.9.0` constructive mirrors** (`99/99` genuine `[UnequalTerms]` semantic false controls). Earlier pre-native hosted finite controls are preserved as historical observations and do not substitute for native proofs or deployment qualification.
 
 | Direction | Actual Checked Native Scope | Historical / Bounded Observations | Explicit Unproved Boundary |
 | --- | --- | --- | --- |
