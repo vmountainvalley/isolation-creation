@@ -7,13 +7,13 @@
 The project is designed for a computer you own, with an offline technical library, local AI and verifiable evidence. Today we use authorized cloud workspaces and native verification because the local models and tooling for the next research workflow are not qualified yet. The long-term goal is to do the same useful work offline, without requiring permanent cloud access.
 
 [![Live Public Witness](https://ic.fiveninesconsulting.net/v1/badge/pw-ad6227faf5a2302daba08384.svg)](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384)
-[![R18 Cold Audit](https://img.shields.io/badge/Cold_Audit_R18-0_MUST__FIX_%C2%B7_Runtime_%26_Tests_CONCUR-2ea043?style=for-the-badge)](research/pactweft-r5-release/J6-R18-Cold-Audit-Findings.md)
+[![R18 Cold Audit](https://img.shields.io/badge/Cold_Audit_R18-HOLD_%C2%B7_0_MUST__FIX-d97706?style=for-the-badge)](research/pactweft-r5-release/J6-R18-Cold-Audit-Findings.md)
 [![Verify Frozen Release CI](https://github.com/vmountainvalley/isolation-creation/actions/workflows/verify-r5-release.yml/badge.svg)](https://github.com/vmountainvalley/isolation-creation/actions/workflows/verify-r5-release.yml)
 [![Live Website & Library](https://img.shields.io/badge/Website-Live_Project_Library-6b2d5c?style=for-the-badge)](https://isolation-creation-library.diib.chatgpt.site/)
 [![Download Mac App](https://img.shields.io/badge/macOS_arm64-Download_Build_47_Preview-2f6f4e?style=for-the-badge)](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p47-practice-preview)
 [![Contribute](https://img.shields.io/badge/Contribute-Starter_Task_%231-555555?style=for-the-badge)](https://github.com/vmountainvalley/isolation-creation/issues/1)
 
-🔐 **Live Independent Public Witness (Cloud KMS P-256 + GCS WORM, zero owner custody):** [**https://ic.fiveninesconsulting.net**](https://ic.fiveninesconsulting.net) ([R18 Release Receipt `pw-ad6227faf5a2302daba08384`](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384) · [Offline Verifier](https://ic.fiveninesconsulting.net/verify_witness.py))
+🔐 **Maintainer-operated Public Witness (Cloud KMS P-256 + GCS WORM):** [**https://ic.fiveninesconsulting.net**](https://ic.fiveninesconsulting.net) ([R18 Release Receipt `pw-ad6227faf5a2302daba08384`](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384) · [Offline Verifier](https://ic.fiveninesconsulting.net/verify_witness.py))
 
 🌐 **Website:** [**https://isolation-creation-library.diib.chatgpt.site/**](https://isolation-creation-library.diib.chatgpt.site/) ([Try the App](https://isolation-creation-library.diib.chatgpt.site/#try-app) · [Pactweft Research](https://isolation-creation-library.diib.chatgpt.site/#pactweft) · [Research Workflow](https://isolation-creation-library.diib.chatgpt.site/#pactweft-in-use) · [Public Library](https://isolation-creation-library.diib.chatgpt.site/#library))
 
@@ -23,11 +23,17 @@ The project is designed for a computer you own, with an offline technical librar
 
 ## Frozen Pactweft R5.11 + Wave 10 R2 Release (Cold-Audited at R18)
 
+**Overall R18 cold-audit verdict: HOLD (not production-qualified).** Two tracks CONCUR (Runtime and Tests); three tracks remain on external-facts HOLD (Proofs, Auth & controls, Receipts). Zero MUST_FIX and zero packet-fixable HOLDs. This is the frozen audit verdict, not a claim that later CI or witness evidence closes the proof assumptions.
+
 The latest verified protocol release is frozen verbatim in [**`research/pactweft-r5-release/`**](research/pactweft-r5-release/README.md) and independently replayed on GitHub Actions CI ([workflow](.github/workflows/verify-r5-release.yml)):
 
 - **Formal Proofs (`Wave 10 R2`, Lean 4.37.1 + Agda `--safe --without-K`):** `254/254` Lean theorems (`0 sorryAx`, standard axioms only), `8/8` Agda positive modules (`0` warnings, `0` postulates), `36/36` single-fault negative controls (`18` per stack), and `6/6` projected-gate local-copy mutants.
 - **Hardened Authority Engine (`R5.11`, `TEST_ONLY` / `R5_DEV_ONLY`):** `CONCUR` on both Runtime and Tests in [**Cold Audit R18**](research/pactweft-r5-release/J6-R18-Cold-Audit-Findings.md) (`0 MUST_FIX` across all 5 tracks, `0` packet-fixable `HOLD`s). Verified across 4 parallel isolated runs (`3x -I -S -B` + `1x -I -S -O -B`), `339/339` subchecks per run, `30/30` active `validate_transition` checks.
 - **Cryptographic Provenance:** Audited source commit `a443d956520756869f8104dc81cc23d722a42e4f` -> receipts commit `36179c5fa746cd68c71a87344e4fcb84bd3379b8`, signed with persistent snapshot key `SHA256:M+n0ScWg8oKNxfRKU304c14vhgyZ5Z+BaQ0vt5SGwLw` and anchored via Cloud KMS P-256 receipt [`pw-ad6227faf5a2302daba08384`](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384).
+
+The public witness service is operated by the project maintainer in the same operator domain. It uses a non-exportable Cloud KMS P-256 key (SOFTWARE protection level; private key never leaves GCP Cloud KMS) and GCS WORM storage (operator-reported configuration); key non-exportability does not make the operator an independent third-party organization. The existing R18 receipt verifies SSHSIG attestation, not proof compilation or live deployment. Independently hosted GitHub Actions replay is separate; GitHub Artifact Attestations using public Sigstore/Rekor are proposed by the wrapper CI update and remain NOT_RUN until the public workflow completes and the attestations are verified.
+
+**Toolchain label:** The frozen `verify_wave10_r2.py` retains its audited output filename `agda_2.9.0_wave10_r2_raw.txt` to preserve all 77 manifest entries. The filename is not evidence of the executed version. Studio native replay used Agda 2.9.0; Ubuntu CI run 52694347622 detected Agda 2.8.0. The updated workflow prints and publishes the actual detected versions on each run.
 
 <details>
 <summary><strong>Explicit Scope &amp; Outside Assumptions (R18 Cold Audit)</strong></summary>
@@ -46,8 +52,8 @@ The latest verified protocol release is frozen verbatim in [**`research/pactweft
 
 - **Public Mac practice preview:** Isolation Creation Build 47 remains the separate Apple Silicon practice prerelease with its own exact app and scoped QA evidence. No new app release or integrated Pactweft/local-model execution is implied.
 - **Public Pactweft R4.3:** cross-platform TEST_ONLY research preview and independent cloud-only starter are available. Begin with a fresh private workspace and verify exact release checksums and scoped receipts. No existing ledger migration, production identity or live network operation is qualified.
-- **R5 DEV (candidate; qualification pending):** one known-byte TEST_ONLY pilot completed twelve role reviews, one implementation and two matching acknowledgments. Linux exact compatibility fixture passed 25/25 controls and 118 operations per mode (normal, optimized, repeat). A macOS predecessor passed 25/25 per mode, not the exact Linux successor. Windows passed 21/21 environment controls but stopped after 15/25 fixture controls and 87 completed operations per mode at signature armor; file-mode signing repair and independent native replay are required. R4.3 remains the public runtime. No production qualification or savings claim.
-- **Full R5 Research & Design (PROPOSED / NOT_RUN):** one scoped action should produce four matching Markdown documents and a safe evidence ZIP after a bounded question and source selection. Actual independent cloud run, unknown-output semantic checker, native platform and local model integration require separate qualification.
+- **Historical R5 DEV predecessor (not the frozen R5.11 release):** one known-byte TEST_ONLY pilot completed twelve role reviews, one implementation and two matching acknowledgments. Linux exact compatibility fixture passed 25/25 controls and 118 operations per mode (normal, optimized, repeat). A macOS predecessor passed 25/25 per mode, not the exact Linux successor. Windows passed 21/21 environment controls but stopped after 15/25 fixture controls and 87 completed operations per mode at signature armor; file-mode signing repair and independent native replay are required. R4.3 remains a historical public preview; the frozen R5.11 research runtime is now public separately. No production qualification or savings claim.
+- **Full R5 Research & Design (active R5.11 development; integrated end-to-end QA NOT_RUN):** one scoped action should produce four matching Markdown documents and a safe evidence ZIP after a bounded question and source selection. Actual independent cloud run, unknown-output semantic checker, native platform and local model integration require separate qualification.
 
 ### Research & Design: four useful outputs, one coherent revision
 
@@ -154,7 +160,7 @@ Every research folder carries a verifiable `SHA256SUMS` manifest ([`research/pac
 
 | Path | What's inside |
 | --- | --- |
-| [**Live Public Witness**](https://ic.fiveninesconsulting.net) | Independent Cloud KMS P-256 + GCS WORM verification service (zero owner custody, Cloud Armor WAF, offline OpenSSL verifier) |
+| [**Live Public Witness**](https://ic.fiveninesconsulting.net) | Maintainer-operated Cloud KMS P-256 + GCS WORM verification service (same operator domain; offline OpenSSL verifier) |
 | [**`research/pactweft-r5-release/`**](research/pactweft-r5-release/README.md) | **Frozen R18 release:** Wave 10 R2 Lean 4.37.1 &amp; Agda `--safe --without-K` proofs (`254/254` `0 sorryAx`), hardened **R5.11** authority engine (`339/339` x 4), self-hashed runners, full R18 cold audit report, and live KMS witness receipt |
 | [**Live Website**](https://isolation-creation-library.diib.chatgpt.site/) | Clean web reader for the Build 47 preview, Pactweft overview, and searchable public document library |
 | [`research/pactweft/`](research/pactweft/README.md) | Plain-English protocol guides, verified Lean & Agda archives, Earth–Mars stress test, and sealed `FINAL_PASS` ledger |

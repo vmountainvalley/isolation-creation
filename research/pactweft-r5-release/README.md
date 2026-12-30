@@ -3,6 +3,8 @@
 [![Pactweft Public Witness](https://ic.fiveninesconsulting.net/v1/badge/pw-ad6227faf5a2302daba08384.svg)](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384)
 [![Verify Frozen Release CI](https://github.com/vmountainvalley/isolation-creation/actions/workflows/verify-r5-release.yml/badge.svg)](https://github.com/vmountainvalley/isolation-creation/actions/workflows/verify-r5-release.yml)
 
+**Overall R18 cold-audit verdict: HOLD (not production-qualified).** Two tracks CONCUR (Runtime and Tests); three tracks remain on external-facts HOLD (Proofs, Auth & controls, Receipts). Zero MUST_FIX and zero packet-fixable HOLDs. This is the frozen audit verdict, not a claim that later CI or witness evidence closes the proof assumptions.
+
 This directory contains the **frozen R18 cold-audited release** of:
 - **Wave 10 R2 Formal Proofs** (`lean/` + `agda/`): `254/254` Lean 4.37.1 theorems (`0 sorryAx`, standard axioms only), `8/8` Agda `--safe --without-K` positive modules (`0` warnings, `0` postulates), `36/36` single-fault negative controls (`18` per stack), and `6/6` projected-gate local-copy mutants.
 - **R5.11 Hardened Live Signed Authority Engine** (`runtime/`): Ed25519-signed Git state machine (`TEST_ONLY` / `R5_DEV_ONLY` schema), SSHSIG reviewer receipt settlement re-verified across the full chain, external `flock`-serialized atomic `os.link` high-water mark (HWM) with signed path pin, remote-first atomic CAS push, `adopt-remote` / `restore-hwm` / `reconcile` recovery, and `339/339` isolated subchecks (`30/30` active `validate_transition` checks) verified across 4 parallel isolated runs (`3x -I -S -B` + `1x -I -S -O -B`).
@@ -11,6 +13,10 @@ This directory contains the **frozen R18 cold-audited release** of:
 ---
 
 ## Cryptographic Identities & Public Witness Anchor
+
+The public witness service is operated by the project maintainer in the same operator domain. It uses a non-exportable Cloud KMS P-256 key (SOFTWARE protection level; private key never leaves GCP Cloud KMS) and GCS WORM storage (operator-reported configuration); key non-exportability does not make the operator an independent third-party organization. The existing R18 receipt verifies SSHSIG attestation, not proof compilation or live deployment. Independently hosted GitHub Actions replay is separate; GitHub Artifact Attestations using public Sigstore/Rekor are proposed by the wrapper CI update and remain NOT_RUN until the public workflow completes and the attestations are verified.
+
+**Toolchain label:** The frozen `verify_wave10_r2.py` retains its audited output filename `agda_2.9.0_wave10_r2_raw.txt` to preserve all 77 manifest entries. The filename is not evidence of the executed version. Studio native replay used Agda 2.9.0; Ubuntu CI run 52694347622 detected Agda 2.8.0. The updated workflow prints and publishes the actual detected versions on each run.
 
 | Artifact | Identity / Hash |
 | --- | --- |
@@ -28,9 +34,10 @@ This directory contains the **frozen R18 cold-audited release** of:
 ## Reproduce Locally (Zero Vendor AI Calls)
 
 ```bash
-# 1. Verify every file hash in this release directory
+# 1. Verify the immutable audited files, then separately verify the wrappers
 cd research/pactweft-r5-release
 shasum -a 256 -c SHA256SUMS
+shasum -a 256 -c RELEASE-WRAPPER.SHA256SUMS
 
 # 2. Replay the 4x parallel isolated R5.11 runtime suite (339 subchecks/run)
 PW_RT_DIR="$PWD/runtime" PW_OUT_DIR="/tmp/pw_r511_out" \
