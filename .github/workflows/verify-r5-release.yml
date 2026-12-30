@@ -62,11 +62,11 @@ jobs:
           PW_LEAN_DIR: ${{ github.workspace }}/research/pactweft-r5-release/lean
           PW_AGDA_DIR: ${{ github.workspace }}/research/pactweft-r5-release/agda
           PW_OUT_DIR: ${{ runner.temp }}/ci_proof_receipts
-          PW_LEAN_BIN: ${{ runner.home }}/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean
           PW_AGDA_BIN: /usr/bin/agda
         run: |
           mkdir -p "$PW_OUT_DIR"
-          /usr/bin/python3 -I -S -B research/pactweft-r5-release/raw_receipts/runners/verify_wave10_r2.py
+          PW_LEAN_BIN="$HOME/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean" \
+            /usr/bin/python3 -I -S -B research/pactweft-r5-release/raw_receipts/runners/verify_wave10_r2.py
           tail -n 5 "$PW_OUT_DIR/lean_4.37.1_wave10_r2_raw.txt" "$PW_OUT_DIR/agda_2.9.0_wave10_r2_raw.txt"
 
       - name: Upload independent Wave 10 R2 CI proof receipts
