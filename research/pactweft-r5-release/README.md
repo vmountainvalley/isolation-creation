@@ -47,10 +47,20 @@ PW_RT_DIR="$PWD/runtime" PW_OUT_DIR="/tmp/pw_r511_out" \
 PW_LEAN_DIR="$PWD/lean" PW_AGDA_DIR="$PWD/agda" PW_OUT_DIR="/tmp/pw_w10_out" \
   python3 -I -S -B raw_receipts/runners/verify_wave10_r2.py
 
-# 4. Verify the Cloud KMS public witness receipt offline with OpenSSL
+# 4. Verify the Cloud KMS public witness receipt offline with OpenSSL (zero downloaded code execution)
 curl -sS https://ic.fiveninesconsulting.net/.well-known/pactweft-witness.pem -o /tmp/witness.pem
-curl -sS https://ic.fiveninesconsulting.net/verify_witness.py -o /tmp/verify_witness.py
-python3 -I -B /tmp/verify_witness.py --pub /tmp/witness.pem --receipt WITNESS-RECEIPT-R18.json
+echo "00f6bb88b5c51b341aaa27e2fbd3b81eec66fc82323f3c318de3ff33c3acd050  /tmp/witness.pem" | shasum -a 256 -c -
+python3 -I -S -B -c '
+import base64, json, pathlib
+d = json.loads(pathlib.Path("WITNESS-RECEIPT-R18.json").read_text(encoding="utf-8"))
+pathlib.Path("/tmp/pw_payload.bin").write_bytes(
+    b"pactweft-public-witness-v1\n"
+    + json.dumps(d["receipt"], sort_keys=True, separators=(",", ":"), ensure_ascii=True).encode("utf-8")
+)
+pathlib.Path("/tmp/pw_sig.der").write_bytes(base64.b64decode(d["witness"]["signature_b64"], validate=True))
+'
+openssl dgst -sha256 -verify /tmp/witness.pem -signature /tmp/pw_sig.der /tmp/pw_payload.bin
+rm -f /tmp/witness.pem /tmp/pw_payload.bin /tmp/pw_sig.der
 ```
 
 ---
