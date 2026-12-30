@@ -1,0 +1,77 @@
+name: Verify Frozen Pactweft R5.11 & Wave 10 R2 Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "research/pactweft-r5-release/**"
+      - ".github/workflows/verify-r5-release.yml"
+  pull_request:
+    paths:
+      - "research/pactweft-r5-release/**"
+      - ".github/workflows/verify-r5-release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-r511-runtime:
+    name: R5.11 Runtime (4x Parallel Isolated Python)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify R18 SHA256SUMS manifest
+        working-directory: research/pactweft-r5-release
+        run: sha256sum -c SHA256SUMS
+
+      - name: Run 4x parallel isolated R5.11 capture runner
+        env:
+          PW_RT_DIR: ${{ github.workspace }}/research/pactweft-r5-release/runtime
+          PW_OUT_DIR: ${{ runner.temp }}/ci_receipts
+        run: |
+          mkdir -p "$PW_OUT_DIR"
+          /usr/bin/python3 -I -S -B research/pactweft-r5-release/raw_receipts/runners/capture_r511_receipt.py
+          tail -n 10 "$PW_OUT_DIR/python_r5_11_raw.txt"
+
+      - name: Upload independent R5.11 CI receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: independent-ci-python-r5-11-receipt
+          path: ${{ runner.temp }}/ci_receipts/python_r5_11_raw.txt
+
+  verify-wave10-r2-proofs:
+    name: Wave 10 R2 Proofs (Lean 4.37.1 + Agda --safe --without-K)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Agda and pinned Lean 4.37.1
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends agda
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | \
+            sh -s -- -y --no-modify-path --default-toolchain leanprover/lean4:v4.37.1
+          "$HOME/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean" --version
+          /usr/bin/agda --version
+
+      - name: Run unmodified -O-safe Wave 10 R2 proof runner
+        env:
+          PW_LEAN_DIR: ${{ github.workspace }}/research/pactweft-r5-release/lean
+          PW_AGDA_DIR: ${{ github.workspace }}/research/pactweft-r5-release/agda
+          PW_OUT_DIR: ${{ runner.temp }}/ci_proof_receipts
+          PW_LEAN_BIN: ${{ runner.home }}/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean
+          PW_AGDA_BIN: /usr/bin/agda
+        run: |
+          mkdir -p "$PW_OUT_DIR"
+          /usr/bin/python3 -I -S -B research/pactweft-r5-release/raw_receipts/runners/verify_wave10_r2.py
+          tail -n 5 "$PW_OUT_DIR/lean_4.37.1_wave10_r2_raw.txt" "$PW_OUT_DIR/agda_2.9.0_wave10_r2_raw.txt"
+
+      - name: Upload independent Wave 10 R2 CI proof receipts
+        uses: actions/upload-artifact@v4
+        with:
+          name: independent-ci-wave10-r2-proof-receipts
+          path: |
+            ${{ runner.temp }}/ci_proof_receipts/lean_4.37.1_wave10_r2_raw.txt
+            ${{ runner.temp }}/ci_proof_receipts/agda_2.9.0_wave10_r2_raw.txt

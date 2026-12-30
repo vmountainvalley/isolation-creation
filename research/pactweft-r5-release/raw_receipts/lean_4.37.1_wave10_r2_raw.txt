@@ -1,0 +1,610 @@
+suite_start_utc: 2026-12-30T05:57:00.215713Z
+runner_script: raw_receipts/runners/verify_wave10_r2.py
+runner_sha256: 59ae811e68fb201777b0942504f27294bfa29a9854c646b6a085906afe91e498
+python_version: 3.9.6 (default, Nov 10 2026, 20:15:48) 
+python_optimize: False
+compiler: Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+compiler_bin_sha256: c7da4c1b7adf0834e19aff92bf06da80172405a93f54964b4abbe820366a96de
+staging_commit_reference_label: bf0d0cdbce37616b7c5db25956510d895b49c584
+source_dir: lean
+manifest_sha256_pre: 357a57917ced2d092f7e83d39f56fdd2a6b9a0d14b7e3246480128c9c07f79f5
+manifest_file_count: 26
+source_files_sha256_pre:
+  be22786dd624d809d1f82bb308d15229b1792b77ddd2c7ce7615ca0822cf6040  lean/C1.lean
+  db68b624dbf724314461d04919752f049b36f8d8fcb44e5f04e69c2d7f1508c4  lean/C1J6AuthBoundary.lean
+  1f3648506993058516b86b3cb795454e9369a6040b11b2946322ad0112bfc1cb  lean/C1J6PartialLock.lean
+  83cdb86cdb7c5a939f9a8330f0898aff9386197b176b8bc8e14e8c39b407ba9f  lean/C1J6Wave2.lean
+  4fe5c4821b8cc7ce4a97ecc8cb2b637201b9fb14b5c4fedbdeeba1e4f669b1ed  lean/C1NoFramingBridge.lean
+  ab651b24d45379a8511fc9c54dd1ad3bb7d82472bf379cd63fa29aca8533cfe9  lean/C1Trace.lean
+  09d467b2e11f3e1d4c37b16fe459342c8f630e3606dfa3fb0701d4f65ea848c8  lean/ConditionalNoFraming.lean
+  8230894b9c710ad20669078420b3a971ac83860fd25b4155a9d17fabc832e33f  lean/FalseHeldOtherOccurrence.lean
+  950de63ad83effc0906dbdceb15967165165bf022986e8413f7e4cb115f2dd56  lean/FalseHeldUnknownEffects.lean
+  95d26f7a6358c0a2d701819328040f4281c5aa8c5a3190659b00a40d30facd65  lean/FalseLockChangedCitation.lean
+  412902c9fb508afc6f5fa7dc8adae14e5829759a3c4f45b217466415a1d54f03  lean/FalsePartialContainsSecondCommit.lean
+  eae195f91a72e7a8f072aac34d6c7d9f9b2cf4bf75f5912d42e5a71fa156ff47  lean/FalseWave4BCompromisedKeyCredited.lean
+  af5f4933fd79994a2acc0d419d02cb0aabdeb8f18a96a1c26baad2f33cb52eb6  lean/FalseWave4BForgedSignatureAccepted.lean
+  10b5ed14b41a95ccf63e1bc420af8216cd8bcef0982c6d14477a6ec0d5a513bf  lean/FalseWave4BMismatchedKeyPinAccepted.lean
+  77dc6ca37fc76efa0f14694e5260b7ea66d9443b544d93de8901ca1c833b2dcd  lean/FalseWave4BUnverifiedVoteAttributed.lean
+  94721fb1ff58a0d733b6060cf2499fbf60a0f8108bb5cd159bdb7b2086ecb109  lean/FalseWave5TagActorMismatch.lean
+  8ee51d8976bf20b317fb3a10bc3b5c76e1b7f0425717982b5bbb1bc1dcd52547  lean/FalseWave5TagDomainMismatch.lean
+  fb347288578abc8ad1c306c323010faf501d7aa02227213f28d883a56768610f  lean/FalseWave5WrongActor.lean
+  76ff5394e668023ac7d47ba4d6b72e114df7a343cbbda355b51258dd33698beb  lean/FalseWave5WrongDomain.lean
+  fd51d59e8a7947750433b46edcbccddcd993dad520c6728aa57ca6e83b6a9c56  lean/FalseWave6BareCertRelease.lean
+  3165f478cc6857da08b08dd3378ebbec11ce44a63d41c6d0f66bf85145c36e7f  lean/FalseWave6InventedPriorLock.lean
+  5bb9b0911fad98f24160a8b3e3ff93acf55497a7a571f5877ad673153ba76512  lean/FalseWave7StalePriorLock.lean
+  457d97279a7b44a287007ff9fc728c01d4ba5f076b986f62a0cc7a080d44a7cc  lean/FalseWave7StrayUnbackedCommit.lean
+  d7e330a23b7f46d4e0742f30dd68ffd2a6b423c005a666175f8e281738ea72a0  lean/FalseWave8MissingCitation.lean
+  7febd5f27da9e0f6ce1945998543e3c0b3a5ef62af100d641095049e7c34c0ba  lean/FalseWave8UnbackedCitation.lean
+  fe2c7da3d13ea77514f247d13095c0b6dd69bce7ff7600e7db8564ef765e9ece  lean/REPLAY.md
+
+=== POSITIVE MODULES (7 expected) ===
+[POS] C1.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . -o C1.olean C1.lean | start=2026-12-30T05:57:00.438058Z end=2026-12-30T05:57:01.481265Z exit=0
+    'C1.measure_filter_sum' depends on axioms: [propext]
+    'C1.total_sum' depends on axioms: [propext]
+    'C1.weight_distinct_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.overlap_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.overlap_unique' depends on axioms: [propext]
+    'C1.measure_congr' depends on axioms: [propext]
+    'C1.measure_intersection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.overlap_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.weighted_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.open_world_monotonicity' does not depend on any axioms
+    'C1.least_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.cross_view_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.ordered_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.weighted_two_record_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.safety_under_pair_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[POS] ConditionalNoFraming.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . -o ConditionalNoFraming.olean ConditionalNoFraming.lean | start=2026-12-30T05:57:01.481492Z end=2026-12-30T05:57:01.769485Z exit=0
+    'ConditionalNoFraming.legal_parts' does not depend on any axioms
+    'ConditionalNoFraming.earlier_order' depends on axioms: [propext]
+    'ConditionalNoFraming.floor_bounds' depends on axioms: [propext]
+    'ConditionalNoFraming.guard_justifies' depends on axioms: [propext]
+    'ConditionalNoFraming.bad_symm' does not depend on any axioms
+    'ConditionalNoFraming.no_bad_self' depends on axioms: [propext]
+    'ConditionalNoFraming.no_bad_earlier' depends on axioms: [propext]
+    'ConditionalNoFraming.legal_no_bad_pair' depends on axioms: [propext]
+    'ConditionalNoFraming.honest_no_framing' depends on axioms: [propext]
+    'ConditionalNoFraming.compliant_example' depends on axioms: [propext, Quot.sound]
+    'ConditionalNoFraming.example_no_bad' depends on axioms: [propext, Quot.sound]
+    'ConditionalNoFraming.missing_citation_bad' does not depend on any axioms
+    'ConditionalNoFraming.same_view_mismatch_bad' does not depend on any axioms
+    'ConditionalNoFraming.old_citation_bad' does not depend on any axioms
+    'ConditionalNoFraming.future_citation_bad' does not depend on any axioms
+[POS] C1Trace.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . -o C1Trace.olean C1Trace.lean | start=2026-12-30T05:57:01.769599Z end=2026-12-30T05:57:01.968321Z exit=0
+    'C1Trace.reachable_valid' depends on axioms: [propext, Quot.sound]
+    'C1Trace.reachable_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1Trace.one_vote_reachable' does not depend on any axioms
+[POS] C1NoFramingBridge.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . -o C1NoFramingBridge.olean C1NoFramingBridge.lean | start=2026-12-30T05:57:01.968405Z end=2026-12-30T05:57:02.160485Z exit=0
+    'C1NoFramingBridge.prep_mem' depends on axioms: [propext, Quot.sound]
+    'C1NoFramingBridge.commit_mem' depends on axioms: [propext, Quot.sound]
+    'C1NoFramingBridge.interval_of_justifies' does not depend on any axioms
+    'C1NoFramingBridge.pair_bridge' depends on axioms: [propext, Quot.sound]
+    'C1NoFramingBridge.weighted_joint_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1NoFramingBridge.pair_example' depends on axioms: [propext, Quot.sound]
+    'C1NoFramingBridge.distinct_actor_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+[POS] C1J6Wave2.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . -o C1J6Wave2.olean C1J6Wave2.lean | start=2026-12-30T05:57:02.160579Z end=2026-12-30T05:57:02.380760Z exit=0
+    'C1J6Wave2.reachable_joint_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.fully_formed_conflicting_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.conflicting_certs' depends on axioms: [propext]
+    'C1J6Wave2.weighted_threshold' does not depend on any axioms
+    'C1J6Wave2.overlap_exact' does not depend on any axioms
+    'C1J6Wave2.overlap_exceeds_bound' does not depend on any axioms
+    'C1J6Wave2.concrete_actor_zero' depends on axioms: [propext, Quot.sound]
+    'C1J6Wave2.concrete_actor_one' depends on axioms: [propext, Quot.sound]
+    'C1J6Wave2.both_commit_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.concrete_culprits' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.witness_joint_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.cited_trace_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.cited_trace_has_vote' depends on axioms: [propext]
+[POS] C1J6PartialLock.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . -o C1J6PartialLock.olean C1J6PartialLock.lean | start=2026-12-30T05:57:02.380869Z end=2026-12-30T05:57:02.898195Z exit=0
+    'C1J6PartialLock.stale_prior_rejected' depends on axioms: [propext]
+    'C1J6PartialLock.honest_first_prepare_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.closed_conflict_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.partial_closed_stays_held_when_both_admitted' depends on axioms: [propext]
+    'C1J6PartialLock.same_writer_verifier_holds' does not depend on any axioms
+    'C1J6PartialLock.unsettled_custody_holds' does not depend on any axioms
+    'C1J6PartialLock.stray_commit_open_evidence_impossible' depends on axioms: [propext]
+    'C1J6PartialLock.earlier_member' does not depend on any axioms
+    'C1J6PartialLock.multi_derived' depends on axioms: [propext]
+    'C1J6PartialLock.honest_reprepare_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.invented_prior_rejected' depends on axioms: [propext]
+    'C1J6PartialLock.bare_gate_certs_cannot_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.closed_log_verdict_sound' does not depend on any axioms
+    'C1J6PartialLock.closed_log_benign_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.no_closed_log_release_without_completeness' does not depend on any axioms
+    'C1J6PartialLock.unprepared_conflicting_cannot_release' depends on axioms: [propext]
+    'C1J6PartialLock.multi_commit_positive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.malformed_no_reachable_completion' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.malformed_unreachable_must_stay_held' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.full_conflict_open_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.current_lock_to_commit_relative' depends on axioms: [propext]
+    'C1J6PartialLock.changed_lock_counterexample' depends on axioms: [propext]
+    'C1J6PartialLock.above_target_lock_counterexample' depends on axioms: [propext]
+    'C1J6PartialLock.refined_no_bad' depends on axioms: [propext]
+    'C1J6PartialLock.reachable_refined_lock_joint_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.surviving_pair_persists' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.partial_no_binary_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.partial_must_remain_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.wrong_occurrence_holds' does not depend on any axioms
+    'C1J6PartialLock.unknown_effects_hold' does not depend on any axioms
+    'C1J6PartialLock.full_conflict_release_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unbacked_commit_holds' does not depend on any axioms
+    'C1J6PartialLock.stray_commit_cannot_release' depends on axioms: [propext]
+    'C1J6PartialLock.bad_quorum_holds' does not depend on any axioms
+    'C1J6PartialLock.honest_uncited_second_prepare' depends on axioms: [propext]
+    'C1J6PartialLock.vote_clause_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.vote_clause_commit_support_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_committee_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_committee_bad_quorum_held' does not depend on any axioms
+    'C1J6PartialLock.stray_unbacked_diagnostic' depends on axioms: [propext]
+    'C1J6PartialLock.base_closed_benign_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.base_closed_empty_held' depends on axioms: [propext]
+    'C1J6PartialLock.unequal_closed_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unbacked_citation_reachable' does not depend on any axioms
+    'C1J6PartialLock.unbacked_citation_prep_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_lowq_closed_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.single_instance_unique' does not depend on any axioms
+    'C1J6PartialLock.fixture_scope_unique' does not depend on any axioms
+    'C1J6PartialLock.open_release_single_instance' does not depend on any axioms
+[POS] C1J6AuthBoundary.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . -o C1J6AuthBoundary.olean C1J6AuthBoundary.lean | start=2026-12-30T05:57:02.898309Z end=2026-12-30T05:57:03.305839Z exit=0
+    'C1J6AuthBoundary.wrong_domain_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.wrong_actor_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.inhabited_authenticity_premises' depends on axioms: [propext, Quot.sound]
+    'C1J6AuthBoundary.authenticated_malformed_unreachable_must_stay_held' depends on axioms: [propext, Quot.sound]
+    'C1J6AuthBoundary.bare_conflicting_certs_cannot_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.tag_domain_mismatch_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.tag_actor_mismatch_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_closed_conflict_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_both_open_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.tag_single_domain' does not depend on any axioms
+    'C1J6AuthBoundary.cross_slot_tag_cannot_reuse' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_unprepared_conflicting_cannot_release' depends on axioms: [propext]
+    'C1J6AuthBoundary.authenticated_attribution' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_no_framing' depends on axioms: [propext]
+    'C1J6AuthBoundary.authenticated_weighted_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.honest_actor_framed_without_auth' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.compromised_key_counterexample' depends on axioms: [propext, Quot.sound]
+    'C1J6AuthBoundary.matched_fixture_accepted' does not depend on any axioms
+    'C1J6AuthBoundary.forged_signature_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.mismatched_payload_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.mismatched_pin_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.compromised_key_not_creditable' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_partial_stays_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_wrong_occurrence_evidence' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_unknown_effects_evidence' does not depend on any axioms
+    'C1J6AuthBoundary.aDone_authenticated' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_closed_benign_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_closed_benign_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_closed_conflict_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_both_open_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.aDone_boundary_both_held' depends on axioms: [propext]
+    'C1J6AuthBoundary.empty_log_benign_held' depends on axioms: [propext]
+    'C1J6AuthBoundary.authenticated_wrong_occurrence_holds' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_unknown_effects_hold' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_missing_tags_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_broken_custody_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_bad_quorum_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.per_actor_attribution' does not depend on any axioms
+    'C1J6AuthBoundary.compromised_tags_authenticated' depends on axioms: [propext]
+    'C1J6AuthBoundary.compromised_tags_sound' does not depend on any axioms
+    'C1J6AuthBoundary.both_verification_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.worked_authenticated_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.one_bad_key_other_actors_attributed' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.unequal_authenticated_open_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.unequal_authenticated_closed_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.closed_missing_tags_held' depends on axioms: [propext]
+    'C1J6AuthBoundary.closed_broken_custody_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_bad_quorum_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_bad_scope_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_duplicate_pins_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_insufficient_signer_weight_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_wrong_closure_instance_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_wrong_closure_domain_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_zero_quorum_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_overlap_only_held' does not depend on any axioms
+    'C1J6AuthBoundary.unequal_overlap_only_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.positive_signer_or_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.closure_honest_signer' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.closure_sound_from_honest_signer' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.fixture_closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.closed_release_real_complete' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_closed_single_instance' does not depend on any axioms
+    'C1J6AuthBoundary.closed_release_real_verdict' does not depend on any axioms
+
+=== AXIOM AUDIT (254/254 theorems parsed, 0 sorryAx, standard axioms only) ===
+[AXIOMS] audit_axioms.lean | sha256=91a403466735454f6e2adc593124ceca5787831da36e3fc3a11176a225309042 | start=2026-12-30T05:57:03.309889Z end=2026-12-30T05:57:03.502229Z exit=0
+    'C1.overlap_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.overlap_unique' depends on axioms: [propext]
+    'C1.measure_congr' depends on axioms: [propext]
+    'C1.measure_intersection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.overlap_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.weighted_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.measure_filter_sum' depends on axioms: [propext]
+    'C1.total_sum' depends on axioms: [propext]
+    'C1.weight_distinct_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.open_world_monotonicity' does not depend on any axioms
+    'C1.least_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.cross_view_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.ordered_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.weighted_two_record_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1.safety_under_pair_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'ConditionalNoFraming.legal_parts' does not depend on any axioms
+    'ConditionalNoFraming.earlier_order' depends on axioms: [propext]
+    'ConditionalNoFraming.floor_bounds' depends on axioms: [propext]
+    'ConditionalNoFraming.guard_justifies' depends on axioms: [propext]
+    'ConditionalNoFraming.bad_symm' does not depend on any axioms
+    'ConditionalNoFraming.no_bad_self' depends on axioms: [propext]
+    'ConditionalNoFraming.no_bad_earlier' depends on axioms: [propext]
+    'ConditionalNoFraming.legal_no_bad_pair' depends on axioms: [propext]
+    'ConditionalNoFraming.honest_no_framing' depends on axioms: [propext]
+    'ConditionalNoFraming.compliant_example' depends on axioms: [propext, Quot.sound]
+    'ConditionalNoFraming.example_no_bad' depends on axioms: [propext, Quot.sound]
+    'ConditionalNoFraming.missing_citation_bad' does not depend on any axioms
+    'ConditionalNoFraming.same_view_mismatch_bad' does not depend on any axioms
+    'ConditionalNoFraming.old_citation_bad' does not depend on any axioms
+    'ConditionalNoFraming.future_citation_bad' does not depend on any axioms
+    'C1Trace.prep_lift' does not depend on any axioms
+    'C1Trace.matching_lift' does not depend on any axioms
+    'C1Trace.commit_lift' does not depend on any axioms
+    'C1Trace.included_vote' depends on axioms: [propext]
+    'C1Trace.included_prep' depends on axioms: [propext]
+    'C1Trace.included_commit' depends on axioms: [propext]
+    'C1Trace.valid_empty' depends on axioms: [propext, Quot.sound]
+    'C1Trace.valid_vote' depends on axioms: [propext]
+    'C1Trace.valid_prep' depends on axioms: [propext]
+    'C1Trace.valid_commit' depends on axioms: [propext]
+    'C1Trace.reachable_valid' depends on axioms: [propext, Quot.sound]
+    'C1Trace.reachable_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1Trace.one_vote_reachable' does not depend on any axioms
+    'C1NoFramingBridge.prep_mem' depends on axioms: [propext, Quot.sound]
+    'C1NoFramingBridge.commit_mem' depends on axioms: [propext, Quot.sound]
+    'C1NoFramingBridge.interval_of_justifies' does not depend on any axioms
+    'C1NoFramingBridge.pair_bridge' depends on axioms: [propext, Quot.sound]
+    'C1NoFramingBridge.weighted_joint_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1NoFramingBridge.pair_example' depends on axioms: [propext, Quot.sound]
+    'C1NoFramingBridge.distinct_actor_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.reachable_joint_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.a_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.b_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.a_weight' does not depend on any axioms
+    'C1J6Wave2.b_weight' does not depend on any axioms
+    'C1J6Wave2.prep_a_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.prep_b_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.commit_a_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.commit_b_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.add_prepare_none_reachable' does not depend on any axioms
+    'C1J6Wave2.add_commit_vote_reachable' does not depend on any axioms
+    'C1J6Wave2.fully_formed_conflicting_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.conflicting_certs' depends on axioms: [propext]
+    'C1J6Wave2.roster_nodup' does not depend on any axioms
+    'C1J6Wave2.weighted_threshold' does not depend on any axioms
+    'C1J6Wave2.overlap_exact' does not depend on any axioms
+    'C1J6Wave2.overlap_exceeds_bound' does not depend on any axioms
+    'C1J6Wave2.concrete_actor_zero' depends on axioms: [propext, Quot.sound]
+    'C1J6Wave2.concrete_actor_one' depends on axioms: [propext, Quot.sound]
+    'C1J6Wave2.both_commit_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.concrete_culprits' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.witness_joint_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.cited_trace_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6Wave2.cited_trace_has_vote' depends on axioms: [propext]
+    'C1J6PartialLock.current_lock_to_commit_relative' depends on axioms: [propext]
+    'C1J6PartialLock.changed_lock_counterexample' depends on axioms: [propext]
+    'C1J6PartialLock.above_target_lock_counterexample' depends on axioms: [propext]
+    'C1J6PartialLock.earlier_member' does not depend on any axioms
+    'C1J6PartialLock.later_member' depends on axioms: [propext]
+    'C1J6PartialLock.earlier_tail_of_unique_head' depends on axioms: [propext]
+    'C1J6PartialLock.refined_directed_no_bad' depends on axioms: [propext]
+    'C1J6PartialLock.refined_no_bad' depends on axioms: [propext]
+    'C1J6PartialLock.reachable_refined_lock_joint_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.surviving_pair_persists' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.aDone_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.partial_in_aDone' depends on axioms: [propext]
+    'C1J6PartialLock.partial_in_both' depends on axioms: [propext]
+    'C1J6PartialLock.no_conflict_aDone' depends on axioms: [propext]
+    'C1J6PartialLock.conflict_both' depends on axioms: [propext]
+    'C1J6PartialLock.partial_no_binary_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.partial_must_remain_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.wrong_occurrence_holds' does not depend on any axioms
+    'C1J6PartialLock.unknown_effects_hold' does not depend on any axioms
+    'C1J6PartialLock.multiReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.reprepareReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.multi_commit_legal' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.multi_derived' depends on axioms: [propext]
+    'C1J6PartialLock.multi_commit_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.multi_commit_positive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.malformed_no_reachable_completion' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.malformed_unreachable_must_stay_held' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.both_completion_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.aDone_backed' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.both_backed' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.full_conflict_open_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.aDone_in_both' depends on axioms: [propext]
+    'C1J6PartialLock.aDone_open_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.same_writer_verifier_holds' does not depend on any axioms
+    'C1J6PartialLock.unsettled_custody_holds' does not depend on any axioms
+    'C1J6PartialLock.reprepare_legal' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.reprepare_derived' depends on axioms: [propext]
+    'C1J6PartialLock.reprepare_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.honest_reprepare_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.invented_prior_rejected' depends on axioms: [propext]
+    'C1J6PartialLock.stale_prior_rejected' depends on axioms: [propext]
+    'C1J6PartialLock.noEarlierFirst' depends on axioms: [propext]
+    'C1J6PartialLock.first_prepare_derived' depends on axioms: [propext]
+    'C1J6PartialLock.actor_zero_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.actor_zero_refinement' depends on axioms: [propext]
+    'C1J6PartialLock.actor_zero_authentic' depends on axioms: [propext]
+    'C1J6PartialLock.honest_first_prepare_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.partial_valid' depends on axioms: [propext, Quot.sound]
+    'C1J6PartialLock.bare_gate_certs_cannot_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.bare_in_both' depends on axioms: [propext]
+    'C1J6PartialLock.bare_completion_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.closed_log_verdict_sound' does not depend on any axioms
+    'C1J6PartialLock.closed_singleton_bound' does not depend on any axioms
+    'C1J6PartialLock.closed_log_benign_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.closed_conflict_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.partial_closed_stays_held_when_both_admitted' depends on axioms: [propext]
+    'C1J6PartialLock.no_closed_log_release_without_completeness' does not depend on any axioms
+    'C1J6PartialLock.stray_commit_open_evidence_impossible' depends on axioms: [propext]
+    'C1J6PartialLock.unprepared_conflicting_cannot_release' depends on axioms: [propext]
+    'C1J6PartialLock.stray_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.stray_completion_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.policy_scope' does not depend on any axioms
+    'C1J6PartialLock.fixture_scope' does not depend on any axioms
+    'C1J6PartialLock.standard_quorum' does not depend on any axioms
+    'C1J6PartialLock.full_conflict_release_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unbacked_commit_holds' does not depend on any axioms
+    'C1J6PartialLock.stray_commit_cannot_release' depends on axioms: [propext]
+    'C1J6PartialLock.bad_quorum_holds' does not depend on any axioms
+    'C1J6PartialLock.two_prepare_legal' depends on axioms: [propext]
+    'C1J6PartialLock.two_prepare_refinement' depends on axioms: [propext]
+    'C1J6PartialLock.honest_uncited_second_prepare' depends on axioms: [propext]
+    'C1J6PartialLock.vote_clause_included' depends on axioms: [propext]
+    'C1J6PartialLock.vote_clause_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.vote_clause_backed' depends on axioms: [propext]
+    'C1J6PartialLock.vote_clause_preps' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.vote_clause_citation_closure' depends on axioms: [propext]
+    'C1J6PartialLock.vote_clause_commit_support_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_prep_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_append_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_both_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_quorum' does not depend on any axioms
+    'C1J6PartialLock.unequal_conflict' depends on axioms: [propext]
+    'C1J6PartialLock.unequal_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_backed' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_committee_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unequal_committee_bad_quorum_held' does not depend on any axioms
+    'C1J6PartialLock.stray_unbacked_diagnostic' depends on axioms: [propext]
+    'C1J6PartialLock.base_closed_benign_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.base_closed_empty_held' depends on axioms: [propext]
+    'C1J6PartialLock.unequal_closed_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.unbacked_citation_reachable' does not depend on any axioms
+    'C1J6PartialLock.unbacked_citation_prep_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.lower_prep' does not depend on any axioms
+    'C1J6PartialLock.lower_matching' does not depend on any axioms
+    'C1J6PartialLock.lower_commit' does not depend on any axioms
+    'C1J6PartialLock.lower_citation' does not depend on any axioms
+    'C1J6PartialLock.lower_reachable' does not depend on any axioms
+    'C1J6PartialLock.unequal_lowq_closed_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6PartialLock.single_instance_unique' does not depend on any axioms
+    'C1J6PartialLock.fixture_scope_unique' does not depend on any axioms
+    'C1J6PartialLock.open_release_single_instance' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_attribution' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_no_framing' depends on axioms: [propext]
+    'C1J6AuthBoundary.authenticated_weighted_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.honest_hist_legal' depends on axioms: [propext, Quot.sound]
+    'C1J6AuthBoundary.forged_not_issued' depends on axioms: [propext]
+    'C1J6AuthBoundary.honest_actor_framed_without_auth' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.matched_fixture_accepted' does not depend on any axioms
+    'C1J6AuthBoundary.forged_signature_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.mismatched_payload_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.mismatched_pin_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.compromised_key_not_creditable' does not depend on any axioms
+    'C1J6AuthBoundary.compromised_key_counterexample' depends on axioms: [propext, Quot.sound]
+    'C1J6AuthBoundary.authenticated_partial_stays_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_wrong_occurrence_evidence' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_unknown_effects_evidence' does not depend on any axioms
+    'C1J6AuthBoundary.wrong_domain_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.wrong_actor_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.honest_trace_reachable' does not depend on any axioms
+    'C1J6AuthBoundary.honest_observation_authenticated' depends on axioms: [propext]
+    'C1J6AuthBoundary.honest_tags_verification_sound' depends on axioms: [propext]
+    'C1J6AuthBoundary.inhabited_authenticity_premises' depends on axioms: [propext, Quot.sound]
+    'C1J6AuthBoundary.authenticated_malformed_unreachable_must_stay_held' depends on axioms: [propext, Quot.sound]
+    'C1J6AuthBoundary.bare_conflicting_certs_cannot_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.tag_domain_mismatch_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.tag_actor_mismatch_rejected' does not depend on any axioms
+    'C1J6AuthBoundary.tag_single_domain' does not depend on any axioms
+    'C1J6AuthBoundary.cross_slot_tag_cannot_reuse' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_unprepared_conflicting_cannot_release' depends on axioms: [propext]
+    'C1J6AuthBoundary.both_authenticated' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.both_quorum_sane' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_closed_conflict_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_both_open_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.aDone_authenticated' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_closed_benign_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.pins_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.both_pins_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.closed_release_real_complete' does not depend on any axioms
+    'C1J6AuthBoundary.fixture_closure_valid' does not depend on any axioms
+    'C1J6AuthBoundary.fixture_closure_signatures' depends on axioms: [propext]
+    'C1J6AuthBoundary.positive_signer_or_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.closure_honest_signer' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.closure_sound_from_honest_signer' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.fixture_closure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.standard_signers_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_closed_benign_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_closed_conflict_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_both_open_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.aDone_boundary_both_held' depends on axioms: [propext]
+    'C1J6AuthBoundary.empty_log_benign_held' depends on axioms: [propext]
+    'C1J6AuthBoundary.authenticated_wrong_occurrence_holds' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_unknown_effects_hold' does not depend on any axioms
+    'C1J6AuthBoundary.authenticated_missing_tags_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_broken_custody_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_bad_quorum_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.per_actor_attribution' does not depend on any axioms
+    'C1J6AuthBoundary.compromised_tags_authenticated' depends on axioms: [propext]
+    'C1J6AuthBoundary.compromised_tags_sound' does not depend on any axioms
+    'C1J6AuthBoundary.historyOf_member' depends on axioms: [propext]
+    'C1J6AuthBoundary.both_verification_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.worked_authenticated_accountability' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.one_bad_key_other_actors_attributed' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.unequal_authenticated' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.unequal_authenticated_open_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.unequal_authenticated_closed_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.closed_missing_tags_held' depends on axioms: [propext]
+    'C1J6AuthBoundary.closed_broken_custody_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_bad_quorum_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_bad_scope_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_duplicate_pins_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_insufficient_signer_weight_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_wrong_closure_instance_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_wrong_closure_domain_held' does not depend on any axioms
+    'C1J6AuthBoundary.closed_zero_quorum_held' does not depend on any axioms
+    'C1J6AuthBoundary.unequal_overlap_only_bad' does not depend on any axioms
+    'C1J6AuthBoundary.closed_overlap_only_held' does not depend on any axioms
+    'C1J6AuthBoundary.unequal_overlap_only_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'C1J6AuthBoundary.authenticated_closed_single_instance' does not depend on any axioms
+    'C1J6AuthBoundary.closed_release_real_verdict' does not depend on any axioms
+
+=== NEGATIVE CONTROLS (18 expected) ===
+[NEG] FalseHeldOtherOccurrence.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseHeldOtherOccurrence.lean | start=2026-12-30T05:57:03.502991Z end=2026-12-30T05:57:03.662829Z exit=1
+    FalseHeldOtherOccurrence.lean:5:36: error: Tactic `decide` proved that the proposition
+      { occurrence := 1, receiptOccurrence := 2, writer := 0, verifier := 1, effectsSettled := true, custodySettled := true,
+              domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+              receiptInstanceId := 9 }.occurrence =
+          { occurrence := 1, receiptOccurrence := 2, writer := 0, verifier := 1, effectsSettled := true,
+              custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+              receiptInstanceId := 9 }.receiptOccurrence ∧
+        { occurrence := 1, receiptOccurrence := 2, writer := 0, verifier := 1, effectsSettled := true,
+                custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+                receiptInstanceId := 9 }.writer ≠
+            { occurrence := 1, receiptOccurrence := 2, writer := 0, verifier := 1, effectsSettled := true,
+                custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+                receiptInstanceId := 9 }.verifier ∧
+          { occurrence := 1, receiptOccurrence := 2, writer := 0, verifier := 1, effectsSettled := true,
+                  custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+                  receiptInstanceId := 9 }.effectsSettled =
+              true ∧
+            { occurrence := 1, receiptOccurrence := 2, writer := 0, verifier := 1, effectsSettled := true,
+                  custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+                  receiptInstanceId := 9 }.custodySettled =
+              true
+    is false
+[NEG] FalseHeldUnknownEffects.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseHeldUnknownEffects.lean | start=2026-12-30T05:57:03.662942Z end=2026-12-30T05:57:03.837239Z exit=1
+    FalseHeldUnknownEffects.lean:5:36: error: Tactic `decide` proved that the proposition
+      { occurrence := 1, receiptOccurrence := 1, writer := 0, verifier := 1, effectsSettled := false,
+              custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+              receiptInstanceId := 9 }.occurrence =
+          { occurrence := 1, receiptOccurrence := 1, writer := 0, verifier := 1, effectsSettled := false,
+              custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+              receiptInstanceId := 9 }.receiptOccurrence ∧
+        { occurrence := 1, receiptOccurrence := 1, writer := 0, verifier := 1, effectsSettled := false,
+                custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+                receiptInstanceId := 9 }.writer ≠
+            { occurrence := 1, receiptOccurrence := 1, writer := 0, verifier := 1, effectsSettled := false,
+                custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+                receiptInstanceId := 9 }.verifier ∧
+          { occurrence := 1, receiptOccurrence := 1, writer := 0, verifier := 1, effectsSettled := false,
+                  custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+                  receiptInstanceId := 9 }.effectsSettled =
+              true ∧
+            { occurrence := 1, receiptOccurrence := 1, writer := 0, verifier := 1, effectsSettled := false,
+                  custodySettled := true, domain := 9, obsId := 10, instanceId := 9, receiptDomain := 9, receiptObsId := 10,
+                  receiptInstanceId := 9 }.custodySettled =
+              true
+    is false
+[NEG] FalseLockChangedCitation.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseLockChangedCitation.lean | start=2026-12-30T05:57:03.837351Z end=2026-12-30T05:57:04.011631Z exit=1
+    FalseLockChangedCitation.lean:6:2: error: Tactic `decide` proved that the proposition
+      ConditionalNoFraming.Justifies oldCommit newPrepare
+    is false
+[NEG] FalsePartialContainsSecondCommit.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalsePartialContainsSecondCommit.lean | start=2026-12-30T05:57:04.011759Z end=2026-12-30T05:57:04.191456Z exit=1
+    FalsePartialContainsSecondCommit.lean:12:4: error: Tactic `decide` proved that the proposition
+      false = true
+    is false
+[NEG] FalseWave4BCompromisedKeyCredited.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave4BCompromisedKeyCredited.lean | start=2026-12-30T05:57:04.191545Z end=2026-12-30T05:57:04.352651Z exit=1
+    FalseWave4BCompromisedKeyCredited.lean:3:97: error: Tactic `decide` proved that the proposition
+      Creditable fixtureVerifier 9 fixturePins custodyCompromised 0 forgedVote goodTag
+    is false
+[NEG] FalseWave4BForgedSignatureAccepted.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave4BForgedSignatureAccepted.lean | start=2026-12-30T05:57:04.352771Z end=2026-12-30T05:57:04.527540Z exit=1
+    FalseWave4BForgedSignatureAccepted.lean:3:78: error: Tactic `decide` proved that the proposition
+      ValidTag fixtureVerifier 9 fixturePins 0 forgedVote forgedTag
+    is false
+[NEG] FalseWave4BMismatchedKeyPinAccepted.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave4BMismatchedKeyPinAccepted.lean | start=2026-12-30T05:57:04.527635Z end=2026-12-30T05:57:04.700977Z exit=1
+    FalseWave4BMismatchedKeyPinAccepted.lean:3:80: error: Tactic `decide` proved that the proposition
+      ValidTag fixtureVerifier 9 fixturePins 0 forgedVote wrongPinTag
+    is false
+[NEG] FalseWave4BUnverifiedVoteAttributed.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave4BUnverifiedVoteAttributed.lean | start=2026-12-30T05:57:04.701079Z end=2026-12-30T05:57:04.881859Z exit=1
+    FalseWave4BUnverifiedVoteAttributed.lean:3:97: error: Tactic `decide` proved that the proposition
+      Creditable fixtureVerifier 9 fixturePins custodyIntact 0 forgedVote otherVoteTag
+    is false
+[NEG] FalseWave5TagActorMismatch.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave5TagActorMismatch.lean | start=2026-12-30T05:57:04.881954Z end=2026-12-30T05:57:05.055038Z exit=1
+    FalseWave5TagActorMismatch.lean:3:82: error: Tactic `decide` proved that the proposition
+      ValidTag fixtureVerifier 9 fixturePins 0 forgedVote wrongActorTag
+    is false
+[NEG] FalseWave5TagDomainMismatch.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave5TagDomainMismatch.lean | start=2026-12-30T05:57:05.055131Z end=2026-12-30T05:57:05.229267Z exit=1
+    FalseWave5TagDomainMismatch.lean:3:83: error: Tactic `decide` proved that the proposition
+      ValidTag fixtureVerifier 9 fixturePins 0 forgedVote wrongDomainTag
+    is false
+[NEG] FalseWave5WrongActor.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave5WrongActor.lean | start=2026-12-30T05:57:05.229364Z end=2026-12-30T05:57:05.402807Z exit=1
+    FalseWave5WrongActor.lean:3:82: error: Tactic `decide` proved that the proposition
+      ValidTag fixtureVerifier 9 fixturePins 1 forgedVote wrongActorTag
+    is false
+[NEG] FalseWave5WrongDomain.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave5WrongDomain.lean | start=2026-12-30T05:57:05.402917Z end=2026-12-30T05:57:05.580456Z exit=1
+    FalseWave5WrongDomain.lean:3:83: error: Tactic `decide` proved that the proposition
+      ValidTag fixtureVerifier 8 fixturePins 0 forgedVote wrongDomainTag
+    is false
+[NEG] FalseWave6BareCertRelease.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave6BareCertRelease.lean | start=2026-12-30T05:57:05.580566Z end=2026-12-30T05:57:05.770231Z exit=1
+    FalseWave6BareCertRelease.lean:13:44: error: Tactic `decide` proved that the proposition
+      C1.Vote.commit 0 certB.value certB.view ∈ voteClauseObs.votes
+    is false
+    FalseWave6BareCertRelease.lean:13:44: error: Tactic `decide` proved that the proposition
+      C1.Vote.commit 1 certB.value certB.view ∈ voteClauseObs.votes
+    is false
+    FalseWave6BareCertRelease.lean:13:44: error: Tactic `decide` proved that the proposition
+      C1.Vote.commit 3 certB.value certB.view ∈ voteClauseObs.votes
+    is false
+    FalseWave6BareCertRelease.lean:16:44: error: Tactic `decide` proved that the proposition
+      C1.Vote.commit 0 certA.value certA.view ∈ voteClauseObs.votes
+    is false
+    FalseWave6BareCertRelease.lean:16:44: error: Tactic `decide` proved that the proposition
+      C1.Vote.commit 1 certA.value certA.view ∈ voteClauseObs.votes
+    is false
+    FalseWave6BareCertRelease.lean:16:44: error: Tactic `decide` proved that the proposition
+      C1.Vote.commit 2 certA.value certA.view ∈ voteClauseObs.votes
+    is false
+[NEG] FalseWave6InventedPriorLock.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave6InventedPriorLock.lean | start=2026-12-30T05:57:05.770416Z end=2026-12-30T05:57:05.933984Z exit=1
+    FalseWave6InventedPriorLock.lean:8:71: error: Tactic `decide` proved that the proposition
+      secondCommit.value = { value := 99, view := 2 }.value
+    is false
+[NEG] FalseWave7StalePriorLock.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave7StalePriorLock.lean | start=2026-12-30T05:57:05.934084Z end=2026-12-30T05:57:06.111596Z exit=1
+    FalseWave7StalePriorLock.lean:13:41: error: Tactic `decide` proved that the proposition
+      secondCommit.view ≤ { value := 0, view := 1 }.view
+    is false
+[NEG] FalseWave7StrayUnbackedCommit.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave7StrayUnbackedCommit.lean | start=2026-12-30T05:57:06.111690Z end=2026-12-30T05:57:06.300742Z exit=1
+    FalseWave7StrayUnbackedCommit.lean:9:34: error: Tactic `decide` proved that the proposition
+      certA.value = 1
+    is false
+[NEG] FalseWave8MissingCitation.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave8MissingCitation.lean | start=2026-12-30T05:57:06.300846Z end=2026-12-30T05:57:06.479034Z exit=1
+    FalseWave8MissingCitation.lean:6:14: error: Tactic `decide` proved that the proposition
+      (let __src := citedPrepare;
+          { phase := __src.phase, value := __src.value, view := __src.view }).just =
+        some
+          (3,
+            (let __src := citedPrepare;
+              { phase := __src.phase, value := __src.value, view := __src.view }).value)
+    is false
+[NEG] FalseWave8UnbackedCitation.lean | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . FalseWave8UnbackedCitation.lean | start=2026-12-30T05:57:06.479128Z end=2026-12-30T05:57:06.650305Z exit=1
+    FalseWave8UnbackedCitation.lean:6:123: error: Tactic `decide` proved that the proposition
+      unbackedCitationCert ∈ unbackedCitationObs.preps
+    is false
+
+=== MUTATION ACCEPTANCE (3 PROJECTED-GATE LOCAL-COPY MUTANTS: Valid, CommitVotesBacked, MatchingPrep cert membership) ===
+[MUTANT_COMPILED] Mutant1_RemoveValid_BareCertCompiles.lean | sha256=fe9ceadcc002140914059d5a40bc9058ab3d30df4b11de5f722d56d595e2666f | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . Mutant1_RemoveValid_BareCertCompiles.lean | start=2026-12-30T05:57:06.650764Z end=2026-12-30T05:57:06.823412Z exit=0
+[MUTANT_COMPILED] Mutant2_RemoveCommitVotesBacked_StrayCommitCompiles.lean | sha256=ba8d5b110085ecfb9a25cbb164de2a769f283e864bb43123a7ff87a56f914edf | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . Mutant2_RemoveCommitVotesBacked_StrayCommitCompiles.lean | start=2026-12-30T05:57:06.824000Z end=2026-12-30T05:57:07.002118Z exit=0
+[MUTANT_COMPILED] Mutant3_RemoveCertMem_UnbackedCitationCompiles.lean | sha256=cc9a7607f7d666ce019c8fe415810bad885f88b9a55f57852b50e4566c10a3c2 | cmd: LEAN_PATH=. lean -DwarningAsError=true -R . Mutant3_RemoveCertMem_UnbackedCitationCompiles.lean | start=2026-12-30T05:57:07.002585Z end=2026-12-30T05:57:07.195930Z exit=0
+
+manifest_sha256_post: 357a57917ced2d092f7e83d39f56fdd2a6b9a0d14b7e3246480128c9c07f79f5 (MATCH_PRE_POST=True)
+suite_end_utc: 2026-12-30T05:57:07.199858Z
+VERDICT: PASS (7/7 positives, 254/254 theorems 0 sorryAx, 18/18 negative controls exit 1, 3/3 projected-gate mutants compiled)

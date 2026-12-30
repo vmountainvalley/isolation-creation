@@ -6,14 +6,39 @@
 
 The project is designed for a computer you own, with an offline technical library, local AI and verifiable evidence. Today we use authorized cloud workspaces and native verification because the local models and tooling for the next research workflow are not qualified yet. The long-term goal is to do the same useful work offline, without requiring permanent cloud access.
 
+[![Live Public Witness](https://ic.fiveninesconsulting.net/v1/badge/pw-ad6227faf5a2302daba08384.svg)](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384)
+[![R18 Cold Audit](https://img.shields.io/badge/Cold_Audit_R18-0_MUST__FIX_%C2%B7_Runtime_%26_Tests_CONCUR-2ea043?style=for-the-badge)](research/pactweft-r5-release/J6-R18-Cold-Audit-Findings.md)
+[![Verify Frozen Release CI](https://github.com/vmountainvalley/isolation-creation/actions/workflows/verify-r5-release.yml/badge.svg)](https://github.com/vmountainvalley/isolation-creation/actions/workflows/verify-r5-release.yml)
 [![Live Website & Library](https://img.shields.io/badge/Website-Live_Project_Library-6b2d5c?style=for-the-badge)](https://isolation-creation-library.diib.chatgpt.site/)
 [![Download Mac App](https://img.shields.io/badge/macOS_arm64-Download_Build_47_Preview-2f6f4e?style=for-the-badge)](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p47-practice-preview)
-[![Pactweft Research](https://img.shields.io/badge/Research-Pactweft_Proof_Ledger-1f4e79?style=for-the-badge)](research/pactweft/PACTWEFT-FINAL-PASS-LEDGER.md)
 [![Contribute](https://img.shields.io/badge/Contribute-Starter_Task_%231-555555?style=for-the-badge)](https://github.com/vmountainvalley/isolation-creation/issues/1)
+
+🔐 **Live Independent Public Witness (Cloud KMS P-256 + GCS WORM, zero owner custody):** [**https://ic.fiveninesconsulting.net**](https://ic.fiveninesconsulting.net) ([R18 Release Receipt `pw-ad6227faf5a2302daba08384`](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384) · [Offline Verifier](https://ic.fiveninesconsulting.net/verify_witness.py))
 
 🌐 **Website:** [**https://isolation-creation-library.diib.chatgpt.site/**](https://isolation-creation-library.diib.chatgpt.site/) ([Try the App](https://isolation-creation-library.diib.chatgpt.site/#try-app) · [Pactweft Research](https://isolation-creation-library.diib.chatgpt.site/#pactweft) · [Research Workflow](https://isolation-creation-library.diib.chatgpt.site/#pactweft-in-use) · [Public Library](https://isolation-creation-library.diib.chatgpt.site/#library))
 
 **Project discussion/contact:** [u/Isolation-Creation on Reddit](https://www.reddit.com/user/Isolation-Creation/). This dedicated new project account is separate from personal Reddit activity.
+
+---
+
+## Frozen Pactweft R5.11 + Wave 10 R2 Release (Cold-Audited at R18)
+
+The latest verified protocol release is frozen verbatim in [**`research/pactweft-r5-release/`**](research/pactweft-r5-release/README.md) and independently replayed on GitHub Actions CI ([workflow](.github/workflows/verify-r5-release.yml)):
+
+- **Formal Proofs (`Wave 10 R2`, Lean 4.37.1 + Agda `--safe --without-K`):** `254/254` Lean theorems (`0 sorryAx`, standard axioms only), `8/8` Agda positive modules (`0` warnings, `0` postulates), `36/36` single-fault negative controls (`18` per stack), and `6/6` projected-gate local-copy mutants.
+- **Hardened Authority Engine (`R5.11`, `TEST_ONLY` / `R5_DEV_ONLY`):** `CONCUR` on both Runtime and Tests in [**Cold Audit R18**](research/pactweft-r5-release/J6-R18-Cold-Audit-Findings.md) (`0 MUST_FIX` across all 5 tracks, `0` packet-fixable `HOLD`s). Verified across 4 parallel isolated runs (`3x -I -S -B` + `1x -I -S -O -B`), `339/339` subchecks per run, `30/30` active `validate_transition` checks.
+- **Cryptographic Provenance:** Audited source commit `a443d956520756869f8104dc81cc23d722a42e4f` -> receipts commit `36179c5fa746cd68c71a87344e4fcb84bd3379b8`, signed with persistent snapshot key `SHA256:M+n0ScWg8oKNxfRKU304c14vhgyZ5Z+BaQ0vt5SGwLw` and anchored via Cloud KMS P-256 receipt [`pw-ad6227faf5a2302daba08384`](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384).
+
+<details>
+<summary><strong>Explicit Scope &amp; Outside Assumptions (R18 Cold Audit)</strong></summary>
+
+- **Closed-log completeness (`ClosureSound`):** Without `ClosureSound`, the closed proof gate alone accepts a truncated signed log. Signer honesty and what signers observe are external assumptions.
+- **Canonical log form (`ScopeUnique`):** `ScopeUnique` compares logs as exact lists; real scope checks must normalize/deduplicate logs into one canonical form.
+- **Instance &amp; observation mapping:** `ScopeUnique` binds instances under a fixed policy, domain, and observation id; real slot-to-domain and vote-to-instance mapping are external premises.
+- **Unsigned proof-gate release conditions:** In the abstract proof gates, `effectsSettled`, `custodySettled`, `writer`, and `verifier` are independent outside premises; in the R5.11 runtime, `effects_verified`, `custody_settled`, and verifier identity are carried inside SSHSIG-signed reviewer receipts.
+- **Prior lock rule &amp; operational custody:** Equivalence of the commit-vote prior lock to R4's external lock rule, live key custody, append-only remote enforcement, and production deployment remain separate operational qualifications beyond `R5_DEV_ONLY` / `TEST_ONLY`.
+
+</details>
 
 ---
 
@@ -129,6 +154,8 @@ Every research folder carries a verifiable `SHA256SUMS` manifest ([`research/pac
 
 | Path | What's inside |
 | --- | --- |
+| [**Live Public Witness**](https://ic.fiveninesconsulting.net) | Independent Cloud KMS P-256 + GCS WORM verification service (zero owner custody, Cloud Armor WAF, offline OpenSSL verifier) |
+| [**`research/pactweft-r5-release/`**](research/pactweft-r5-release/README.md) | **Frozen R18 release:** Wave 10 R2 Lean 4.37.1 &amp; Agda `--safe --without-K` proofs (`254/254` `0 sorryAx`), hardened **R5.11** authority engine (`339/339` x 4), self-hashed runners, full R18 cold audit report, and live KMS witness receipt |
 | [**Live Website**](https://isolation-creation-library.diib.chatgpt.site/) | Clean web reader for the Build 47 preview, Pactweft overview, and searchable public document library |
 | [`research/pactweft/`](research/pactweft/README.md) | Plain-English protocol guides, verified Lean & Agda archives, Earth–Mars stress test, and sealed `FINAL_PASS` ledger |
 | [`research/pactweft-runtime/`](research/pactweft-runtime/README.md) | Current **R4.3** signed-Git `TEST_ONLY` research preview, ChatGPT cloud-only quickstart, team topology, plus preserved historical R3 & R2 runtimes and sealed anchors |

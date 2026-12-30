@@ -1,0 +1,271 @@
+suite_start_utc: 2026-12-30T05:57:07.200665Z
+runner_script: raw_receipts/runners/verify_wave10_r2.py
+runner_sha256: 59ae811e68fb201777b0942504f27294bfa29a9854c646b6a085906afe91e498
+python_version: 3.9.6 (default, Nov 10 2026, 20:15:48) 
+python_optimize: False
+compiler: Agda version 2.9.0
+Built with flags (cabal -f)
+ - enable-cluster-counting: unicode cluster counting in LaTeX backend using the ICU library
+ - optimise-heavily: extra optimisations
+compiler_bin_sha256: 4d1e3a8e82180d79c189337e0f69e7fbdda227e4c6110940b7db51c4b9d458ca
+staging_commit_reference_label: bf0d0cdbce37616b7c5db25956510d895b49c584
+source_dir: agda
+manifest_sha256_pre: 4e682a57dbb93cbfb2ca1a0ddfc9c2f548f832163fcaabc3d53b880e89b8a6b1
+manifest_file_count: 27
+source_files_sha256_pre:
+  54badb6dbe55cca46ed626ad037a8195d45a5b09cd122f3f2488b5c8a0e18dda  agda/C1.agda
+  5c8e3b7fd07927a5b0b06c2a7485ed4bdbf2fc89814372df5cfbf3f516f1cfbf  agda/C1J6AuthBoundaryMirror.agda
+  4355789b2d10f3987cfdc3bd2409daeebe687ce446b04e568d0755d07535f4e4  agda/C1J6PartialLockMirror.agda
+  10f3ecd3ea335e17acf7bb6e7546c526a5ea1f6a3fa30104a3260e142365a617  agda/C1J6Wave2Mirror.agda
+  9a624366aa3e241e7c5a8d0c7bd09ef21ba2e44bc409d2e7e489a036ba6e5b99  agda/C1NoFramingMirror.agda
+  82cbeaa093adb3413660fac8c442ae23e820bea76e0581f0ee7c7510deb40e9a  agda/C1TraceMirror.agda
+  86b81f8267788466d82d17a59d39b5235a90e8cb50dd565e06e0102e560894f4  agda/FalseWave4CCompromisedKeyCredited.agda
+  4c6829477f610bc7d5c6117eec5fcb1339f231be464685651e3df0c8252c3794  agda/FalseWave4CForgedSignatureAccepted.agda
+  b2a2c27e048c79893e4e37105bd1ce535105eb2f1d3b6de227a1d24c996e56b4  agda/FalseWave4CMismatchedKeyPinAccepted.agda
+  917f8120eaf3eb729c13b51f4b5ac17c8e3c6cfd678a75737702e8715557d3ea  agda/FalseWave4CUnverifiedVoteAttributed.agda
+  844cabd665ea6bb02dba44776880fd15f7a402446ed28e27683d43d9f7006593  agda/FalseWave4HeldOtherOccurrence.agda
+  b734247d0e44ee484bab29ba0d65ca66ad672029c4e8b6bdcd225c0fe34b478a  agda/FalseWave4HeldUnknownEffects.agda
+  2de8e6f7f2a2db4ae30f76672fe63da7d49f49a8bbe845d25dad55de071eee47  agda/FalseWave4LockChangedCitation.agda
+  17dbff204e36bf283825f1cc851e3393fa581612704dc7946f26493541102592  agda/FalseWave4PartialContainsSecondCommit.agda
+  6ac0ec2b470fc534250179fdf1c7c6aad9c572bb0cae102ef294ec8e7b931dbc  agda/FalseWave5TagActorMismatch.agda
+  b30b7fc63c6dd19da32dd2671d49f417fa2c02ffb60077fb6e52b3f371bfa4c2  agda/FalseWave5TagDomainMismatch.agda
+  2664e820bb0ef25f4e492a356ff0c05b12e670bd13f386e249d643809faadf9d  agda/FalseWave5WrongActor.agda
+  09353589a3a7a50cd119feb0d1121090468d432d653682b1ac209860d4c48415  agda/FalseWave5WrongDomain.agda
+  e0c38034de1076a53dabe0c8ca5755e948bc89f00387acdb2c1e637d6483a956  agda/FalseWave6BareCertRelease.agda
+  50e44da1c556b0268a863c80e71ba1d15eee197571aa967568e28c3f7cce3fa3  agda/FalseWave6InventedPriorLock.agda
+  c856542e2522a6160e4f154be9ebed83c875eda70f04ac496dbd3d0af79ef742  agda/FalseWave7StalePriorLock.agda
+  2f1819009ce997398e6fe8db39c6fac187844c3bac1ec8690a58b07309faefd1  agda/FalseWave7StrayUnbackedCommit.agda
+  90bc856220b6114b01b7c40e7033cb28169d7c56cb173542532de93e3e4065af  agda/FalseWave8MissingCitation.agda
+  a6971fa4530efec5c8c8a61540f80a242fd03dcd9f97c8a820fe29d45449ba6d  agda/FalseWave8UnbackedCitation.agda
+  d5718db4373af8c0e19667136b7c935de3f2c5c125b61d70870ebee191cf3f70  agda/REPLAY.md
+  4cb66e50c32e09157c35eb75d5df51fad6640b1cce3d582e0f5d21c0c055baf8  agda/WeightedBilateral.agda
+  6cc0ff72450c9b6d14d6bf20fe5c6123a137477976cf550d56ae44a933002a99  agda/WeightedD2.agda
+
+=== POSITIVE MODULES (8 expected, --safe --without-K) ===
+[POS] WeightedBilateral.agda | cmd: agda --safe --without-K -i . WeightedBilateral.agda | start=2026-12-30T05:57:07.411683Z end=2026-12-30T05:57:07.781063Z exit=0
+    Checking WeightedBilateral (WeightedBilateral.agda).
+[POS] WeightedD2.agda | cmd: agda --safe --without-K -i . WeightedD2.agda | start=2026-12-30T05:57:07.781177Z end=2026-12-30T05:57:08.020266Z exit=0
+    Checking WeightedD2 (WeightedD2.agda).
+[POS] C1.agda | cmd: agda --safe --without-K -i . C1.agda | start=2026-12-30T05:57:08.020347Z end=2026-12-30T05:57:08.445949Z exit=0
+    Checking C1 (C1.agda).
+[POS] C1TraceMirror.agda | cmd: agda --safe --without-K -i . C1TraceMirror.agda | start=2026-12-30T05:57:08.446058Z end=2026-12-30T05:57:08.654357Z exit=0
+    Checking C1TraceMirror (C1TraceMirror.agda).
+[POS] C1NoFramingMirror.agda | cmd: agda --safe --without-K -i . C1NoFramingMirror.agda | start=2026-12-30T05:57:08.654444Z end=2026-12-30T05:57:08.896297Z exit=0
+    Checking C1NoFramingMirror (C1NoFramingMirror.agda).
+[POS] C1J6Wave2Mirror.agda | cmd: agda --safe --without-K -i . C1J6Wave2Mirror.agda | start=2026-12-30T05:57:08.896383Z end=2026-12-30T05:57:09.130158Z exit=0
+    Checking C1J6Wave2Mirror (C1J6Wave2Mirror.agda).
+[POS] C1J6PartialLockMirror.agda | cmd: agda --safe --without-K -i . C1J6PartialLockMirror.agda | start=2026-12-30T05:57:09.130248Z end=2026-12-30T05:57:09.846970Z exit=0
+    Checking C1J6PartialLockMirror (C1J6PartialLockMirror.agda).
+[POS] C1J6AuthBoundaryMirror.agda | cmd: agda --safe --without-K -i . C1J6AuthBoundaryMirror.agda | start=2026-12-30T05:57:09.847051Z end=2026-12-30T05:57:10.568971Z exit=0
+    Checking C1J6AuthBoundaryMirror (C1J6AuthBoundaryMirror.agda).
+
+=== NEGATIVE CONTROLS (18 expected) ===
+[NEG] FalseWave4CCompromisedKeyCredited.agda | cmd: agda --safe --without-K -i . FalseWave4CCompromisedKeyCredited.agda | start=2026-12-30T05:57:10.569068Z end=2026-12-30T05:57:10.753841Z exit=42
+    Checking FalseWave4CCompromisedKeyCredited (FalseWave4CCompromisedKeyCredited.agda).
+    FalseWave4CCompromisedKeyCredited.agda:11.57-61: error: [UnequalTerms]
+    The terms
+      false
+    and
+      true
+    are not equal at type Agda.Builtin.Bool.Bool
+    when checking that the expression refl has type
+    custodyCompromised 0 Agda.Builtin.Equality.≡ true
+[NEG] FalseWave4CForgedSignatureAccepted.agda | cmd: agda --safe --without-K -i . FalseWave4CForgedSignatureAccepted.agda | start=2026-12-30T05:57:10.753935Z end=2026-12-30T05:57:10.938024Z exit=42
+    Checking FalseWave4CForgedSignatureAccepted (FalseWave4CForgedSignatureAccepted.agda).
+    FalseWave4CForgedSignatureAccepted.agda:11.45-49: error: [UnequalTerms]
+    The terms
+      false
+    and
+      true
+    are not equal at type Agda.Builtin.Bool.Bool
+    when checking that the expression refl has type
+    fixtureVerifier 9 0 (fixturePins 0) forgedVote
+    (VerificationTag.signature forgedTag)
+    Agda.Builtin.Equality.≡ true
+[NEG] FalseWave4CMismatchedKeyPinAccepted.agda | cmd: agda --safe --without-K -i . FalseWave4CMismatchedKeyPinAccepted.agda | start=2026-12-30T05:57:10.938154Z end=2026-12-30T05:57:11.121388Z exit=42
+    Checking FalseWave4CMismatchedKeyPinAccepted (FalseWave4CMismatchedKeyPinAccepted.agda).
+    FalseWave4CMismatchedKeyPinAccepted.agda:11.35-39: error: [UnequalTerms]
+    The terms
+      12
+    and
+      11
+    are not equal at type Agda.Builtin.Nat.Nat
+    when checking that the expression refl has type
+    VerificationTag.keyPin wrongPinTag Agda.Builtin.Equality.≡
+    fixturePins 0
+[NEG] FalseWave4CUnverifiedVoteAttributed.agda | cmd: agda --safe --without-K -i . FalseWave4CUnverifiedVoteAttributed.agda | start=2026-12-30T05:57:11.121469Z end=2026-12-30T05:57:11.318521Z exit=42
+    Checking FalseWave4CUnverifiedVoteAttributed (FalseWave4CUnverifiedVoteAttributed.agda).
+    FalseWave4CUnverifiedVoteAttributed.agda:11.46-50: error: [UnequalTerms]
+    The terms
+      0
+    and
+      1
+    are not equal at type Agda.Builtin.Nat.Nat
+    when checking that the expression refl has type
+    VerificationTag.payload otherVoteTag Agda.Builtin.Equality.≡
+    forgedVote
+[NEG] FalseWave4HeldOtherOccurrence.agda | cmd: agda --safe --without-K -i . FalseWave4HeldOtherOccurrence.agda | start=2026-12-30T05:57:11.318618Z end=2026-12-30T05:57:11.489257Z exit=42
+    Checking FalseWave4HeldOtherOccurrence (FalseWave4HeldOtherOccurrence.agda).
+    FalseWave4HeldOtherOccurrence.agda:12.70-74: error: [UnequalTerms]
+    The terms
+      1
+    and
+      2
+    are not equal at type Agda.Builtin.Nat.Nat
+    when checking that the expression refl has type
+    1 Agda.Builtin.Equality.≡ 2
+[NEG] FalseWave4HeldUnknownEffects.agda | cmd: agda --safe --without-K -i . FalseWave4HeldUnknownEffects.agda | start=2026-12-30T05:57:11.489424Z end=2026-12-30T05:57:11.663003Z exit=42
+    Checking FalseWave4HeldUnknownEffects (FalseWave4HeldUnknownEffects.agda).
+    FalseWave4HeldUnknownEffects.agda:12.94-98: error: [UnequalTerms]
+    The terms
+      false
+    and
+      true
+    are not equal at type Agda.Builtin.Bool.Bool
+    when checking that the expression refl has type
+    false Agda.Builtin.Equality.≡ true
+[NEG] FalseWave4LockChangedCitation.agda | cmd: agda --safe --without-K -i . FalseWave4LockChangedCitation.agda | start=2026-12-30T05:57:11.663084Z end=2026-12-30T05:57:11.837299Z exit=42
+    Checking FalseWave4LockChangedCitation (FalseWave4LockChangedCitation.agda).
+    FalseWave4LockChangedCitation.agda:12.25-29: error: [UnequalTerms]
+    The terms
+      Agda.Builtin.Maybe.Maybe.nothing
+    and
+      Agda.Builtin.Maybe.Maybe.just (C1.pair 2 (N.lvValue newPrepare))
+    are not equal at type (Agda.Builtin.Maybe.Maybe C1.Pair)
+    when checking that the expression refl has type
+    N.citation newPrepare Agda.Builtin.Equality.≡
+    Agda.Builtin.Maybe.Maybe.just (C1.pair 2 (N.lvValue newPrepare))
+[NEG] FalseWave4PartialContainsSecondCommit.agda | cmd: agda --safe --without-K -i . FalseWave4PartialContainsSecondCommit.agda | start=2026-12-30T05:57:11.837395Z end=2026-12-30T05:57:12.009048Z exit=42
+    Checking FalseWave4PartialContainsSecondCommit (FalseWave4PartialContainsSecondCommit.agda).
+    FalseWave4PartialContainsSecondCommit.agda:14.43-47: error: [UnequalTerms]
+    The terms
+      false
+    and
+      Agda.Builtin.Bool.true
+    are not equal at type Agda.Builtin.Bool.Bool
+    when checking that the expression refl has type
+    false Agda.Builtin.Equality.≡ Agda.Builtin.Bool.true
+[NEG] FalseWave5TagActorMismatch.agda | cmd: agda --safe --without-K -i . FalseWave5TagActorMismatch.agda | start=2026-12-30T05:57:12.009135Z end=2026-12-30T05:57:12.194376Z exit=42
+    Checking FalseWave5TagActorMismatch (FalseWave5TagActorMismatch.agda).
+    FalseWave5TagActorMismatch.agda:6.30-34: error: [UnequalTerms]
+    The terms
+      1
+    and
+      0
+    are not equal at type Agda.Builtin.Nat.Nat
+    when checking that the expression refl has type
+    VerificationTag.actor wrongActorTag Agda.Builtin.Equality.≡ 0
+[NEG] FalseWave5TagDomainMismatch.agda | cmd: agda --safe --without-K -i . FalseWave5TagDomainMismatch.agda | start=2026-12-30T05:57:12.194509Z end=2026-12-30T05:57:12.381516Z exit=42
+    Checking FalseWave5TagDomainMismatch (FalseWave5TagDomainMismatch.agda).
+    FalseWave5TagDomainMismatch.agda:6.25-29: error: [UnequalTerms]
+    The terms
+      8
+    and
+      9
+    are not equal at type Agda.Builtin.Nat.Nat
+    when checking that the expression refl has type
+    VerificationTag.domain wrongDomainTag Agda.Builtin.Equality.≡ 9
+[NEG] FalseWave5WrongActor.agda | cmd: agda --safe --without-K -i . FalseWave5WrongActor.agda | start=2026-12-30T05:57:12.381619Z end=2026-12-30T05:57:12.567840Z exit=42
+    Checking FalseWave5WrongActor (FalseWave5WrongActor.agda).
+    FalseWave5WrongActor.agda:11.45-49: error: [UnequalTerms]
+    The terms
+      false
+    and
+      true
+    are not equal at type Agda.Builtin.Bool.Bool
+    when checking that the expression refl has type
+    fixtureVerifier 9 1 (fixturePins 1) forgedVote
+    (VerificationTag.signature wrongActorTag)
+    Agda.Builtin.Equality.≡ true
+[NEG] FalseWave5WrongDomain.agda | cmd: agda --safe --without-K -i . FalseWave5WrongDomain.agda | start=2026-12-30T05:57:12.567929Z end=2026-12-30T05:57:12.751947Z exit=42
+    Checking FalseWave5WrongDomain (FalseWave5WrongDomain.agda).
+    FalseWave5WrongDomain.agda:11.45-49: error: [UnequalTerms]
+    The terms
+      false
+    and
+      true
+    are not equal at type Agda.Builtin.Bool.Bool
+    when checking that the expression refl has type
+    fixtureVerifier 8 0 (fixturePins 0) forgedVote
+    (VerificationTag.signature wrongDomainTag)
+    Agda.Builtin.Equality.≡ true
+[NEG] FalseWave6BareCertRelease.agda | cmd: agda --safe --without-K -i . FalseWave6BareCertRelease.agda | start=2026-12-30T05:57:12.752040Z end=2026-12-30T05:57:12.923969Z exit=42
+    Checking FalseWave6BareCertRelease (FalseWave6BareCertRelease.agda).
+    FalseWave6BareCertRelease.agda:19.21-25: error: [UnequalTerms]
+    The terms
+      C.commit 0 (C.Cert.value J.certB) (C.Cert.view J.certB)
+    and
+      C.prepare 3 1 3 Agda.Builtin.Maybe.Maybe.nothing
+    are not equal at type C.Vote
+    when checking that the expression head has type
+    W.Member (C.commit 0 (C.Cert.value J.certB) (C.Cert.view J.certB))
+    (C.Observation.votes voteClauseObs)
+[NEG] FalseWave6InventedPriorLock.agda | cmd: agda --safe --without-K -i . FalseWave6InventedPriorLock.agda | start=2026-12-30T05:57:12.924097Z end=2026-12-30T05:57:13.132895Z exit=42
+    Checking FalseWave6InventedPriorLock (FalseWave6InventedPriorLock.agda).
+    FalseWave6InventedPriorLock.agda:12.9-13: error: [UnequalTerms]
+    The terms
+      1
+    and
+      99
+    are not equal at type Agda.Builtin.Nat.Nat
+    when checking that the expression refl has type
+    C1NoFramingMirror.LocalVote.lvValue secondCommit
+    Agda.Builtin.Equality.≡ 99
+[NEG] FalseWave7StalePriorLock.agda | cmd: agda --safe --without-K -i . FalseWave7StalePriorLock.agda | start=2026-12-30T05:57:13.132984Z end=2026-12-30T05:57:13.337025Z exit=42
+    Checking FalseWave7StalePriorLock (FalseWave7StalePriorLock.agda).
+    FalseWave7StalePriorLock.agda:12.33-110: error: [UnequalTerms]
+    The terms
+      2
+    and
+      1
+    are not equal at type Agda.Builtin.Nat.Nat
+    when checking that the inferred type of an application
+      C1NoFramingMirror.LocalVote.lvView c W.≤ 2
+    matches the expected type
+      C1NoFramingMirror.LocalVote.lvView c W.≤ 1
+[NEG] FalseWave7StrayUnbackedCommit.agda | cmd: agda --safe --without-K -i . FalseWave7StrayUnbackedCommit.agda | start=2026-12-30T05:57:13.337137Z end=2026-12-30T05:57:13.525789Z exit=42
+    Checking FalseWave7StrayUnbackedCommit (FalseWave7StrayUnbackedCommit.agda).
+    FalseWave7StrayUnbackedCommit.agda:18.72-76: error: [UnequalTerms]
+    The terms
+      0
+    and
+      1
+    are not equal at type Agda.Builtin.Nat.Nat
+    when checking that the expression refl has type
+    C.Cert.value J.certA Agda.Builtin.Equality.≡ 1
+[NEG] FalseWave8MissingCitation.agda | cmd: agda --safe --without-K -i . FalseWave8MissingCitation.agda | start=2026-12-30T05:57:13.525928Z end=2026-12-30T05:57:13.705876Z exit=42
+    Checking FalseWave8MissingCitation (FalseWave8MissingCitation.agda).
+    FalseWave8MissingCitation.agda:14.31-35: error: [UnequalTerms]
+    The terms
+      nothing
+    and
+      Agda.Builtin.Maybe.just
+      (C1.pair 3 (N.lvValue (N.asPrep 2 4 nothing)))
+    are not equal at type (Agda.Builtin.Maybe.Maybe C1.Pair)
+    when checking that the expression refl has type
+    N.citation (N.asPrep 2 4 nothing) Agda.Builtin.Equality.≡
+    Agda.Builtin.Maybe.just
+    (C1.pair 3 (N.lvValue (N.asPrep 2 4 nothing)))
+[NEG] FalseWave8UnbackedCitation.agda | cmd: agda --safe --without-K -i . FalseWave8UnbackedCitation.agda | start=2026-12-30T05:57:13.705964Z end=2026-12-30T05:57:13.880712Z exit=42
+    Checking FalseWave8UnbackedCitation (FalseWave8UnbackedCitation.agda).
+    FalseWave8UnbackedCitation.agda:17.39-45: error: [UnequalTerms]
+    The terms
+      unbackedCitationCert Agda.Builtin.List.List.∷ _xs_1
+    and
+      Agda.Builtin.List.List.[]
+    are not equal at type (Agda.Builtin.List.List C.Cert)
+    when checking that the expression W.head has type
+    W.Member unbackedCitationCert
+    (C.Observation.preps unbackedCitationObs)
+
+=== MUTATION ACCEPTANCE (3 PROJECTED-GATE LOCAL-COPY MUTANTS: Valid, CommitVotesBacked, C.backing cert membership) ===
+[MUTANT_COMPILED] Mutant1RemoveValid.agda | sha256=fcbaae4371ab1908a246fac55a02bdcbc2fcfec78ac726431231a75433e46965 | cmd: agda --safe --without-K -i . Mutant1RemoveValid.agda | start=2026-12-30T05:57:13.881377Z end=2026-12-30T05:57:14.067253Z exit=0
+    Checking Mutant1RemoveValid (Mutant1RemoveValid.agda).
+[MUTANT_COMPILED] Mutant2RemoveCommitVotesBacked.agda | sha256=47a494ffd6dde0f3fb4a7bbdda3e635ed54a1bba6086e30fa9e2d8215bfeb571 | cmd: agda --safe --without-K -i . Mutant2RemoveCommitVotesBacked.agda | start=2026-12-30T05:57:14.067707Z end=2026-12-30T05:57:14.251654Z exit=0
+    Checking Mutant2RemoveCommitVotesBacked (Mutant2RemoveCommitVotesBacked.agda).
+[MUTANT_COMPILED] Mutant3RemoveCertMem.agda | sha256=a59959f874939dc73016366f6f0c713c9abf6838abfaf49ccb43304a3a89d556 | cmd: agda --safe --without-K -i . Mutant3RemoveCertMem.agda | start=2026-12-30T05:57:14.252105Z end=2026-12-30T05:57:14.438251Z exit=0
+    Checking Mutant3RemoveCertMem (Mutant3RemoveCertMem.agda).
+
+manifest_sha256_post: 4e682a57dbb93cbfb2ca1a0ddfc9c2f548f832163fcaabc3d53b880e89b8a6b1 (MATCH_PRE_POST=True)
+suite_end_utc: 2026-12-30T05:57:14.441888Z
+VERDICT: PASS (8/8 positives --safe --without-K 0 warnings 0 postulates, 18/18 negative controls exit 42, 3/3 projected-gate mutants compiled)

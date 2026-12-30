@@ -1,0 +1,38 @@
+{
+  "entry_sha256": "2d687b6a44015108d0fe12ffc89fbb9219faab287fafaa6bf0c687d001aeab65",
+  "issued_at_utc": "2026-12-30T06:10:21Z",
+  "prev_entry_sha256": "a2fab8fe5c27d2be1df62ac5eacd5535580ef1318892d57a0cec04b4de2c2e78",
+  "receipt": {
+    "artifact_sha256": "4d61eb79cd07b8e2e8dc503bb0bb94d310b2f4e8dc4e30c6f37effbdf07d358b",
+    "details": {
+      "namespace": "pactweft-r5-release-attestation",
+      "principal": "audit-snapshot@pactweft.invalid",
+      "public_key_sha256": "6b2b0463ebe73122c8d9d32ee1e88e256a757e22eda13890e0ab280ec2bd16f8",
+      "receipt_fields": {
+        "schema": "PW-R5-RELEASE-ATTESTATION-1",
+        "status": "FROZEN_ZERO_MUST_FIX_CONCUR_RUNTIME_TESTS",
+        "task_id": "pactweft-j6-wave10-r2-r511-r18-freeze",
+        "verdict": "PASS"
+      },
+      "receipt_sha256": "012a620702690e14d8fa6a90abdfc358b588dad0cfceaf26f8f3e59c51cfb5b3"
+    },
+    "issued_at_utc": "2026-12-30T06:10:21Z",
+    "reason": "SSHSIG_VERIFIED",
+    "receipt_id": "pw-ad6227faf5a2302daba08384",
+    "vendor_ai_calls": 0,
+    "verdict": "PASS",
+    "verifier": "sshsig-receipt-verify-v1",
+    "witness_role": "INDEPENDENT_PUBLIC_WITNESS_NO_OWNER_CUSTODY",
+    "witness_url": "https://ic.fiveninesconsulting.net"
+  },
+  "receipt_id": "pw-ad6227faf5a2302daba08384",
+  "schema": "PW-PUBLIC-WITNESS-RECEIPT-1",
+  "seq": 3,
+  "witness": {
+    "algorithm": "ECDSA_P256_SHA256",
+    "key_id": "projects/ic-fivenines-witness/locations/us-east1/keyRings/pactweft-public-witness-ring/cryptoKeys/pactweft-witness-ecdsa-p256/cryptoKeyVersions/1",
+    "mode": "GCP_KMS_PRODUCTION",
+    "public_key_sha256": "00f6bb88b5c51b341aaa27e2fbd3b81eec66fc82323f3c318de3ff33c3acd050",
+    "signature_b64": "MEUCIQDKuPN4ORfdnipSw2Et9Y7bDfKi/rfTahmo07V3iPLl6wIgPY0AccoUpwzfROEltCW6Iz+ap/df6zFjE9L7gyYcZQ8="
+  }
+}
