@@ -13,6 +13,8 @@ The project is designed for a computer you own, with an offline technical librar
 [![Download Mac App](https://img.shields.io/badge/macOS_arm64-Download_Build_47_Preview-2f6f4e?style=for-the-badge)](https://github.com/vmountainvalley/isolation-creation/releases/tag/v0.1.0-p47-practice-preview)
 [![Contribute](https://img.shields.io/badge/Contribute-Starter_Task_%231-555555?style=for-the-badge)](https://github.com/vmountainvalley/isolation-creation/issues/1)
 
+**V** is the solo developer behind Isolation Creation and Pactweft. [See how he checks AI-assisted work](https://isolation-creation-library.diib.chatgpt.site/solo-builder/).
+
 🔐 **Maintainer-operated Public Witness (Cloud KMS P-256 + GCS WORM):** [**https://ic.fiveninesconsulting.net**](https://ic.fiveninesconsulting.net) ([R18 Release Receipt `pw-ad6227faf5a2302daba08384`](https://ic.fiveninesconsulting.net/v1/receipts/pw-ad6227faf5a2302daba08384) · [Offline Verifier](https://ic.fiveninesconsulting.net/verify_witness.py))
 
 🌐 **Website:** [**https://isolation-creation-library.diib.chatgpt.site/**](https://isolation-creation-library.diib.chatgpt.site/) ([Try the App](https://isolation-creation-library.diib.chatgpt.site/#try-app) · [Pactweft Research](https://isolation-creation-library.diib.chatgpt.site/#pactweft) · [Research Workflow](https://isolation-creation-library.diib.chatgpt.site/#pactweft-in-use) · [Public Library](https://isolation-creation-library.diib.chatgpt.site/#library))
@@ -45,6 +47,18 @@ The public witness service is operated by the project maintainer in the same ope
 - **Prior lock rule &amp; operational custody:** Equivalence of the commit-vote prior lock to R4's external lock rule, live key custody, append-only remote enforcement, and production deployment remain separate operational qualifications beyond `R5_DEV_ONLY` / `TEST_ONLY`.
 
 </details>
+
+---
+
+## One developer, many models
+
+[![One developer, many models. When you build solo with AI, who checks the work?](assets/solo-builder-1280x640.png)](https://isolation-creation-library.diib.chatgpt.site/solo-builder/)
+
+In the [Pactweft research workflow](research/pactweft-runtime/README.md#L32-L42), one AI model prepares a candidate. A separate model runs a checker on the same files. V decides what ships in the Mac app.
+
+One Agda proof failed to parse. The first draft stayed on hold. The revision added two parentheses on line 202 and kept all four deliberately false claims unchanged. The [replay report](research/pactweft-runtime/agda-bounded-inquiry-003-r2.studio-replayer-evidence.md#L27-L65) shows why Agda accepted the revision and rejected each false claim. Only that proof earned credit. The separate R18 audit remains **HOLD**.
+
+[Read the solo developer’s story](https://isolation-creation-library.diib.chatgpt.site/solo-builder/)
 
 ---
 
