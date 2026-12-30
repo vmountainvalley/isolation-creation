@@ -53,6 +53,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends agda
           curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | \
             sh -s -- -y --no-modify-path --default-toolchain leanprover/lean4:v4.37.1
+          "$HOME/.elan/bin/lean" --version
           "$HOME/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean" --version
           /usr/bin/agda --version
 
