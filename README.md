@@ -241,4 +241,6 @@ When you build solo with AI, two problems show up quickly: models miss their own
 
 None of this makes the system bug-free. No model should approve its own work. Cloud reviewers get only the assigned material, claims need evidence, and release approval stays with the owner. The frozen R18 research release remains HOLD overall and is not production-qualified.
 
-Full public-safe topology diagram and role boundaries: [PUBLIC-FABRIC-TOPOLOGY-R1.md](research/pactweft-r5-release/PUBLIC-FABRIC-TOPOLOGY-R1.md).
+Full public-safe topology diagram and role boundaries: [PUBLIC-FABRIC-TOPOLOGY-R2.2.md](research/pactweft-r5-release/PUBLIC-FABRIC-TOPOLOGY-R2.2.md) (historical [R1](research/pactweft-r5-release/PUBLIC-FABRIC-TOPOLOGY-R1.md)).
+
+Plain-English R8 research preview (work in progress, independent qualification pending): [PUBLIC-R8-RESEARCH-PREVIEW.md](research/pactweft-r5-release/PUBLIC-R8-RESEARCH-PREVIEW.md).
