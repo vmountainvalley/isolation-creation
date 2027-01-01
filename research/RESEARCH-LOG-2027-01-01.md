@@ -35,3 +35,18 @@ The [research plan](COORDINATOR-ML-RESEARCH-PLAN-2027-01-01.md) reports 72 corre
 Version 7 now offers up to seven candidate pairs plus the no-assignment option. For a given number of possible pairs the option count stays the same whether an eligible assignment exists or not. We verified the six-file inventory and checked the generator rule. This addresses the specific count shortcut. It does not establish that the labels are correct or that all shortcuts are gone.
 
 **Next evidence.** Compare against shortcut baselines on development data. Freeze one checkpoint and the scoring rules before independent blind evaluation. No blind score or deployed model is claimed.
+
+## R8 · Which outputs reveal a missing gate?
+
+In an ideal simulation of the compact 24-qubit circuit with both branches joined, we omitted one controlled-Z gate at a time. For each input we counted an omission as detected if any monitored bit differed from the intact circuit on that same input.
+
+| Outputs monitored | 00 | 01 | 10 | 11 | Detected on at least one input |
+|---|---:|---:|---:|---:|---:|
+| Two primary outputs | 13 | 17 | 16 | 18 | 23 of 44 |
+| All 24 outputs | 26 | 33 | 30 | 35 | 44 of 44 |
+
+Reading all outputs exposed 21 additional omissions across the four inputs. Even the best single input missed nine. We checked these counts against the recorded changes for all 44 gate positions. The test measures detection only. Different faults can produce the same signal. Independent replay remains open, and this compact simulation establishes no hardware result.
+
+## 150M decision model · Two incomplete training runs
+
+Two version 7 runs on a panel of 2,100 synthetic training worlds ran out of memory during backpropagation on the MPS backend. The first completed the easy stage. Reducing the batch size from four to two and the number of trainable final layers from four to two let the second run complete the medium stage at step 700 before it stopped. Both settings changed together, so we cannot isolate their individual effects. Neither run produced a final evaluation or a blind score.
