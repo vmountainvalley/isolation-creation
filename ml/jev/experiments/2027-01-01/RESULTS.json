@@ -1,0 +1,895 @@
+{
+  "status": "LOCAL_PROVISIONAL_NOT_INDEPENDENTLY_QUALIFIED",
+  "experiments": {
+    "foundation": {
+      "status": "SCRATCH_CONTINUED_PRETRAINING_NOT_QUALIFIED",
+      "steps": 1000,
+      "tokens": 1354358,
+      "masked_tokens": 201185,
+      "baseline": {
+        "tinystories_cdla": {
+          "masked_nll": 7.911637306213379,
+          "masked_tokens": 179
+        },
+        "foundational_original": {
+          "masked_nll": 8.667753219604492,
+          "masked_tokens": 32
+        },
+        "cosmopedia_apache": {
+          "masked_nll": 8.626006126403809,
+          "masked_tokens": 295
+        }
+      },
+      "final": {
+        "tinystories_cdla": {
+          "masked_nll": 3.1641273498535156,
+          "masked_tokens": 179
+        },
+        "foundational_original": {
+          "masked_nll": 6.6566619873046875,
+          "masked_tokens": 32
+        },
+        "cosmopedia_apache": {
+          "masked_nll": 6.122696876525879,
+          "masked_tokens": 295
+        }
+      },
+      "elapsed_seconds": 282.15,
+      "params": 148596736,
+      "checkpoint_sha256": "213872b6995dd8c5d5acd6a108511efad9388cf5c9ebbf07a716b95407299568",
+      "optimizer_reset": true,
+      "blind_read": false,
+      "probe_parameter_changed": true,
+      "pretrained_weights_loaded": false,
+      "original_metrics_sha256": "3ff5447db0fc4faab45f9f99d5dbe49c30ce71c50547bb51319af21604bb05c1"
+    },
+    "document_pilot": {
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 600,
+      "baseline": {
+        "1": {
+          "arguments": [
+            16,
+            80
+          ],
+          "rule_version": [
+            18,
+            80
+          ],
+          "threshold": [
+            18,
+            80
+          ],
+          "tool": [
+            22,
+            80
+          ],
+          "verdict": [
+            27,
+            80
+          ]
+        },
+        "2": {
+          "arguments": [
+            16,
+            80
+          ],
+          "rule_version": [
+            18,
+            80
+          ],
+          "threshold": [
+            18,
+            80
+          ],
+          "tool": [
+            22,
+            80
+          ],
+          "verdict": [
+            27,
+            80
+          ]
+        }
+      },
+      "final": {
+        "1": {
+          "arguments": [
+            46,
+            80
+          ],
+          "rule_version": [
+            28,
+            80
+          ],
+          "threshold": [
+            35,
+            80
+          ],
+          "tool": [
+            28,
+            80
+          ],
+          "verdict": [
+            21,
+            80
+          ]
+        },
+        "2": {
+          "arguments": [
+            46,
+            80
+          ],
+          "rule_version": [
+            29,
+            80
+          ],
+          "threshold": [
+            34,
+            80
+          ],
+          "tool": [
+            25,
+            80
+          ],
+          "verdict": [
+            22,
+            80
+          ]
+        }
+      },
+      "elapsed_seconds": 40.49874233303126,
+      "unique_params": 147990529,
+      "trainable": 20060929,
+      "checkpoint_sha256": "c0c4f69729a0ed24fb140cd2a61d94d7c208cfc113928085a83e2c3c4cba3fb1",
+      "init_sha256": "213872b6995dd8c5d5acd6a108511efad9388cf5c9ebbf07a716b95407299568",
+      "blind_read": false,
+      "partial": false,
+      "original_metrics_sha256": "fdd9f89f1c91d7b045eea7cc53aa7d8dbe33b61f95cd5132b742375670da0d1c"
+    },
+    "document_scale": {
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 4200,
+      "baseline": {
+        "1": {
+          "arguments": [
+            151,
+            300
+          ],
+          "rule_version": [
+            102,
+            300
+          ],
+          "threshold": [
+            139,
+            300
+          ],
+          "tool": [
+            76,
+            300
+          ],
+          "verdict": [
+            92,
+            300
+          ]
+        },
+        "2": {
+          "arguments": [
+            151,
+            300
+          ],
+          "rule_version": [
+            105,
+            300
+          ],
+          "threshold": [
+            138,
+            300
+          ],
+          "tool": [
+            72,
+            300
+          ],
+          "verdict": [
+            89,
+            300
+          ]
+        }
+      },
+      "final": {
+        "1": {
+          "arguments": [
+            218,
+            300
+          ],
+          "rule_version": [
+            219,
+            300
+          ],
+          "threshold": [
+            181,
+            300
+          ],
+          "tool": [
+            78,
+            300
+          ],
+          "verdict": [
+            79,
+            300
+          ]
+        },
+        "2": {
+          "arguments": [
+            225,
+            300
+          ],
+          "rule_version": [
+            224,
+            300
+          ],
+          "threshold": [
+            181,
+            300
+          ],
+          "tool": [
+            82,
+            300
+          ],
+          "verdict": [
+            85,
+            300
+          ]
+        }
+      },
+      "elapsed_seconds": 327.06772320799064,
+      "unique_params": 147990529,
+      "trainable": 40121089,
+      "checkpoint_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604",
+      "init_sha256": "213872b6995dd8c5d5acd6a108511efad9388cf5c9ebbf07a716b95407299568",
+      "typed_init_sha256": "c0c4f69729a0ed24fb140cd2a61d94d7c208cfc113928085a83e2c3c4cba3fb1",
+      "optimizer_reset": true,
+      "blind_read": false,
+      "partial": false,
+      "original_metrics_sha256": "3eee19ff65dabd1b44565de7d5d3a8a6e21aebc644f146f1420946ba0c4089b1"
+    },
+    "middle_loop": {
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 120,
+      "baseline": {
+        "1": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            0,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            12,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        },
+        "2": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            0,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            12,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        },
+        "3": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            0,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            12,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        }
+      },
+      "final": {
+        "1": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            32,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            16,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        },
+        "2": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            32,
+            60
+          ],
+          "threshold": [
+            15,
+            60
+          ],
+          "tool": [
+            16,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        },
+        "3": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            32,
+            60
+          ],
+          "threshold": [
+            15,
+            60
+          ],
+          "tool": [
+            16,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        }
+      },
+      "elapsed_seconds": 45.764786374988034,
+      "unique_params": 148294657,
+      "trainable": 135710209,
+      "checkpoint_sha256": "94ede70434e7fc619947df7e149d606d0341023fb2cd4417147d34a87d7a8b35",
+      "init_sha256": "213872b6995dd8c5d5acd6a108511efad9388cf5c9ebbf07a716b95407299568",
+      "typed_init_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604",
+      "optimizer_reset": true,
+      "blind_read": false,
+      "partial": false,
+      "training_layer_visits": 6120,
+      "placement": "middle",
+      "mode": "gated_reset",
+      "original_metrics_sha256": "4acd5890ef63c1cfc2e8374b58cf732e90b7df89a344ea0bc97c6bf2c1221377"
+    },
+    "last_loop": {
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 120,
+      "baseline": {
+        "1": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            0,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            12,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        },
+        "2": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            0,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            12,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        },
+        "3": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            0,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            12,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        }
+      },
+      "final": {
+        "1": {
+          "arguments": [
+            23,
+            60
+          ],
+          "rule": [
+            31,
+            60
+          ],
+          "threshold": [
+            17,
+            60
+          ],
+          "tool": [
+            15,
+            60
+          ],
+          "verdict": [
+            14,
+            60
+          ]
+        },
+        "2": {
+          "arguments": [
+            24,
+            60
+          ],
+          "rule": [
+            30,
+            60
+          ],
+          "threshold": [
+            15,
+            60
+          ],
+          "tool": [
+            15,
+            60
+          ],
+          "verdict": [
+            14,
+            60
+          ]
+        },
+        "3": {
+          "arguments": [
+            22,
+            60
+          ],
+          "rule": [
+            30,
+            60
+          ],
+          "threshold": [
+            15,
+            60
+          ],
+          "tool": [
+            15,
+            60
+          ],
+          "verdict": [
+            14,
+            60
+          ]
+        }
+      },
+      "elapsed_seconds": 44.33264933299506,
+      "unique_params": 148294657,
+      "trainable": 135710209,
+      "checkpoint_sha256": "5dc8344c4121a8dcad5afe32d4837b25326723c769919a086f13d98abcef2fe1",
+      "init_sha256": "213872b6995dd8c5d5acd6a108511efad9388cf5c9ebbf07a716b95407299568",
+      "typed_init_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604",
+      "optimizer_reset": true,
+      "blind_read": false,
+      "partial": false,
+      "training_layer_visits": 6120,
+      "placement": "last",
+      "mode": "gated_reset",
+      "original_metrics_sha256": "e5d91d3ffcbbedfb2236116f38848e3433408ceb883b13291f28139c82eab5fa"
+    },
+    "dense_no_loop": {
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 226,
+      "baseline": {
+        "1": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            0,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            12,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        }
+      },
+      "final": {
+        "1": {
+          "arguments": [
+            26,
+            60
+          ],
+          "rule": [
+            36,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            11,
+            60
+          ],
+          "verdict": [
+            12,
+            60
+          ]
+        }
+      },
+      "elapsed_seconds": 45.81289875000948,
+      "unique_params": 148294657,
+      "trainable": 135710209,
+      "checkpoint_sha256": "8dfd68c84d04b8527d70745ed68a7d9ba133b9222bfda733c462925a200ecbc1",
+      "init_sha256": "213872b6995dd8c5d5acd6a108511efad9388cf5c9ebbf07a716b95407299568",
+      "typed_init_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604",
+      "optimizer_reset": true,
+      "blind_read": false,
+      "partial": false,
+      "training_layer_visits": 6102,
+      "placement": "middle",
+      "mode": "gated_reset",
+      "planned_step_cap": true,
+      "midpoint_seconds": 2.9477569590089843,
+      "original_metrics_sha256": "4c75f0d878943d353eff045cdba633b37ec22fec03e8dbd039b94b41bcfb4062"
+    },
+    "moe_top2": {
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 120,
+      "baseline": {
+        "1": {
+          "arguments": [
+            32,
+            60
+          ],
+          "rule": [
+            0,
+            60
+          ],
+          "threshold": [
+            16,
+            60
+          ],
+          "tool": [
+            11,
+            60
+          ],
+          "verdict": [
+            11,
+            60
+          ]
+        }
+      },
+      "final": {
+        "1": {
+          "arguments": [
+            25,
+            60
+          ],
+          "rule": [
+            36,
+            60
+          ],
+          "threshold": [
+            20,
+            60
+          ],
+          "tool": [
+            21,
+            60
+          ],
+          "verdict": [
+            13,
+            60
+          ]
+        }
+      },
+      "elapsed_seconds": 38.09453945804853,
+      "unique_params": 148313089,
+      "trainable": 135728641,
+      "checkpoint_sha256": "5a098db59d6ebaf116abc12dcdc4ec24a974623c99c2c2f6cf4a447cf31310b9",
+      "init_sha256": "213872b6995dd8c5d5acd6a108511efad9388cf5c9ebbf07a716b95407299568",
+      "typed_init_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604",
+      "optimizer_reset": true,
+      "blind_read": false,
+      "partial": false,
+      "training_layer_visits": 3240,
+      "placement": "middle",
+      "mode": "gated_reset",
+      "experts": 4,
+      "topk": 2,
+      "expert_layers": [
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      "training_route_counts": {
+        "6": [
+          39409,
+          59140,
+          64637,
+          37972
+        ],
+        "9": [
+          44427,
+          54997,
+          50215,
+          51519
+        ],
+        "12": [
+          50432,
+          49216,
+          66759,
+          34751
+        ],
+        "15": [
+          66046,
+          54394,
+          35647,
+          45071
+        ],
+        "18": [
+          55729,
+          66391,
+          39960,
+          39078
+        ],
+        "21": [
+          71806,
+          53018,
+          45852,
+          30482
+        ]
+      },
+      "last_real_token_loads": {
+        "6": [
+          533,
+          65,
+          825,
+          275
+        ],
+        "9": [
+          5,
+          847,
+          2,
+          844
+        ],
+        "12": [
+          845,
+          4,
+          824,
+          25
+        ],
+        "15": [
+          642,
+          0,
+          207,
+          849
+        ],
+        "18": [
+          6,
+          662,
+          847,
+          183
+        ],
+        "21": [
+          421,
+          677,
+          600,
+          0
+        ]
+      },
+      "planned_step_cap": false,
+      "midpoint_seconds": 0.0,
+      "original_metrics_sha256": "0ad1e4e81080bf11b361762efa60b262aa5998cdcf032edbd7cadf0665aa327e"
+    },
+    "no_loop_midpoint_paired": {
+      "correct": 126,
+      "total": 360,
+      "false_eligible": 5,
+      "noneligible_total": 36,
+      "false_noneligible": 32,
+      "eligible_total": 36,
+      "median_seconds": 0.03845966650987975,
+      "original_metrics_sha256": "ad679af38dbf95ec4293fa0d1f9c246b97c580e9768329e6d82485babe66c109"
+    },
+    "no_loop_final_paired": {
+      "correct": 133,
+      "total": 360,
+      "false_eligible": 32,
+      "noneligible_total": 36,
+      "false_noneligible": 3,
+      "eligible_total": 36,
+      "median_seconds": 0.038465895486297086,
+      "original_metrics_sha256": "11e38ccf2b4cfabb88e2791cf71525ff33eb7911138c1e3d8f26357f671281c8"
+    }
+  },
+  "notes": [
+    "No blind evaluation or live authority.",
+    "Metrics from small synthetic development panels; different panels cannot be directly compared.",
+    "Measured elapsed time includes phases noted in the originating experiment.",
+    "Source hashes identify retained private development evidence; full raw cases and checkpoints are not released."
+  ],
+  "dataset_R3": {
+    "report": {
+      "status": "COUNTERFACTUAL_DOCUMENT_TOOL_CURRICULUM_PROVISIONAL",
+      "groups": 8000,
+      "worlds": 16000,
+      "typed_decisions": 80000,
+      "splits": {
+        "train": 10000,
+        "validation": 3000,
+        "calibration": 3000
+      },
+      "verdicts": {
+        "train:ELIGIBLE": 5020,
+        "train:UNKNOWN": 2508,
+        "train:HOLD": 1644,
+        "train:CONFLICT": 828,
+        "validation:CONFLICT": 255,
+        "validation:ELIGIBLE": 1529,
+        "validation:HOLD": 515,
+        "validation:UNKNOWN": 701,
+        "calibration:ELIGIBLE": 1493,
+        "calibration:HOLD": 520,
+        "calibration:UNKNOWN": 737,
+        "calibration:CONFLICT": 250
+      },
+      "pair_types": {
+        "irrelevant_archive": 1354,
+        "known_fail_vs_missing": 1312,
+        "conflict_vs_single": 1333,
+        "wrong_id_vs_exact": 1337,
+        "missing_vs_present": 1297,
+        "threshold_flip": 1367
+      },
+      "heldout_domains": {
+        "validation": [
+          "catalog",
+          "education",
+          "inventory"
+        ],
+        "calibration": [
+          "library",
+          "quality",
+          "storage"
+        ]
+      },
+      "limitations": [
+        "synthetic tools/results only; no live authority",
+        "pair grouped splits, not independent blind",
+        "source/label verification required",
+        "compare invariant and changed pairs separately"
+      ]
+    },
+    "audit": {
+      "status": "LOCAL_SEPARATE_IMPLEMENTATION_AUDIT_NOT_INDEPENDENT",
+      "worlds": 16000,
+      "groups": 8000,
+      "counts": {
+        "train": 10000,
+        "validation": 3000,
+        "calibration": 3000
+      },
+      "threshold_ranks": {
+        "train": [
+          2443,
+          2753,
+          2761,
+          2043
+        ],
+        "validation": [
+          733,
+          839,
+          839,
+          589
+        ],
+        "calibration": [
+          709,
+          829,
+          832,
+          630
+        ]
+      },
+      "errors": 0,
+      "first_errors": []
+    },
+    "source_manifest_sha256": "9ca88597ae2fd4111a7fc653d131dbc4ee204e9313a5329b3fb84caff4ef33af"
+  }
+}

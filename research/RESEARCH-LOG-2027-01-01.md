@@ -50,3 +50,7 @@ Reading all outputs exposed 21 additional omissions across the four inputs. Even
 ## 150M decision model · Two incomplete training runs
 
 Two version 7 runs on a panel of 2,100 synthetic training worlds ran out of memory during backpropagation on the MPS backend. The first completed the easy stage. Reducing the batch size from four to two and the number of trainable final layers from four to two let the second run complete the medium stage at step 700 before it stopped. Both settings changed together, so we cannot isolate their individual effects. Neither run produced a final evaluation or a blind score.
+
+## Jev 150M · scratch training, looping and sparse routing
+
+The [Jev research log](../ml/jev/experiments/2027-01-01/README.md) records the new random-initialized encoder, document/tool learning, a corrected synthetic-data shortcut, matched middle and last layer loops, a near-equal-compute non-loop control and the initial sparse routing pilot. The paired loop experiment did not improve with extra passes. The non-loop control's overall accuracy hid a major false-eligibility regression. These findings motivate better targeted training rather than adoption. The first MoE result is provisional. No private examples or checkpoints are included; no independent blind result or production qualification. Future meaningful updates will be grouped hourly.
