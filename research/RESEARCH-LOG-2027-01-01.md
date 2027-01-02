@@ -54,3 +54,9 @@ Two version 7 runs on a panel of 2,100 synthetic training worlds ran out of memo
 ## Jev 150M · scratch training, looping and sparse routing
 
 The [Jev research log](../ml/jev/experiments/2027-01-01/README.md) records the new random-initialized encoder, document/tool learning, a corrected synthetic-data shortcut, matched middle and last layer loops, a near-equal-compute non-loop control and the initial sparse routing pilot. The paired loop experiment did not improve with extra passes. The non-loop control's overall accuracy hid a major false-eligibility regression. These findings motivate better targeted training rather than adoption. The first MoE result is provisional. No private examples or checkpoints are included; no independent blind result or production qualification. Future meaningful updates will be grouped hourly.
+
+## Jev 150M · longer reading and matched decision checks
+
+The [second hourly experiment update](../ml/jev/experiments/2027-01-01/ROUND2-RESULTS.md) records two completed document-foundation training runs, matched decision checks, matched-active sparse routing and a disclosed structural counterexample. Negative outcomes and failed starts are retained. These are provisional development results, not a blind score or model release.
+
+The larger targeted 2,400-world training run still falsely approved 58/60 noneligible development cases. Increasing data and updates together did not resolve the decision failure; a new matched paired-objective comparison is underway.

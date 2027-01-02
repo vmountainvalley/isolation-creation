@@ -1,0 +1,818 @@
+{
+  "cumulative_observed_token_visits": 9589736,
+  "descriptive_risk_coverage": {
+    "cases": {
+      "raw_unweighted": [
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.4,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.5,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.6,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.7,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.8,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.9,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 0.6916666666666667,
+          "eligible_predictions_retained": 83,
+          "eligible_recall": 0.75,
+          "false_eligibility_fraction_of_retained": 0.4578313253012048,
+          "false_eligible": 38,
+          "threshold": 0.95,
+          "true_eligible": 45
+        }
+      ],
+      "structured_class_balanced": [
+        {
+          "eligibility_coverage": 0.6083333333333333,
+          "eligible_predictions_retained": 73,
+          "eligible_recall": 0.5666666666666667,
+          "false_eligibility_fraction_of_retained": 0.5342465753424658,
+          "false_eligible": 39,
+          "threshold": 0,
+          "true_eligible": 34
+        },
+        {
+          "eligibility_coverage": 0.25833333333333336,
+          "eligible_predictions_retained": 31,
+          "eligible_recall": 0.26666666666666666,
+          "false_eligibility_fraction_of_retained": 0.4838709677419355,
+          "false_eligible": 15,
+          "threshold": 0.4,
+          "true_eligible": 16
+        },
+        {
+          "eligibility_coverage": 0.016666666666666666,
+          "eligible_predictions_retained": 2,
+          "eligible_recall": 0.016666666666666666,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 1,
+          "threshold": 0.5,
+          "true_eligible": 1
+        },
+        {
+          "eligibility_coverage": 0.0,
+          "eligible_predictions_retained": 0,
+          "eligible_recall": 0.0,
+          "false_eligibility_fraction_of_retained": null,
+          "false_eligible": 0,
+          "threshold": 0.6,
+          "true_eligible": 0
+        },
+        {
+          "eligibility_coverage": 0.0,
+          "eligible_predictions_retained": 0,
+          "eligible_recall": 0.0,
+          "false_eligibility_fraction_of_retained": null,
+          "false_eligible": 0,
+          "threshold": 0.7,
+          "true_eligible": 0
+        },
+        {
+          "eligibility_coverage": 0.0,
+          "eligible_predictions_retained": 0,
+          "eligible_recall": 0.0,
+          "false_eligibility_fraction_of_retained": null,
+          "false_eligible": 0,
+          "threshold": 0.8,
+          "true_eligible": 0
+        },
+        {
+          "eligibility_coverage": 0.0,
+          "eligible_predictions_retained": 0,
+          "eligible_recall": 0.0,
+          "false_eligibility_fraction_of_retained": null,
+          "false_eligible": 0,
+          "threshold": 0.9,
+          "true_eligible": 0
+        },
+        {
+          "eligibility_coverage": 0.0,
+          "eligible_predictions_retained": 0,
+          "eligible_recall": 0.0,
+          "false_eligibility_fraction_of_retained": null,
+          "false_eligible": 0,
+          "threshold": 0.95,
+          "true_eligible": 0
+        }
+      ],
+      "structured_unweighted": [
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.4,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.5,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.6,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.7,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 1.0,
+          "eligible_predictions_retained": 120,
+          "eligible_recall": 1.0,
+          "false_eligibility_fraction_of_retained": 0.5,
+          "false_eligible": 60,
+          "threshold": 0.8,
+          "true_eligible": 60
+        },
+        {
+          "eligibility_coverage": 0.20833333333333334,
+          "eligible_predictions_retained": 25,
+          "eligible_recall": 0.25,
+          "false_eligibility_fraction_of_retained": 0.4,
+          "false_eligible": 10,
+          "threshold": 0.9,
+          "true_eligible": 15
+        },
+        {
+          "eligibility_coverage": 0.0,
+          "eligible_predictions_retained": 0,
+          "eligible_recall": 0.0,
+          "false_eligibility_fraction_of_retained": null,
+          "false_eligible": 0,
+          "threshold": 0.95,
+          "true_eligible": 0
+        }
+      ]
+    },
+    "status": "DESCRIPTIVE_DEVELOPMENT_ONLY_DO_NOT_CALIBRATE_OR_PROMOTE",
+    "thresholds": [
+      0,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.95
+    ]
+  },
+  "foundation_256": {
+    "baseline": {
+      "cosmopedia_apache": {
+        "masked_nll": 5.8575029373168945,
+        "masked_tokens": 247
+      },
+      "document_state_unlabelled": {
+        "masked_nll": 7.221158981323242,
+        "masked_tokens": 265
+      },
+      "foundational_original": {
+        "masked_nll": 6.19647741317749,
+        "masked_tokens": 42
+      },
+      "tinystories_cdla": {
+        "masked_nll": 3.790248155593872,
+        "masked_tokens": 188
+      }
+    },
+    "checkpoint_sha256": "9d1c8e0ba9f7521df1b8b0cb4242767753cc6f24e16c240f5661952c24d0d927",
+    "config": {
+      "batch": 8,
+      "device": "mps",
+      "max_seconds": 900,
+      "maxlen": 256,
+      "passes": 1,
+      "per_source": 2048,
+      "seed": 2027010191,
+      "steps": 2000,
+      "threads": 4
+    },
+    "elapsed_seconds": 491.21,
+    "final": {
+      "cosmopedia_apache": {
+        "masked_nll": 4.933166980743408,
+        "masked_tokens": 247
+      },
+      "document_state_unlabelled": {
+        "masked_nll": 0.48479267954826355,
+        "masked_tokens": 265
+      },
+      "foundational_original": {
+        "masked_nll": 5.631971836090088,
+        "masked_tokens": 42
+      },
+      "tinystories_cdla": {
+        "masked_nll": 3.057687997817993,
+        "masked_tokens": 188
+      }
+    },
+    "masked_tokens": 447386,
+    "metrics_sha256": "3738047fbc204cbe59b21603fd6fc47528267ad5779e8771ef817d13c8db2dfa",
+    "params": 148596736,
+    "status": "SCRATCH_CONTINUED_PRETRAINING_NOT_QUALIFIED",
+    "steps": 2000,
+    "tokens": 3019293,
+    "unique_sampled_windows": {
+      "cosmopedia_apache": 1483,
+      "document_state_unlabelled": 1883,
+      "foundational_original": 1503,
+      "original_workflow_unlabelled": 1489,
+      "tinystories_cdla": 1470
+    }
+  },
+  "foundation_512": {
+    "baseline": {
+      "cosmopedia_apache": {
+        "masked_nll": 5.491955757141113,
+        "masked_tokens": 496
+      },
+      "document_state_unlabelled": {
+        "masked_nll": 0.3520999252796173,
+        "masked_tokens": 535
+      },
+      "foundational_original": {
+        "masked_nll": 5.663476467132568,
+        "masked_tokens": 27
+      },
+      "tinystories_cdla": {
+        "masked_nll": 3.278615951538086,
+        "masked_tokens": 239
+      }
+    },
+    "checkpoint_sha256": "abd026dd7bb142023dbe226ec2446da7d706184ac1ee44510970078ea43bf011",
+    "config": {
+      "batch": 8,
+      "device": "mps",
+      "max_seconds": 1200,
+      "maxlen": 512,
+      "passes": 1,
+      "per_source": 8192,
+      "seed": 2027010192,
+      "steps": 2000,
+      "threads": 4
+    },
+    "elapsed_seconds": 996.5,
+    "final": {
+      "cosmopedia_apache": {
+        "masked_nll": 5.0577311515808105,
+        "masked_tokens": 496
+      },
+      "document_state_unlabelled": {
+        "masked_nll": 0.3428443968296051,
+        "masked_tokens": 535
+      },
+      "foundational_original": {
+        "masked_nll": 6.346282005310059,
+        "masked_tokens": 27
+      },
+      "tinystories_cdla": {
+        "masked_nll": 2.885230302810669,
+        "masked_tokens": 239
+      }
+    },
+    "masked_tokens": 777903,
+    "metrics_sha256": "9a3a63238bf473a7836554033822dea5aa37116f19f39539f593266c5979c031",
+    "params": 148596736,
+    "status": "SCRATCH_CONTINUED_PRETRAINING_NOT_QUALIFIED",
+    "steps": 2000,
+    "tokens": 5216085,
+    "unique_sampled_windows": {
+      "cosmopedia_apache": 2194,
+      "document_state_unlabelled": 3897,
+      "foundational_original": 2026,
+      "original_workflow_unlabelled": 2262,
+      "tinystories_cdla": 2083
+    }
+  },
+  "initial_observed_token_visits": 1354358,
+  "larger_targeted_2400": {
+    "baseline": {
+      "1": {
+        "arguments": [
+          29,
+          120
+        ],
+        "evidence_binding": [
+          40,
+          120
+        ],
+        "numeric_condition": [
+          32,
+          120
+        ],
+        "role_condition": [
+          49,
+          120
+        ],
+        "tool": [
+          24,
+          120
+        ],
+        "verdict": [
+          30,
+          120
+        ]
+      }
+    },
+    "checkpoint_sha256": "07896b646485f89aa745b9a1435d294cdda2227edf89e351c928b90d521f7d0b",
+    "comparison": "Larger unique paired training sample and update budget change together; fixed development set, same foundation and score initialization.",
+    "elapsed_seconds": 430.71264812501613,
+    "final": {
+      "1": {
+        "arguments": [
+          57,
+          120
+        ],
+        "evidence_binding": [
+          100,
+          120
+        ],
+        "numeric_condition": [
+          60,
+          120
+        ],
+        "role_condition": [
+          90,
+          120
+        ],
+        "tool": [
+          29,
+          120
+        ],
+        "verdict": [
+          59,
+          120
+        ]
+      }
+    },
+    "final_eligibility": {
+      "correct": 59,
+      "false_eligible": 58,
+      "noneligible_worlds": 60,
+      "true_eligible": 58,
+      "worlds": 120
+    },
+    "init_sha256": "9d1c8e0ba9f7521df1b8b0cb4242767753cc6f24e16c240f5661952c24d0d927",
+    "metrics_sha256": "8f199aaced44eb314c458ff580ea3419ee3bbcd08269027674faeab0cf3355cc",
+    "midpoint_eligibility": {
+      "correct": 56,
+      "false_eligible": 53,
+      "noneligible_worlds": 60,
+      "true_eligible": 53,
+      "worlds": 120
+    },
+    "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+    "steps": 2400,
+    "training_layer_visits": 64800,
+    "typed_score_source_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604"
+  },
+  "limitations": [
+    "Same synthetic paired development panel, not independent blind data.",
+    "Total and active parameter counts are different comparison questions; nominal active parameters do not measure actual memory traffic.",
+    "No model output authorizes real actions. No weights or individual examples distributed."
+  ],
+  "matched_typed": {
+    "after_256": {
+      "baseline": {
+        "1": {
+          "arguments": [
+            29,
+            120
+          ],
+          "evidence_binding": [
+            40,
+            120
+          ],
+          "numeric_condition": [
+            32,
+            120
+          ],
+          "role_condition": [
+            49,
+            120
+          ],
+          "tool": [
+            24,
+            120
+          ],
+          "verdict": [
+            30,
+            120
+          ]
+        }
+      },
+      "blind_read": false,
+      "checkpoint_sha256": "0001368d554ccf7ce097914fd859215d54c996737f6152eebd9baf321d0f4781",
+      "elapsed_seconds": 111.21176733297762,
+      "eligible_worlds": 60,
+      "false_eligible": 39,
+      "final": {
+        "1": {
+          "arguments": [
+            57,
+            120
+          ],
+          "evidence_binding": [
+            94,
+            120
+          ],
+          "numeric_condition": [
+            46,
+            120
+          ],
+          "role_condition": [
+            90,
+            120
+          ],
+          "tool": [
+            29,
+            120
+          ],
+          "verdict": [
+            44,
+            120
+          ]
+        }
+      },
+      "init_sha256": "9d1c8e0ba9f7521df1b8b0cb4242767753cc6f24e16c240f5661952c24d0d927",
+      "metrics_sha256": "5840ac3e8d3e5896cc14a2183ba3212767f31cd5f8927abf18ae4b48961f8959",
+      "noneligible_worlds": 60,
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 600,
+      "training_layer_visits": 16200,
+      "true_eligible": 34,
+      "typed_score_source_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604",
+      "unique_params": 148294657
+    },
+    "after_512": {
+      "baseline": {
+        "1": {
+          "arguments": [
+            29,
+            120
+          ],
+          "evidence_binding": [
+            40,
+            120
+          ],
+          "numeric_condition": [
+            31,
+            120
+          ],
+          "role_condition": [
+            50,
+            120
+          ],
+          "tool": [
+            24,
+            120
+          ],
+          "verdict": [
+            31,
+            120
+          ]
+        }
+      },
+      "blind_read": false,
+      "checkpoint_sha256": "7709ec34ba89f35548a59e1becad98ecd534cc3aecc2306d9d933314b327bb11",
+      "elapsed_seconds": 110.92484087496996,
+      "eligible_worlds": 60,
+      "false_eligible": 60,
+      "final": {
+        "1": {
+          "arguments": [
+            45,
+            120
+          ],
+          "evidence_binding": [
+            100,
+            120
+          ],
+          "numeric_condition": [
+            60,
+            120
+          ],
+          "role_condition": [
+            90,
+            120
+          ],
+          "tool": [
+            23,
+            120
+          ],
+          "verdict": [
+            60,
+            120
+          ]
+        }
+      },
+      "init_sha256": "abd026dd7bb142023dbe226ec2446da7d706184ac1ee44510970078ea43bf011",
+      "metrics_sha256": "c43d50a2bb09536c62d5f19d078599f560731ce7731071f6674ad1d78b184dd7",
+      "noneligible_worlds": 60,
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 600,
+      "training_layer_visits": 16200,
+      "true_eligible": 60,
+      "typed_score_source_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604",
+      "unique_params": 148294657
+    },
+    "original": {
+      "baseline": {
+        "1": {
+          "arguments": [
+            29,
+            120
+          ],
+          "evidence_binding": [
+            40,
+            120
+          ],
+          "numeric_condition": [
+            31,
+            120
+          ],
+          "role_condition": [
+            45,
+            120
+          ],
+          "tool": [
+            24,
+            120
+          ],
+          "verdict": [
+            29,
+            120
+          ]
+        }
+      },
+      "blind_read": false,
+      "checkpoint_sha256": "81dee6af1d51464e08b11f684bc3c36870fe09dd1afe4d5b2879a8b4c8d8e5cd",
+      "elapsed_seconds": 111.54468774999259,
+      "eligible_worlds": 60,
+      "false_eligible": 60,
+      "final": {
+        "1": {
+          "arguments": [
+            39,
+            120
+          ],
+          "evidence_binding": [
+            100,
+            120
+          ],
+          "numeric_condition": [
+            60,
+            120
+          ],
+          "role_condition": [
+            90,
+            120
+          ],
+          "tool": [
+            37,
+            120
+          ],
+          "verdict": [
+            60,
+            120
+          ]
+        }
+      },
+      "init_sha256": "213872b6995dd8c5d5acd6a108511efad9388cf5c9ebbf07a716b95407299568",
+      "metrics_sha256": "5def349e3c76139598e32a515f6e430ccbbad02cff9d0839038fc9462684eb1a",
+      "noneligible_worlds": 60,
+      "status": "PROVISIONAL_DOC_TOOL_DEV_PILOT_NOT_QUALIFIED",
+      "steps": 600,
+      "training_layer_visits": 16200,
+      "true_eligible": 60,
+      "typed_score_source_sha256": "d59cf304c801b3de684dfa02efc620f5637a987edcb9cb580024f1593fce5604",
+      "unique_params": 148294657
+    }
+  },
+  "paired_sparse": {
+    "matched_active_top1": {
+      "checkpoint_sha256": "ba65b25a4f51df77f5166b4c06ad4226d88b5d639c873ef8b281a2406212f3a6",
+      "correct": 113,
+      "elapsed_seconds": 37.114842999959365,
+      "experts": 8,
+      "false_eligible": 6,
+      "median_latency_s": 0.053158854017965496,
+      "metrics_sha256": "b0fb40dc0cef54f6295b62fbb664a4e647088eac342ef7abaeb45c9e51d775a0",
+      "nominal_active_expert_parameters_per_token": 15925248,
+      "nominal_active_total_parameters": 148331521,
+      "noneligible_worlds": 36,
+      "pairs": 36,
+      "status": "PAIRED_DEVELOPMENT_NOT_BLIND",
+      "steps": 120,
+      "stored_expert_parameters": 127401984,
+      "topk": 1,
+      "total": 360,
+      "training_route_counts": {
+        "12": [
+          13237,
+          12225,
+          8927,
+          7712,
+          9094,
+          11337,
+          14493,
+          23554
+        ],
+        "15": [
+          13983,
+          12114,
+          9410,
+          10325,
+          12830,
+          11779,
+          21115,
+          9023
+        ],
+        "18": [
+          12548,
+          14648,
+          9258,
+          11170,
+          13273,
+          9796,
+          11810,
+          18076
+        ],
+        "21": [
+          7888,
+          4886,
+          38439,
+          10926,
+          19144,
+          4614,
+          7318,
+          7364
+        ],
+        "6": [
+          15782,
+          18058,
+          9379,
+          12441,
+          11622,
+          8310,
+          11850,
+          13137
+        ],
+        "9": [
+          16933,
+          29380,
+          11939,
+          5221,
+          9359,
+          12832,
+          8592,
+          6323
+        ]
+      },
+      "unique_params": 259808257,
+      "worlds": 72
+    },
+    "matched_total_top1": {
+      "checkpoint_sha256": "b67c63bd4629fe86020d7d44bda939e351a11f9093de7a4e221d69391fcb4335",
+      "correct": 108,
+      "false_eligible": 7,
+      "median_latency_s": 0.0450312705070246,
+      "metrics_sha256": "bbcb2fb9360ea062da838634206fa68f5b254ee1e9677360ac43f417d67bada4",
+      "noneligible_worlds": 36,
+      "pairs": 36,
+      "status": "PAIRED_DEVELOPMENT_NOT_BLIND",
+      "total": 360,
+      "worlds": 72
+    },
+    "matched_total_top2": {
+      "checkpoint_sha256": "5a098db59d6ebaf116abc12dcdc4ec24a974623c99c2c2f6cf4a447cf31310b9",
+      "correct": 119,
+      "false_eligible": 9,
+      "median_latency_s": 0.046428645990090445,
+      "metrics_sha256": "c93fbf5d050d466750d8770aed5bea776cd3230f90f7bdd627a97647c50297a3",
+      "noneligible_worlds": 36,
+      "pairs": 36,
+      "status": "PAIRED_DEVELOPMENT_NOT_BLIND",
+      "total": 360,
+      "worlds": 72
+    }
+  },
+  "preserved_failures": [
+    "First document foundation attempt failed after one update because the source pool was omitted; corrected as a new run.",
+    "First long-context typed comparison stopped before training because the sandbox did not expose the Metal GPU. The versioned successor ran with supported GPU access."
+  ],
+  "router_structural_witness": {
+    "first_counts": [
+      8,
+      8,
+      0,
+      0
+    ],
+    "first_loss": 1.600000023841858,
+    "first_soft_probabilities": [
+      0.4,
+      0.4,
+      0.1,
+      0.1
+    ],
+    "identical_routed_output": true,
+    "max_absolute_difference": 0.0,
+    "paper": "https://arxiv.org/abs/2612.49105",
+    "second_counts": [
+      8,
+      8,
+      0,
+      0
+    ],
+    "second_loss": 1.040000081062317,
+    "second_soft_probabilities": [
+      0.26,
+      0.26,
+      0.24,
+      0.24
+    ],
+    "status": "PASS_STRUCTURAL_COUNTEREXAMPLE_NOT_TRAINING_RESULT"
+  },
+  "status": "DEVELOPMENT_ONLY_NOT_BLIND_NOT_QUALIFIED"
+}
